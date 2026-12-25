@@ -1,0 +1,57 @@
+3 s Requesting A100
+35 s create_runtime FAILED_PRECONDITION
+37 s Requesting L4
+77 s RUNTIME NVIDIA L4
+81 s Uploaded unlabeled inputs 1542344
+153 s RUN Loading Qwen/Qwen3-4B-Instruct-2507 NVIDIA L4
+215 s RUN Cache check True
+215 s RUN windows 50
+256 s RUN windows 100
+297 s RUN windows 150
+297 s RUN windows 200
+354 s RUN windows 250
+354 s RUN windows 300
+354 s RUN Complete windows 300
+354 s RUN matched 50
+426 s RUN matched 100
+426 s RUN matched 150
+426 s RUN matched 200
+468 s RUN matched 250
+509 s RUN matched 300
+509 s RUN Complete matched 300
+509 s RUN closed 50
+509 s RUN closed 100
+509 s RUN closed 150
+550 s RUN closed 200
+550 s RUN closed 250
+550 s RUN closed 300
+550 s RUN Complete closed 300
+591 s RUN small 50
+591 s RUN Complete small 60
+591 s RUN Full prefill pytorch 131075
+744 s RUN Full ready pytorch 16 GPU layers
+826 s RUN full128 6
+888 s RUN full128 12
+888 s RUN Full prefill transformers 131075
+1053 s RUN Full ready transformers 16 GPU layers
+1126 s RUN full128 18
+1221 s RUN full128 24
+1221 s RUN Full prefill ray 131075
+1379 s RUN Full ready ray 16 GPU layers
+1495 s RUN full128 30
+1583 s RUN full128 36
+1583 s RUN Full prefill tensorflow 131075
+1749 s RUN Full ready tensorflow 16 GPU layers
+1790 s RUN full128 42
+1872 s RUN full128 48
+1872 s RUN Full prefill pandas 131075
+2041 s RUN Full ready pandas 16 GPU layers
+2105 s RUN full128 50
+2187 s RUN full128 54
+2239 s RUN full128 60
+2239 s RUN Complete full128 60
+2239 s RUN Verified row count 1020
+2239 s EXIT 0
+2239 s Finished dd3fd522fb4fccb17bc64637bb1df13835af3639c4002610c7c1bb4efee717b4
+2270 s delete_session error
+2273 s Released, active runtimes 0

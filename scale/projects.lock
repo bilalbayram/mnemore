@@ -1,0 +1,5 @@
+pytorch pytorch/pytorch v2.8.0 torch ba56102387ef21a3b04b357e5b183d48f0afefc7
+transformers huggingface/transformers v4.57.3 src/transformers 47b0e478f324b54f177ea7998a0791870fdd0324
+ray ray-project/ray ray-2.49.2 python/ray 479fa716904109d9df4b56b98ca3c3350e1ec13c
+tensorflow tensorflow/tensorflow v2.19.0 tensorflow/python e36baa302922ea3c7131b302c2996bd2051ee5c4
+pandas pandas-dev/pandas v2.3.3 pandas 9c8bc3e55188c8aff37207a74f1dd144980b8874

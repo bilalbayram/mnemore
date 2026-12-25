@@ -1,0 +1,5 @@
+pytorch pytorch/pytorch v2.8.0 torch
+transformers huggingface/transformers v4.57.3 src/transformers
+ray ray-project/ray ray-2.49.2 python/ray
+tensorflow tensorflow/tensorflow v2.19.0 tensorflow/python
+pandas pandas-dev/pandas v2.3.3 pandas

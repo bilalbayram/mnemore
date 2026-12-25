@@ -1,0 +1,78 @@
+{
+  "system": "Darwin",
+  "machine": "arm64",
+  "python": "3.11.10",
+  "unit": "bytes",
+  "by_project": {
+    "pytorch": {
+      "131072": {
+        "baseline_rss": 19234816,
+        "peak_rss": 41517056,
+        "stored_bytes": 605420,
+        "lines": 12674
+      },
+      "1048576": {
+        "baseline_rss": 19398656,
+        "peak_rss": 191938560,
+        "stored_bytes": 4785435,
+        "lines": 103221
+      }
+    },
+    "transformers": {
+      "131072": {
+        "baseline_rss": 19349504,
+        "peak_rss": 42434560,
+        "stored_bytes": 613076,
+        "lines": 11313
+      },
+      "1048576": {
+        "baseline_rss": 19415040,
+        "peak_rss": 221577216,
+        "stored_bytes": 4912320,
+        "lines": 90560
+      }
+    },
+    "ray": {
+      "131072": {
+        "baseline_rss": 19185664,
+        "peak_rss": 44269568,
+        "stored_bytes": 629274,
+        "lines": 13793
+      },
+      "1048576": {
+        "baseline_rss": 19202048,
+        "peak_rss": 214089728,
+        "stored_bytes": 5106477,
+        "lines": 111832
+      }
+    },
+    "tensorflow": {
+      "131072": {
+        "baseline_rss": 19365888,
+        "peak_rss": 44843008,
+        "stored_bytes": 592176,
+        "lines": 12579
+      },
+      "1048576": {
+        "baseline_rss": 19054592,
+        "peak_rss": 217677824,
+        "stored_bytes": 4611744,
+        "lines": 97524
+      }
+    },
+    "pandas": {
+      "131072": {
+        "baseline_rss": 19152896,
+        "peak_rss": 41484288,
+        "stored_bytes": 577885,
+        "lines": 14131
+      },
+      "1048576": {
+        "baseline_rss": 19382272,
+        "peak_rss": 197541888,
+        "stored_bytes": 4584250,
+        "lines": 113812
+      }
+    }
+  }
+}

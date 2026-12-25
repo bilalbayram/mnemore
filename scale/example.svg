@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="454" viewBox="0 0 920 454" role="img" aria-labelledby="t d">
+<title id="t">Mnemore bir PyTorch sorusunu nasıl yanıtlıyor?</title>
+<desc id="d">PyTorch 01. Arama output_graph.py dosyasındaki StorageWeakRef çağrısını ve reductions.py içindeki kurucu tanımını getirir. On parçanın toplamı 1.402 token tutar. Model ilk parametrenin storage olduğunu doğru söyler. BM25 ile StorageWeakRef, kaynak olmadan obj yanıtını verir.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#142837}
+.meta{font-size:15px;font-weight:600;letter-spacing:1px;fill:#416070}
+.h{font-size:24px;font-weight:650}
+.mono{font-family:"SFMono-Regular",Consolas,monospace;font-size:18px}
+.file{font-size:17px;fill:#526577}
+.green{fill:#056657;font-weight:bold}
+.result{font-size:20px;font-weight:600}
+</style>
+<rect width="920" height="454" rx="14" fill="#f6f8fa"/>
+<text x="32" y="36" class="meta">PYTORCH · SORU 01</text>
+<text x="888" y="36" class="file" text-anchor="end">1.048.576 kaynak token’ı → 10 parça → 1.402 token</text>
+<text x="32" y="79" class="h">Çağrılan sınıfın kurucusunda self’ten sonraki ilk parametre hangisi?</text>
+<g stroke="#9eb4bf" stroke-width="2" fill="none"><path d="M53 152V245"/><path d="m46 216 7 7 7-7"/></g>
+<g fill="#d8e9ef"><circle cx="53" cy="144" r="20"/><circle cx="53" cy="252" r="20"/></g>
+<g font-size="18" font-weight="600" text-anchor="middle"><text x="53" y="151">1</text><text x="53" y="259">2</text></g>
+<text x="91" y="132" class="file">Çağrı · torch/_dynamo/output_graph.py · satır 3094</text>
+<text x="91" y="167" class="mono">storage = <tspan fill="#245996" font-weight="bold">StorageWeakRef</tspan>(example_value._typed_storage())</text>
+<text x="91" y="237" class="file">Tanım · torch/multiprocessing/reductions.py · satır 33</text>
+<text x="91" y="272" class="mono"><tspan fill="#245996" font-weight="bold">StorageWeakRef</tspan>.__init__(self, <tspan class="green">storage</tspan>)</text>
+<line stroke="#d2dce2" x1="32" x2="888" y1="316" y2="316"/>
+<rect x="32" y="338" width="258" height="88" rx="8" fill="#dbefe7"/>
+<text x="50" y="368" class="green" font-size="17">Mnemore · Doğru</text>
+<text x="50" y="403" class="mono result green">storage</text>
+<text x="335" y="368" class="file">Satır BM25</text>
+<text x="335" y="403" class="mono result">StorageWeakRef</text>
+<text x="659" y="368" class="file">Kaynaksız</text>
+<text x="659" y="403" class="mono result">obj</text>
+</svg>

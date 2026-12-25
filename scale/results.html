@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mnemore · 300 soru</title>
+<style>
+:root{color-scheme:light dark;--ink:var(--foreground,light-dark(#1e2632,#eaf0f8));--dim:var(--muted-foreground,light-dark(#56606c,#aeb6bf));--line:var(--border,light-dark(#dadfe5,#41454b));--m:var(--chart-1,light-dark(#096d69,#45b9b2));--bm:var(--chart-2,light-dark(#4968b0,#98adf7));--no:var(--chart-3,light-dark(#ac6934,#d8985f))}
+*{box-sizing:border-box}
+body{margin:0;padding:0;color:var(--ink);font:14px/1.45 var(--font-sans,system-ui,sans-serif);font-variant-numeric:tabular-nums}
+main{max-width:850px;margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+strong, b{font-weight:630}
+select{max-width:100%;font:inherit;font-size:13px;padding:5px 9px;color:inherit;border:1px solid var(--line);border-radius:7px;background-color:var(--background,Canvas)}
+#n{font-size:13px;color:var(--dim)}
+#chart{margin-top:14px;display:grid;gap:14px}
+.row{display:grid;grid-template-columns:1fr auto;gap:6px 9px;align-items:baseline}
+.name{font-weight:550}
+.score{font-weight:660;white-space:nowrap}
+.score small{display:inline-block;text-align:right;color:var(--dim);font-size:13px;min-width:71px;font-weight:430;margin-left:6px}
+.track{width:100%;height:13px;background:color-mix(in srgb,var(--ink) 7%,transparent);border-radius:4px;grid-column:1/-1;position:relative;overflow:hidden}
+.track:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent calc(100% - 1px),color-mix(in srgb,var(--background,Canvas) 65%,transparent) 0);background-size:25% 100%}
+.bar{height:13px;border-radius:4px}
+#note{font-size:13px;margin:14px 0 0;border-top:1px solid var(--line);padding:11px 0 2px;color:var(--dim)}
+#note b{color:var(--ink)}
+@media(max-width:430px){.name{font-size:13px}.score small{min-width:auto;margin-left:3px;font-size:12px}#chart{gap:11px}header{gap:6px}#n{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<header><select id="filter" aria-label="Soru kümesi">
+<option value="all">1M · Tüm sorular</option>
+<optgroup label="Proje"><option value="pytorch">PyTorch</option><option value="transformers">Transformers</option><option value="ray">Ray</option><option value="tensorflow">TensorFlow</option><option value="pandas">pandas</option></optgroup>
+<optgroup label="Soru türü"><option value="default">Varsayılan değer</option><option value="branch">Koşullu dönüş</option><option value="description">Açıklamadan isim bulma</option><option value="link">Dosyalar arası bağlantı</option></optgroup>
+<optgroup label="Ek analiz"><option value="without_description">Açıklama soruları hariç</option><option value="outside_128k">128K dışından kanıt gerektirenler</option></optgroup>
+<option value="control">128K / 1M · Aynı 60 soru</option>
+</select>
+<span id="n"></span></header>
+<section aria-live="polite" aria-atomic="true"><div id="chart"></div><p id="note"></p></section>
+</main>
+<script>
+const groups={"all":{"windows":{"n":300,"correct":187,"hit_limit":2,"unquoted":196,"avg_source":1380.84,"median_decode_ms":433.94,"all_evidence":214,"any_evidence":259,"median_search_ms":101.814,"correct_with_evidence":153},"matched":{"n":300,"correct":79,"hit_limit":11,"unquoted":85,"avg_source":1374.25,"median_decode_ms":435.59,"all_evidence":90,"any_evidence":230,"median_search_ms":44.544,"correct_with_evidence":48},"closed":{"n":300,"correct":24,"hit_limit":0,"unquoted":26,"avg_source":0,"median_decode_ms":213.62}},"control":{"small":{"n":60,"correct":40,"hit_limit":0,"unquoted":43,"avg_source":1373.63,"median_decode_ms":433.06,"all_evidence":55,"any_evidence":58,"median_search_ms":23.885,"correct_with_evidence":36},"windows":{"n":60,"correct":42,"hit_limit":0,"unquoted":43,"avg_source":1389.95,"median_decode_ms":430.39,"all_evidence":52,"any_evidence":56,"median_search_ms":97.888,"correct_with_evidence":37},"full128":{"n":60,"correct":33,"hit_limit":1,"unquoted":39,"avg_source":131072,"median_decode_ms":12478.31}},"pytorch":{"windows":{"n":60,"correct":37,"hit_limit":0,"unquoted":40,"avg_source":1418.98,"median_decode_ms":424.18,"all_evidence":43,"any_evidence":51,"median_search_ms":100.38,"correct_with_evidence":33},"matched":{"n":60,"correct":17,"hit_limit":4,"unquoted":18,"avg_source":1411.6,"median_decode_ms":436.98,"all_evidence":19,"any_evidence":45,"median_search_ms":43.801,"correct_with_evidence":14},"closed":{"n":60,"correct":5,"hit_limit":0,"unquoted":5,"avg_source":0,"median_decode_ms":214.07}},"transformers":{"windows":{"n":60,"correct":37,"hit_limit":0,"unquoted":37,"avg_source":1488.6,"median_decode_ms":495.84,"all_evidence":38,"any_evidence":52,"median_search_ms":151.367,"correct_with_evidence":24},"matched":{"n":60,"correct":18,"hit_limit":0,"unquoted":18,"avg_source":1481.13,"median_decode_ms":466.97,"all_evidence":6,"any_evidence":49,"median_search_ms":43.335,"correct_with_evidence":4},"closed":{"n":60,"correct":7,"hit_limit":0,"unquoted":7,"avg_source":0,"median_decode_ms":214.17}},"ray":{"windows":{"n":60,"correct":39,"hit_limit":0,"unquoted":42,"avg_source":1313.68,"median_decode_ms":430.73,"all_evidence":46,"any_evidence":56,"median_search_ms":103.906,"correct_with_evidence":32},"matched":{"n":60,"correct":15,"hit_limit":1,"unquoted":16,"avg_source":1307.95,"median_decode_ms":439.67,"all_evidence":20,"any_evidence":45,"median_search_ms":44.743,"correct_with_evidence":9},"closed":{"n":60,"correct":3,"hit_limit":0,"unquoted":3,"avg_source":0,"median_decode_ms":213.51}},"tensorflow":{"windows":{"n":60,"correct":38,"hit_limit":1,"unquoted":41,"avg_source":1382.62,"median_decode_ms":437.45,"all_evidence":51,"any_evidence":56,"median_search_ms":110.776,"correct_with_evidence":36},"matched":{"n":60,"correct":12,"hit_limit":5,"unquoted":14,"avg_source":1376.13,"median_decode_ms":440.22,"all_evidence":24,"any_evidence":49,"median_search_ms":49.282,"correct_with_evidence":9},"closed":{"n":60,"correct":3,"hit_limit":0,"unquoted":4,"avg_source":0,"median_decode_ms":214.18}},"pandas":{"windows":{"n":60,"correct":36,"hit_limit":1,"unquoted":36,"avg_source":1300.32,"median_decode_ms":379.68,"all_evidence":36,"any_evidence":44,"median_search_ms":82.259,"correct_with_evidence":28},"matched":{"n":60,"correct":17,"hit_limit":1,"unquoted":19,"avg_source":1294.43,"median_decode_ms":380.02,"all_evidence":21,"any_evidence":42,"median_search_ms":39.809,"correct_with_evidence":12},"closed":{"n":60,"correct":6,"hit_limit":0,"unquoted":7,"avg_source":0,"median_decode_ms":160.6}},"default":{"windows":{"n":80,"correct":61,"hit_limit":0,"unquoted":70,"avg_source":1393.74,"median_decode_ms":404.77,"all_evidence":49,"any_evidence":68,"median_search_ms":94.137,"correct_with_evidence":42},"matched":{"n":80,"correct":34,"hit_limit":4,"unquoted":40,"avg_source":1387.03,"median_decode_ms":378.55,"all_evidence":25,"any_evidence":54,"median_search_ms":40.691,"correct_with_evidence":15},"closed":{"n":80,"correct":11,"hit_limit":0,"unquoted":13,"avg_source":0,"median_decode_ms":164.96}},"branch":{"windows":{"n":80,"correct":28,"hit_limit":0,"unquoted":28,"avg_source":1386.99,"median_decode_ms":461.34,"all_evidence":75,"any_evidence":76,"median_search_ms":106.064,"correct_with_evidence":28},"matched":{"n":80,"correct":7,"hit_limit":1,"unquoted":7,"avg_source":1381.06,"median_decode_ms":442.22,"all_evidence":26,"any_evidence":70,"median_search_ms":48.321,"correct_with_evidence":7},"closed":{"n":80,"correct":0,"hit_limit":0,"unquoted":0,"avg_source":0,"median_decode_ms":219.28}},"description":{"windows":{"n":80,"correct":74,"hit_limit":0,"unquoted":74,"avg_source":1388.62,"median_decode_ms":442.23,"all_evidence":73,"any_evidence":80,"median_search_ms":93.394,"correct_with_evidence":71},"matched":{"n":80,"correct":32,"hit_limit":0,"unquoted":32,"avg_source":1381.85,"median_decode_ms":491.99,"all_evidence":38,"any_evidence":80,"median_search_ms":41.437,"correct_with_evidence":25},"closed":{"n":80,"correct":6,"hit_limit":0,"unquoted":6,"avg_source":0,"median_decode_ms":229.34}},"link":{"windows":{"n":60,"correct":24,"hit_limit":2,"unquoted":24,"avg_source":1345.07,"median_decode_ms":377.85,"all_evidence":17,"any_evidence":35,"median_search_ms":113.067,"correct_with_evidence":12},"matched":{"n":60,"correct":6,"hit_limit":6,"unquoted":6,"avg_source":1338,"median_decode_ms":387.3,"all_evidence":1,"any_evidence":26,"median_search_ms":48.312,"correct_with_evidence":1},"closed":{"n":60,"correct":7,"hit_limit":0,"unquoted":7,"avg_source":0,"median_decode_ms":109.96}},"without_description":{"windows":{"n":220,"correct":113,"hit_limit":2,"unquoted":122,"avg_source":1378.01,"median_decode_ms":425.48,"all_evidence":141,"any_evidence":179,"median_search_ms":104.689,"correct_with_evidence":82},"matched":{"n":220,"correct":47,"hit_limit":11,"unquoted":53,"avg_source":1371.49,"median_decode_ms":398.34,"all_evidence":52,"any_evidence":150,"median_search_ms":45.125,"correct_with_evidence":23},"closed":{"n":220,"correct":18,"hit_limit":0,"unquoted":20,"avg_source":0,"median_decode_ms":163.36}},"outside_128k":{"windows":{"n":240,"correct":145,"hit_limit":2,"unquoted":153,"avg_source":1378.56,"median_decode_ms":437.03,"all_evidence":162,"any_evidence":203,"median_search_ms":103.587,"correct_with_evidence":116},"matched":{"n":240,"correct":63,"hit_limit":7,"unquoted":69,"avg_source":1371.98,"median_decode_ms":434.29,"all_evidence":69,"any_evidence":182,"median_search_ms":44.858,"correct_with_evidence":38},"closed":{"n":240,"correct":20,"hit_limit":0,"unquoted":21,"avg_source":0,"median_decode_ms":213.49}}};
+const field=document.getElementById("filter");
+const fmt=new Intl.NumberFormat("tr-TR",{minimumFractionDigits:1,maximumFractionDigits:1});
+const names={windows:"Mnemore · 1M",matched:"Satır BM25 · 1M",closed:"Kaynaksız",small:"Mnemore · 128K",full128:"Tam metin · 128K"};
+const palette={windows:"--m",matched:"--bm",closed:"--no",small:"--bm",full128:"--no"};
+function draw(){
+ let key=field.value, g=groups[key], ctl=key==="control", total=g.windows.n;
+ document.getElementById("n").textContent=total+" soru · Tam eşleşme";
+ document.getElementById("chart").innerHTML=(ctl?["small","windows","full128"]:["windows","matched","closed"]).map(k=>{
+ const v=g[k],pct=v.correct/total*100;
+ return '<div class="row"><span class="name">'+names[k]+'</span><span class="score">%'+fmt.format(pct)+' <small>'+v.correct+' / '+total+'</small></span><div class="track" aria-hidden="true"><div class="bar" style="width:'+pct+'%;background:var('+palette[k]+')"></div></div></div>';
+ }).join("");
+ document.getElementById("note").innerHTML=ctl?
+ 'Bu 60 sorunun tüm kanıtları ilk 131.072 token içinde. Dosyalar arası sorular bu karşılaştırmaya dahil değil.':
+ 'Tüm işaretli satırları Mnemore <b>'+g.windows.all_evidence+'</b>, satır BM25 <b>'+g.matched.all_evidence+'</b> soruda buldu. Modele ortalama <b>'+fmt.format(g.windows.avg_source)+'</b> ve <b>'+fmt.format(g.matched.avg_source)+'</b> kaynak token’ı gönderildi.';
+}
+field.addEventListener("change",draw);draw();
+</script></body></html>
