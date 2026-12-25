@@ -1,71 +1,114 @@
 # Mnemore
 
-**Remember more. Load less.**
+**Remember more. Load less.** Local code retrieval for language models.
 
 [![Verify research artifacts](https://github.com/bilalbayram/mnemore/actions/workflows/verify.yml/badge.svg)](https://github.com/bilalbayram/mnemore/actions/workflows/verify.yml) [![License MIT + No Claude](https://img.shields.io/badge/license-MIT_%2B_No_Claude-147c68)](LICENSE)
 
-[Research report](docs/report.md) · [Türkçe rapor](docs/translations/report.tr.md) · [Methodology](docs/methodology.md) · [All 252 answers](results/v1.0.0/processed/answers.csv) · [Colab notebooks](notebooks/)
+[Try it locally](#try-it-locally) · [Results](#results) · [Research report](docs/report.md) · [Türkçe rapor](docs/translations/report.tr.md) · [Reproduce the study](#reproduce-the-study)
 
-Mnemore searches a codebase for the lines that matter to a question. It brings along surrounding code and follows selected references to definitions in other files. The model reads those excerpts, while the search runs locally over the full source sample.
+## Abstract
 
-## What we found
+How much code does a model need to read to answer a question? **Mnemore** keeps the code locally and indexes each line with its file path and enclosing function or class. It ranks lines by the words they share with the question, giving rare matches more weight. It then adds nearby code and follows selected names to a unique definition in another file. The model reads up to ten excerpts within a 1,536-token context budget, followed by the question.
 
-**Qwen3-4B saw about 1% of the sampled code per question on average and answered 29 of 36 questions correctly.** The same model got 27 right with the full context. We tested one 131,072-token sample each from Django, pytest and Rich. The two-answer gap is too small to establish a general advantage.
-
-![Exact matches out of 36. Mnemore 29, full context 27, matched BM25 22, six-line BM25 13, no source 8, source tail 7, Hybrid CLS-v2 before fallback 6.](results/v1.0.0/charts/accuracy.svg)
-
-Peak PyTorch GPU allocation was 8.17 GiB for Mnemore and 18.04 GiB for full context on an NVIDIA L4. Full context also used host memory for 20 of 36 KV cache layers. Mnemore retains the source and a searchable index, so its memory use grows with the repository.
-
-[Explore the interactive chart](https://github.com/bilalbayram/mnemore/releases/download/v1.1.0/comparison.html) by downloading the file and opening it locally. [Inspect the paired results](results/v1.0.0/processed/results.json) to see where each method succeeded.
+We asked Qwen3-4B 36 hand-written questions about Django, pytest and Rich, using a 131,072-token sample per project. With Mnemore, **29 of 36 answers matched exactly** using **1,290 context tokens on average**, about 1% of full context. The same model got 27 right with the entire sample and 22 with BM25 under matched token budgets. This small study cannot establish a general advantage over full context.
 
 ## How retrieval works
 
-```mermaid
-flowchart LR
-    A[Source files] --> B[Line and symbol index]
-    B --> C[Rank matching lines]
-    Q[Question] --> C
-    C --> D[Add nearby code and definitions]
-    D --> E[Fit the token budget]
-    E --> F[Model answers the question]
-    Q --> F
-```
+Django checks the length of a possible URL in one file and defines the limit in another. [Question D10](datasets/questions.tsv#L11) asks for the number without naming the constant.
 
-For example, a question about an exception's superclass can require both the line that raises the exception and a class declaration in another file. [Question R11](docs/report.md#inspect-a-success-and-a-failure) shows why even finding both lines can still lead to a wrong answer.
+![Django D10. A check in html.py uses MAX_URL_LENGTH. Mnemore follows that name to http.py, which sets it to 2048. Qwen3-4B receives ten excerpts totaling 1,250 tokens and answers 2048.](results/v1.0.0/charts/d10.svg)
 
-## Verify the published run
+1. **Find the check.** Terms such as `middle` and `simple` lead to [the comparison in `html.py`](https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/utils/html.py#L356). Matches in the enclosing scope and file path also contribute to the score.
+2. **Follow the name.** The surrounding code mentions `MAX_URL_LENGTH`. The index has exactly one definition for that name, [in `http.py`](https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/utils/http.py#L40). Mnemore includes that passage too.
+3. **Fit the prompt.** The [retriever](src/mnemore/retrieval.py) skips heavily overlapping passages and any that exceed the remaining budget. Here, 1,250 tokens of excerpts plus three chat tokens used 1,253 of the 1,536 tokens available before the question. Qwen answered `2048`. It also answered `2048` with matched BM25 and `500` with full context.
+
+## Try it locally
+
+This miniature version of D10 runs with Python 3.11 and the standard library. The query mentions only `handle_word`. Look for the constant from the second file in the output.
 
 ```sh
 git clone https://github.com/bilalbayram/mnemore.git
 cd mnemore
-make verify
+PYTHONPATH=src python3 - <<'PY'
+from mnemore import Neighborhoods
+
+files = {
+    "html.py": "def handle_word(middle):\n    return len(middle) <= MAX_URL_LENGTH",
+    "http.py": "MAX_URL_LENGTH = 2048",
+}
+text, spans = Neighborhoods(files).search("handle_word", count=len, budget=200)
+print(text)
+print(spans)
+PY
 ```
 
-The checks run offline using the Python standard library. They validate the recorded answers, regenerate the report files, check both notebooks against their sources and run the offline tests. With Python 3.11 and no Make, use `python3 -B -m scripts.verify` for the artifact checks.
+```text
+# File: http.py (line 1)
+MAX_URL_LENGTH = 2048
 
-## Try a question locally
+# File: html.py (line 1)
+def handle_word(middle):
+    return len(middle) <= MAX_URL_LENGTH
+
+[('http.py', 1, 1), ('html.py', 1, 2)]
+```
+
+`len` counts characters in this example. The study uses Qwen’s tokenizer. The [local search](src/mnemore/retrieval.py) returns excerpts and line ranges. A separate [generation step](experiments/benchmark.py) asks the model for an answer.
+
+<details>
+<summary>Replay the original D10 search on Django without model weights</summary>
+
+From the repository root, install the local dependencies and fetch the pinned sources and tokenizer.
 
 ```sh
 python3.11 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt -e .
 make prepare
-.venv/bin/python -m scripts.inspect_evidence django "What is ASGIRequest.body_receive_timeout?" --links
+.venv/bin/python -m scripts.inspect_evidence django \
+  "In Django Urlizer.handle_word, what is the numeric maximum length of middle allowed for the simple URL regex test? Give an integer." --links
 ```
 
-This downloads pinned source snapshots and a tokenizer. The command displays the passages and their GitHub links without downloading model weights. Run `make test` for the complete local suite.
+The first line should read `131072 source tokens; 1250 selected; 10 excerpts`. The output includes the source links for `html.py` lines 353–370 and `http.py` lines 39–52.
 
-## Replay on Colab
+</details>
 
-Use a dedicated GPU session for each notebook. Both can spend compute credits and request disconnection on completion.
+## Results
 
-1. [Benchmark and GPU-only full context](https://colab.research.google.com/github/bilalbayram/mnemore/blob/v1.1.0/notebooks/01-benchmark.ipynb)
-2. [CPU-backed full context and matched-budget BM25](https://colab.research.google.com/github/bilalbayram/mnemore/blob/v1.1.0/notebooks/02-full-context.ipynb)
+Each method answered the same 12 questions per project. We trimmed whitespace and compared the entire answer, including case and punctuation. Token counts include the three-token chat prefix and exclude the question and answer.
+
+![Exact matches out of 36. Mnemore 29, full context 27, matched BM25 22, six-line BM25 13, no source 8, source tail 7, Hybrid CLS-v2 before fallback 6.](results/v1.0.0/charts/accuracy.svg)
+
+**Does the choice of lines matter?** BM25 ranks individual lines by keyword relevance. Replacing its six-line limit with Mnemore’s token allowance for each question raised its score from 13 to 22. On the nine questions spanning two files, matched BM25 got seven right and Mnemore got six. [All 252 answers](results/v1.0.0/processed/answers.csv) · [Download the interactive chart](https://github.com/bilalbayram/mnemore/releases/download/v1.1.0/comparison.html)
+
+### Which questions changed?
+
+Qwen answered 24 questions correctly with both Mnemore and full context. It got five more right with Mnemore alone and three with full context alone. Each column gives the question number within a project. For example, column 10 in the Django row is D10.
+
+![Question-by-question comparison. Mnemore alone got D06, D10, P01, P07 and R04 right. Full context alone got P11, R06 and R09 right. Both missed P10, R02, R10 and R11.](results/v1.0.0/charts/paired.svg)
+
+**Finding the evidence can still lead to a wrong answer.** In [Rich R11](docs/report.md#inspect-a-success-and-a-failure), Mnemore retrieved both `raise errors.NoAltScreen(...)` and `class NoAltScreen(ConsoleError)`. Asked for the superclass, Qwen answered `NoAltScreen`. The expected answer was `ConsoleError`.
+
+### How much GPU memory did it use?
+
+![Mnemore used 1,290 context tokens on average and peaked at 8.17 GiB on the GPU. Full context used 131,075 tokens and peaked at 18.04 GiB.](results/v1.0.0/charts/memory.svg)
+
+The model weights alone account for much of the GPU memory. Even with no source code, peak PyTorch allocation reached 7.53 GiB on the NVIDIA L4. The chart excludes host memory. Full context kept 20 of 36 KV cache layers on the CPU. Mnemore keeps the source and index locally, so its memory use grows with the input. [Measurement details](docs/report.md#how-much-memory-did-the-model-use)
+
+## Reproduce the study
+
+| Goal | From the repository root | Requirements |
+| --- | --- | --- |
+| Verify the published run | `make verify` checks all 252 answers, figures and notebooks, then runs the offline tests | Python 3.11 and Make, offline |
+| Inspect the evidence | [Replay a search](#try-it-locally) or run [the local suite](docs/methodology.md#prepare-the-cpu-environment) | CPU, pinned sources and tokenizer |
+| Generate new answers | [First Colab run](https://colab.research.google.com/github/bilalbayram/mnemore/blob/v1.1.0/notebooks/01-benchmark.ipynb) and [full context with matched BM25](https://colab.research.google.com/github/bilalbayram/mnemore/blob/v1.1.0/notebooks/02-full-context.ipynb) | Dedicated GPU runtimes, may consume paid credits |
+
+Without Make, run `python3 -B -m scripts.verify` for the artifact checks. The [methodology](docs/methodology.md) covers hardware, time limits, and how to save Colab output. Each notebook requests disconnection when it finishes.
 
 ## Repository guide
 
 | Location | Contents |
 | --- | --- |
-| [src/mnemore](src/mnemore/) | Source memory, retrieval and prefix cache |
+| [src/mnemore](src/mnemore/) | Source snapshots, retrieval and prefix cache |
 | [experiments](experiments/) | Corpus construction, scoring inputs and model runs |
 | [datasets](datasets/) | Questions, answer keys, hashes and pinned evidence lines |
 | [results/v1.0.0](results/v1.0.0/) | Original raw measurements, processed answers and charts |

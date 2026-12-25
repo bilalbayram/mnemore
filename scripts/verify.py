@@ -6,11 +6,12 @@ import csv
 import json
 import tempfile
 from pathlib import Path
+from xml.etree import ElementTree
 
 from experiments.corpus import PROJECTS
 from experiments.paths import CHARTS, NOTEBOOKS, PROCESSED
 from scripts import build_notebooks, chart, results
-from scripts.figure import figure
+from scripts.figure import figures
 from scripts.results import LABELS, checked
 
 OUTPUTS = (PROCESSED / "results.json", PROCESSED / "answers.csv", CHARTS / "comparison.html")
@@ -57,9 +58,12 @@ def main() -> None:
         total = sum(c["outputs"][name]["strict"] for c in items)
         assert total == table["groups"]["all"][name]["correct"]
         print(f"{name:10} {total:2d} / {len(items)}")
-    assert (CHARTS / "accuracy.svg").read_text(encoding="utf-8") == figure(table), (
-        "Stale README chart"
-    )
+    for filename, svg in figures(table).items():
+        root = ElementTree.fromstring(svg)
+        assert root.findtext("{*}title") and root.findtext("{*}desc"), filename
+        assert (CHARTS / filename).read_text(encoding="utf-8") == svg, (
+            f"Stale figure {filename}. Run make figures."
+        )
     check_notebooks()
     with tempfile.TemporaryDirectory() as temp:
         work = Path(temp)
@@ -72,7 +76,7 @@ def main() -> None:
                 actual = actual.replace(b"\r\n", b"\n")
             assert actual == expected, f"Rebuilt {path.name} differs from the published artifact"
     print(
-        f"Verified {len(items) * len(LABELS)} answers, both notebooks, the README figure and all three original outputs."
+        f"Verified {len(items) * len(LABELS)} answers, both notebooks, the README figures and all three original outputs."
     )
 
 

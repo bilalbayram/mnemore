@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 998 234" width="998" height="234" role="img" aria-labelledby="title desc">
+<title id="title">Mean context length and peak GPU allocation on the NVIDIA L4</title>
+<desc id="desc">With Mnemore, Qwen used 0.98% of the full context length and 45.3% of its peak GPU allocation. The chart excludes host memory.</desc>
+<rect width="998" height="234" rx="20" fill="#101d29"/>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" fill="#edf4f9">
+<g fill="#a9c3d1" font-size="15" font-weight="600" letter-spacing="1.4">
+<text x="30" y="39">NVIDIA L4</text>
+<text x="215" y="39">MEAN CONTEXT TOKENS</text>
+<text x="606" y="39">PEAK GPU ALLOCATION</text></g>
+<path d="M30 57 H968 M30 167 H968 M586 21 V214" stroke="#344959"/>
+<text x="30" y="94" font-size="21" fill="#5ce3bf" font-weight="600">Mnemore</text>
+<rect x="215" y="79" width="235" height="16" rx="3" fill="#263947"/>
+<rect x="215" y="79" width="2.31" height="16" rx="1.16" fill="#5ce3bf"/>
+<text x="558" y="94" font-size="21" text-anchor="end">1,290</text>
+<rect x="606" y="79" width="224" height="16" rx="3" fill="#263947"/>
+<rect x="606" y="79" width="101.47" height="16" rx="3.00" fill="#5ce3bf"/>
+<text x="968" y="94" font-size="21" text-anchor="end">8.17 GiB</text>
+<text x="30" y="142" font-size="21" fill="#86bfff" font-weight="600">Full context</text>
+<rect x="215" y="127" width="235" height="16" rx="3" fill="#263947"/>
+<rect x="215" y="127" width="235.00" height="16" rx="3.00" fill="#86bfff"/>
+<text x="558" y="142" font-size="21" text-anchor="end">131,075</text>
+<rect x="606" y="127" width="224" height="16" rx="3" fill="#263947"/>
+<rect x="606" y="127" width="224.00" height="16" rx="3.00" fill="#86bfff"/>
+<text x="968" y="142" font-size="21" text-anchor="end">18.04 GiB</text>
+<text x="30" y="208" font-size="19" fill="#b7ceda">Mnemore as a share of full context</text>
+<text x="558" y="209" font-size="27" font-weight="600" text-anchor="end" fill="#5ce3bf">0.98%</text>
+<text x="968" y="209" font-size="27" font-weight="600" text-anchor="end" fill="#5ce3bf">45.3%</text>
+</g></svg>

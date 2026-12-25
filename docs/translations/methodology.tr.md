@@ -31,6 +31,17 @@ Kanıt kapsaması, işaretlenen tüm satırların gerçekten getirildiği soru s
 6. **Tam 128K** ilk oturumda tüm KV önbelleğini GPU’da tutmayı dener. Ek oturumda aynı girdinin bf16 anahtar ve değerleri katman bazında CPU ve GPU arasında paylaştırılır. Her katmanda 131.075 konum doğrulanır. Dikkat işlemi tüm diziyi kullanır. Yalnızca pozisyon bazlı MLP, geçici bellek tüketimini azaltmak için 4.096 token’lık parçalara ayrılır. Sorgudan sonra soruya ve yanıta ait KV ekleri silinir. CPU aktarımından etkilenen sorgu süresi büyük GPU üzerinde tam bağlamın hızını temsil etmez.
 7. **Hybrid CLS-v2** orijinal kodun 32 MiB kayıt bütçesini, 1.024 token’lık parçaları, bir uyarlama adımını ve en çok 1.536 token’lık episodik bağlamı kullanır. Aranacak hedef sembol listesi boş bırakılır. Bu, sıkıştırılmış oturumun tek başına verdiği cevabı ölçer. Dışarıya yönlendirme mekanizmasının başarısını ölçmez.
 
+## Kod parçaları nasıl seçiliyor?
+
+[Arama kodu](../../src/mnemore/retrieval.py) soruyu ve dizini kullanır. Doğru yanıtı, soru numarasını ve kanıt satırlarını görmez.
+
+1. **Dizin oluşturma.** Mnemore boş olmayan satırları tarar. Alt çizgi içeren adları hem bütün olarak hem de parçalarına ayırarak kaydeder. Satırın girintisinden hangi sınıf veya fonksiyonun içinde olduğunu çıkarır. Fonksiyonların, sınıfların ve büyük harfle yazılan sabitlerin konumlarını da kaydeder.
+2. **Sıralama.** Aday satırda sorudaki sözcüklerden en az biri geçmelidir. Dizindeki `N` satırın `df` tanesinde geçen sözcüğün ağırlığı `log((N + 1) / (df + 1))` olur. Satırdaki eşleşme tam ağırlık alır. Sınıf veya fonksiyon adındaki ek eşleşmeler %56, dosya yolundakiler %24 ağırlık alır. Her sözcük bir satır için en fazla bir kez sayılır.
+3. **Çevredeki satırları ekleme.** Mnemore en çok üç eşleşmenin çevresinden beş satır öncesine ve on iki satır sonrasına kadar kod alır. Yakında geçen bir adın tek tanımı başka dosyadaysa o tanımı da getirmeyi dener. En fazla beş başvuruyu değerlendirir. Eklediği tanımlardaki adları yeniden izlemez.
+4. **Uzunluk sınırı.** Merkez satırı daha önce seçilmişse, satırların yarıdan fazlası tekrarlanıyorsa veya parça bütçeye sığmıyorsa Mnemore o parçayı atlar. Kalan alanı daha kısa parçalarla doldurur. En fazla on parça seçer. Dosya adları ve başlangıç satır numaraları 1.533 token’lık bütçeye dahildir. İlk seçilen parça sorunun hemen önüne gelir.
+
+[D10 örneği](report.tr.md#bir-sorunun-izini-sürelim) bu adımları iki dosya üzerinde gösteriyor. Dört SVG grafiğini kayıtlı ölçümlerden üretmek için `make figures` komutunu kullanabilirsiniz.
+
 ## Yeniden çalıştırma
 
 Yerel betikler Python 3.11 ile sınandı. Yeni bir dizine çıkartılmış kopyada çalışın. İlk hazırlık Git, ağ erişimi ve sabitlenmiş tokenizer dosyalarını gerektirir. Yerel testler büyük modelin ağırlıklarını indirmez. Küçük rastgele model yalnızca çalışma ve önbellek denetimleri içindir.

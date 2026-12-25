@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 998 292" width="998" height="292" role="img" aria-labelledby="paired-title paired-desc">
+<title id="paired-title">Mnemore and full context, exact matches by question</title>
+<desc id="paired-desc">Mnemore only (5) — D06, D10, P01, P07, R04. Full context only (3) — P11, R06, R09. Both correct (24) — D01, D02, D03, D04, D05, D07, D08, D09, D11, D12, P02, P03, P04, P05, P06, P08, P09, P12, R01, R03, R05, R07, R08, R12. Both wrong (4) — P10, R02, R10, R11.</desc>
+<rect width="998" height="292" rx="20" fill="#101d29"/>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+<g transform="translate(46 39)" fill="#5ce3bf"><path d="M0 -16 16 0 0 16 -16 0Z"/>
+<text x="25" y="8" font-size="20" fill="#edf4f9"><tspan fill="#5ce3bf" font-size="27" font-weight="700">5</tspan><tspan dx="10">Mnemore only</tspan></text></g>
+<g transform="translate(298 39)" fill="#86bfff"><rect x="-13" y="-13" width="26" height="26" rx="4"/>
+<text x="25" y="8" font-size="20" fill="#edf4f9"><tspan fill="#86bfff" font-size="27" font-weight="700">3</tspan><tspan dx="10">Full context only</tspan></text></g>
+<g transform="translate(569 39)" fill="#91a9bc"><circle r="8"/>
+<text x="25" y="8" font-size="20" fill="#edf4f9"><tspan fill="#91a9bc" font-size="27" font-weight="700">24</tspan><tspan dx="10">Both correct</tspan></text></g>
+<g transform="translate(800 39)" fill="#f1b99e"><path d="M-8 -8 8 8M8 -8 -8 8" stroke="#f1b99e" stroke-width="4" stroke-linecap="round"/>
+<text x="25" y="8" font-size="20" fill="#edf4f9"><tspan fill="#f1b99e" font-size="27" font-weight="700">4</tspan><tspan dx="10">Both wrong</tspan></text></g>
+<path d="M30 77H968 M174 96V270" stroke="#344959"/>
+<g fill="#a9c3d1" font-weight="600">
+<text x="30" y="113" font-size="15" letter-spacing="1.5">PROJECT</text>
+<text x="214" y="113" font-size="18" text-anchor="middle">01</text>
+<text x="280" y="113" font-size="18" text-anchor="middle">02</text>
+<text x="346" y="113" font-size="18" text-anchor="middle">03</text>
+<text x="412" y="113" font-size="18" text-anchor="middle">04</text>
+<text x="478" y="113" font-size="18" text-anchor="middle">05</text>
+<text x="544" y="113" font-size="18" text-anchor="middle">06</text>
+<text x="610" y="113" font-size="18" text-anchor="middle">07</text>
+<text x="676" y="113" font-size="18" text-anchor="middle">08</text>
+<text x="742" y="113" font-size="18" text-anchor="middle">09</text>
+<text x="808" y="113" font-size="18" text-anchor="middle">10</text>
+<text x="874" y="113" font-size="18" text-anchor="middle">11</text>
+<text x="940" y="113" font-size="18" text-anchor="middle">12</text>
+</g>
+<text x="30" y="157" font-size="21" fill="#edf4f9">Django</text>
+<text x="149" y="156" font-size="17" fill="#a9c3d1" text-anchor="end">(D)</text>
+<g transform="translate(214 150)" fill="#91a9bc"><title>D01 · Both correct</title><circle r="8"/></g>
+<g transform="translate(280 150)" fill="#91a9bc"><title>D02 · Both correct</title><circle r="8"/></g>
+<g transform="translate(346 150)" fill="#91a9bc"><title>D03 · Both correct</title><circle r="8"/></g>
+<g transform="translate(412 150)" fill="#91a9bc"><title>D04 · Both correct</title><circle r="8"/></g>
+<g transform="translate(478 150)" fill="#91a9bc"><title>D05 · Both correct</title><circle r="8"/></g>
+<g transform="translate(544 150)" fill="#5ce3bf"><title>D06 · Mnemore only</title><path d="M0 -16 16 0 0 16 -16 0Z"/></g>
+<g transform="translate(610 150)" fill="#91a9bc"><title>D07 · Both correct</title><circle r="8"/></g>
+<g transform="translate(676 150)" fill="#91a9bc"><title>D08 · Both correct</title><circle r="8"/></g>
+<g transform="translate(742 150)" fill="#91a9bc"><title>D09 · Both correct</title><circle r="8"/></g>
+<g transform="translate(808 150)" fill="#5ce3bf"><title>D10 · Mnemore only</title><path d="M0 -16 16 0 0 16 -16 0Z"/></g>
+<g transform="translate(874 150)" fill="#91a9bc"><title>D11 · Both correct</title><circle r="8"/></g>
+<g transform="translate(940 150)" fill="#91a9bc"><title>D12 · Both correct</title><circle r="8"/></g>
+<text x="30" y="209" font-size="21" fill="#edf4f9">pytest</text>
+<text x="149" y="208" font-size="17" fill="#a9c3d1" text-anchor="end">(P)</text>
+<g transform="translate(214 202)" fill="#5ce3bf"><title>P01 · Mnemore only</title><path d="M0 -16 16 0 0 16 -16 0Z"/></g>
+<g transform="translate(280 202)" fill="#91a9bc"><title>P02 · Both correct</title><circle r="8"/></g>
+<g transform="translate(346 202)" fill="#91a9bc"><title>P03 · Both correct</title><circle r="8"/></g>
+<g transform="translate(412 202)" fill="#91a9bc"><title>P04 · Both correct</title><circle r="8"/></g>
+<g transform="translate(478 202)" fill="#91a9bc"><title>P05 · Both correct</title><circle r="8"/></g>
+<g transform="translate(544 202)" fill="#91a9bc"><title>P06 · Both correct</title><circle r="8"/></g>
+<g transform="translate(610 202)" fill="#5ce3bf"><title>P07 · Mnemore only</title><path d="M0 -16 16 0 0 16 -16 0Z"/></g>
+<g transform="translate(676 202)" fill="#91a9bc"><title>P08 · Both correct</title><circle r="8"/></g>
+<g transform="translate(742 202)" fill="#91a9bc"><title>P09 · Both correct</title><circle r="8"/></g>
+<g transform="translate(808 202)" fill="#f1b99e"><title>P10 · Both wrong</title><path d="M-8 -8 8 8M8 -8 -8 8" stroke="#f1b99e" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="translate(874 202)" fill="#86bfff"><title>P11 · Full context only</title><rect x="-13" y="-13" width="26" height="26" rx="4"/></g>
+<g transform="translate(940 202)" fill="#91a9bc"><title>P12 · Both correct</title><circle r="8"/></g>
+<text x="30" y="261" font-size="21" fill="#edf4f9">Rich</text>
+<text x="149" y="260" font-size="17" fill="#a9c3d1" text-anchor="end">(R)</text>
+<g transform="translate(214 254)" fill="#91a9bc"><title>R01 · Both correct</title><circle r="8"/></g>
+<g transform="translate(280 254)" fill="#f1b99e"><title>R02 · Both wrong</title><path d="M-8 -8 8 8M8 -8 -8 8" stroke="#f1b99e" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="translate(346 254)" fill="#91a9bc"><title>R03 · Both correct</title><circle r="8"/></g>
+<g transform="translate(412 254)" fill="#5ce3bf"><title>R04 · Mnemore only</title><path d="M0 -16 16 0 0 16 -16 0Z"/></g>
+<g transform="translate(478 254)" fill="#91a9bc"><title>R05 · Both correct</title><circle r="8"/></g>
+<g transform="translate(544 254)" fill="#86bfff"><title>R06 · Full context only</title><rect x="-13" y="-13" width="26" height="26" rx="4"/></g>
+<g transform="translate(610 254)" fill="#91a9bc"><title>R07 · Both correct</title><circle r="8"/></g>
+<g transform="translate(676 254)" fill="#91a9bc"><title>R08 · Both correct</title><circle r="8"/></g>
+<g transform="translate(742 254)" fill="#86bfff"><title>R09 · Full context only</title><rect x="-13" y="-13" width="26" height="26" rx="4"/></g>
+<g transform="translate(808 254)" fill="#f1b99e"><title>R10 · Both wrong</title><path d="M-8 -8 8 8M8 -8 -8 8" stroke="#f1b99e" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="translate(874 254)" fill="#f1b99e"><title>R11 · Both wrong</title><path d="M-8 -8 8 8M8 -8 -8 8" stroke="#f1b99e" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="translate(940 254)" fill="#91a9bc"><title>R12 · Both correct</title><circle r="8"/></g>
+</g></svg>

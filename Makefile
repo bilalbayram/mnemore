@@ -2,7 +2,7 @@ PYTHON ?= $(if $(wildcard .venv/bin/python),.venv/bin/python,python3)
 export PYTHONPATH := $(CURDIR)/src$(if $(PYTHONPATH),:$(PYTHONPATH))
 export PYTHONUTF8 := 1
 
-.PHONY: verify prepare test notebooks measure
+.PHONY: verify prepare test notebooks figures measure
 verify:
 	$(PYTHON) -B -m scripts.verify
 	$(PYTHON) -B -m unittest -v tests.test_offline
@@ -15,6 +15,9 @@ test: verify
 
 notebooks:
 	$(PYTHON) -m scripts.build_notebooks
+
+figures:
+	$(PYTHON) -m scripts.figure
 
 measure:
 	$(PYTHON) -m experiments.local
