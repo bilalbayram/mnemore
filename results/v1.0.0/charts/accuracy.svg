@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 998 446" width="998" height="446" role="img" aria-labelledby="title desc">
+<title id="title">Exact matches on the same 36 code questions</title>
+<desc id="desc">Each bar shows correct answers. The last column gives mean tokens before the question.</desc>
+<rect width="998" height="446" rx="20" fill="#101d29"/>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+<g fill="#a9c3d1" font-size="15" font-weight="600" letter-spacing="1.5">
+<text x="30" y="39">METHOD</text>
+<text x="303" y="39">EXACT MATCHES</text>
+<text x="966" y="39" text-anchor="end">MEAN TOKENS</text></g>
+<path d="M30 58 H968 M30 386 H968" stroke="#344959"/>
+<rect x="303" y="78" width="417" height="16" rx="4" fill="#263947"/>
+<rect x="303" y="78" width="335.92" height="16" rx="4" fill="#5ce3bf"/>
+<g fill="#78efd2" font-size="21" font-weight="650">
+<text x="30" y="93">Mnemore</text>
+<text x="812" y="93" text-anchor="end">29/36</text>
+<text x="966" y="93" text-anchor="end">1,290</text></g>
+<rect x="303" y="122" width="417" height="16" rx="4" fill="#263947"/>
+<rect x="303" y="122" width="312.75" height="16" rx="4" fill="#86bfff"/>
+<g fill="#edf4f9" font-size="21" font-weight="450">
+<text x="30" y="137">Full context</text>
+<text x="812" y="137" text-anchor="end">27/36</text>
+<text x="966" y="137" text-anchor="end">131,075</text></g>
+<rect x="303" y="166" width="417" height="16" rx="4" fill="#263947"/>
+<rect x="303" y="166" width="254.83" height="16" rx="4" fill="#87a0b8"/>
+<g fill="#edf4f9" font-size="21" font-weight="450">
+<text x="30" y="181">BM25 · matched budget</text>
+<text x="812" y="181" text-anchor="end">22/36</text>
+<text x="966" y="181" text-anchor="end">1,285</text></g>
+<rect x="303" y="210" width="417" height="16" rx="4" fill="#263947"/>
+<rect x="303" y="210" width="150.58" height="16" rx="4" fill="#87a0b8"/>
+<g fill="#edf4f9" font-size="21" font-weight="450">
+<text x="30" y="225">BM25 · six lines</text>
+<text x="812" y="225" text-anchor="end">13/36</text>
+<text x="966" y="225" text-anchor="end">66</text></g>
+<rect x="303" y="254" width="417" height="16" rx="4" fill="#263947"/>
+<rect x="303" y="254" width="92.67" height="16" rx="4" fill="#87a0b8"/>
+<g fill="#edf4f9" font-size="21" font-weight="450">
+<text x="30" y="269">No source</text>
+<text x="812" y="269" text-anchor="end">8/36</text>
+<text x="966" y="269" text-anchor="end">3</text></g>
+<rect x="303" y="298" width="417" height="16" rx="4" fill="#263947"/>
+<rect x="303" y="298" width="81.08" height="16" rx="4" fill="#87a0b8"/>
+<g fill="#edf4f9" font-size="21" font-weight="450">
+<text x="30" y="313">Source tail</text>
+<text x="812" y="313" text-anchor="end">7/36</text>
+<text x="966" y="313" text-anchor="end">1,536</text></g>
+<rect x="303" y="342" width="417" height="16" rx="4" fill="#263947"/>
+<rect x="303" y="342" width="69.50" height="16" rx="4" fill="#87a0b8"/>
+<g fill="#edf4f9" font-size="21" font-weight="450">
+<text x="30" y="357">Hybrid CLS-v2¹</text>
+<text x="812" y="357" text-anchor="end">6/36</text>
+<text x="966" y="357" text-anchor="end">1,256</text></g>
+<text x="30" y="422" font-size="16" fill="#b7ceda">¹ CLS flagged all 36 questions. We scored its answers before fallback.</text>
+</g></svg>

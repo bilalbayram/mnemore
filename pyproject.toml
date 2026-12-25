@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mnemore"
+version = "1.1.0"
+description = "Select source neighborhoods and linked definitions for code questions"
+readme = "README.md"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE", "HYBRID-CLS-LICENSE.txt"]
+requires-python = ">=3.11"
+
+[project.urls]
+Repository = "https://github.com/bilalbayram/mnemore"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
