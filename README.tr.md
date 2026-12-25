@@ -2,18 +2,24 @@
 
 [English report](README.md) · [İlk deneyi Colab’da aç](https://colab.research.google.com/github/bilalbayram/code-memory-128k/blob/v1.0.0/Deney-128K.ipynb) · [Ek deneyi Colab’da aç](https://colab.research.google.com/github/bilalbayram/code-memory-128k/blob/v1.0.0/128K-Tam-Baglam.ipynb)
 
-**Sorguyla ilgili satırları, çevrelerini ve başvurulan tanımları bir arada gösteren yöntem 36 sorunun 29’unu doğru yanıtladı.** Aynı modele tam kaynak verildiğinde 27, aynı token bütçesiyle tek tek satırlar seçildiğinde 22 yanıt doğruydu. Bu sonuç küçük ölçekli bir araştırmayı sürdürmek için gerekçe sunuyor. İki soruluk fark genel üstünlük göstermeye yetmiyor.
+## Özet
+
+**Qwen3-4B’ye her soru için kodun ortalama %1’ini gösterdik. Model 36 sorudan 29’unu doğru yanıtladı.** Hangi bölümlerin gösterileceğini seçmek için kodun tamamını bilgisayarda tarayan bir araç geliştirdik. Örneğin araç, bir fonksiyonun çağrıldığı satırı bulunca fonksiyonun başka bir dosyada nasıl tanımlandığını da modele gösterebiliyor.
+
+Django, pytest ve Rich’in her birinden 131.072 token’lık bir kod örneği aldık. Aynı model, örneğin tamamını gördüğünde 27 soruyu doğru yanıtladı. Aracımızla aynı uzunluk sınırını kullanıp satırları yalnızca anahtar sözcüklere göre seçtiğimizde doğru sayısı 22 oldu. Aracımızla GPU belleği kullanımı en yüksek noktada 18,04 GiB’den 8,17 GiB’ye düştü. Bu küçük deney, iki soruluk farkın başka projelerde de süreceğini göstermeye yetmiyor.
+
+## Deney düzeni
 
 [Etkileşimli karşılaştırmayı indir](https://github.com/bilalbayram/code-memory-128k/releases/download/v1.0.0/comparison.html) · [Soru, kaynak ve yanıtlar](answers.csv) · [Yöntem ve tekrar adımları](YONTEM.md) · [Tüm ölçümler](results.json)
 
-Her depodan ayrı bir 131.072 token’lık kesit alındı. [Django 5.2.8](https://github.com/django/django/tree/47fe39af56ecd0ad73b9c7562511015e96b91b80) kesitinde 98, [pytest 8.4.2](https://github.com/pytest-dev/pytest/tree/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae) kesitinde 35 ve [Rich 14.2.0](https://github.com/Textualize/rich/tree/494f83c923ca54ecc943bf5e60c0004e65fbb54e) kesitinde 43 dosyanın içeriği var. Son dosyalar kısmi olabilir. Yedi yöntemde aynı Qwen3-4B-Instruct-2507, aynı 36 soru ve aynı tam eşleşme kuralı kullanıldı. Toplam 252 model yanıtı var.
+[Django 5.2.8](https://github.com/django/django/tree/47fe39af56ecd0ad73b9c7562511015e96b91b80) kesitinde 98, [pytest 8.4.2](https://github.com/pytest-dev/pytest/tree/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae) kesitinde 35 ve [Rich 14.2.0](https://github.com/Textualize/rich/tree/494f83c923ca54ecc943bf5e60c0004e65fbb54e) kesitinde 43 dosyanın içeriği var. Son dosyalar kısmi olabilir. Yedi yöntemde aynı Qwen3-4B-Instruct-2507, aynı 36 soru ve aynı tam eşleşme kuralı kullanıldı. Toplam 252 model yanıtı var.
 
 ## Sonuçlar
 
 | Yöntem | Django | pytest | Rich | Toplam | Soru öncesi ortalama token | En yüksek GPU tahsisi |
 |---|---:|---:|---:|---:|---:|---:|
 | Kod çevresi ve tanımlar | 12 | 10 | 7 | **29/36** | 1.290 | 8,17 GiB |
-| Tam metin, CPU destekli KV | 10 | 9 | 8 | 27/36 | 131.075 | 18,05 GiB |
+| Tam metin, CPU destekli KV | 10 | 9 | 8 | 27/36 | 131.075 | 18,04 GiB |
 | BM25, eşit bütçe | 9 | 6 | 7 | 22/36 | 1.285 | 8,16 GiB |
 | BM25, en fazla altı satır | 6 | 4 | 3 | 13/36 | 66 | 7,57 GiB |
 | Kaynak yok | 4 | 2 | 2 | 8/36 | 3 | 7,53 GiB |

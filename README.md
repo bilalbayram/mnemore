@@ -2,23 +2,27 @@
 
 [**Türkçe rapor**](README.tr.md) · [All 252 answers](answers.csv) · [Questions and reference lines](questions.tsv) · [Source links](manifest.json) · [Verify offline](#verify-the-recorded-results)
 
-How much code does a model need to see to answer a question about a repository? We tested seven ways to provide context to [Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554) on three separate **131,072-token** source samples.
+## Abstract
 
-Retrieving surrounding code and referenced definitions produced **29 exact matches out of 36**, using an average of 1,290 tokens before the question. Full context produced 27. Both answered 24 questions correctly, only retrieval got five right, only full context got three right, and both missed four. That two-answer difference is too small to establish a general advantage.
+**Qwen3-4B saw about 1% of the sampled code per question on average and answered 29 of 36 questions correctly.** We built a tool that searches the full code sample locally and selects passages for the model. For example, when a line calls a function, the tool can also show the model how that function is defined in another file.
+
+We sampled 131,072 tokens each from Django, pytest and Rich. The same model answered 27 questions correctly with the entire sample. Keyword search over individual lines scored 22 under the same length limit as our tool. Selecting passages reduced peak GPU memory allocation from 18.04 GiB to 8.17 GiB. This small study cannot establish whether the two-answer advantage over full context would hold on other projects.
 
 ## What we measured
 
-Each project contributed 12 hand-written questions with short, source-checkable answers. We used pinned snapshots of [Django 5.2.8](https://github.com/django/django/tree/47fe39af56ecd0ad73b9c7562511015e96b91b80), [pytest 8.4.2](https://github.com/pytest-dev/pytest/tree/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae) and [Rich 14.2.0](https://github.com/Textualize/rich/tree/494f83c923ca54ecc943bf5e60c0004e65fbb54e). All methods used the same question suffix and greedy decoding with a 24-token output limit. Scoring trims surrounding whitespace and then checks the entire answer, including case and punctuation.
+We compared seven ways to provide code to [Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554). Each project contributed 12 hand-written questions with short, source-checkable answers. We used pinned snapshots of [Django 5.2.8](https://github.com/django/django/tree/47fe39af56ecd0ad73b9c7562511015e96b91b80), [pytest 8.4.2](https://github.com/pytest-dev/pytest/tree/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae) and [Rich 14.2.0](https://github.com/Textualize/rich/tree/494f83c923ca54ecc943bf5e60c0004e65fbb54e). All methods used the same question suffix and greedy decoding with a 24-token output limit. Scoring trims surrounding whitespace and then checks the entire answer, including case and punctuation.
 
 | Method | Django | pytest | Rich | Exact matches | Mean context tokens | Peak GPU allocation |
 |:---|---:|---:|---:|---:|---:|---:|
 | Code neighborhoods and definitions | 12 | 10 | 7 | **29/36** | 1,290 | 8.17 GiB |
-| Full context with CPU-backed KV | 10 | 9 | 8 | **27/36** | 131,075 | 18.05 GiB |
+| Full context with CPU-backed KV | 10 | 9 | 8 | **27/36** | 131,075 | 18.04 GiB |
 | BM25 lines, matched budget | 9 | 6 | 7 | 22/36 | 1,285 | 8.16 GiB |
 | BM25, up to six lines | 6 | 4 | 3 | 13/36 | 66 | 7.57 GiB |
 | No source | 4 | 2 | 2 | 8/36 | 3 | 7.53 GiB |
 | Source tail | 3 | 1 | 3 | 7/36 | 1,536 | 8.19 GiB |
 | Hybrid CLS-v2, before fallback | 3 | 1 | 2 | 6/36 | 1,256 | 14.66 GiB |
+
+**Where the methods differed.** The neighborhood and full-context methods both answered 24 questions correctly. Only the neighborhood method got five right, only full context got three right, and both missed four.
 
 **The budget matters.** Removing the six-line limit raised BM25 from 13 to 22. We added this control after the initial comparison. It uses the same ranking and caps each answer's source context at the number of tokens selected by the neighborhood method for that question. The neighborhood method won eight head-to-head cases and lost one. The matched BM25 method did better on questions linking two files, with 7/9 against 6/9.
 
