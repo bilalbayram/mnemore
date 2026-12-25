@@ -8,10 +8,25 @@
 
 ## Why this matters
 
-A one-line fix can send an agent searching through several files. In an [anonymized sample](docs/agent-usage.md) of **1,288 coding turns**, agents received **4.54 input tokens for every token they generated**, even after excluding cache hits. Selecting just the relevant lines leaves more room in the model’s context window for the rest of the task.
+A one-line fix can send an agent searching through several files. In [1,288 anonymized coding turns](docs/agent-usage.md), agents received **4.54 input tokens for every token they generated**, even after excluding cache hits.
+
+We simulated Mnemore’s 1,533-token code budget on 3,029 steps where agents looked up code. With no repeat reads, the limit would have saved **2.73 million tokens**. That’s **51.2% of the code tokens in those steps**, or about **1.15% of all new input** across the sample. We haven’t tested whether the agents could finish the same tasks with those excerpts.
 
 <details>
-<summary>How much of that work involved looking up code?</summary>
+<summary>What if the agent needs to read more?</summary>
+
+Only 867 steps exceeded the budget. Steps where agents only read files accounted for **87% of the potential reduction**. The rest involved searches.
+
+If agents needed the full original text after seeing an excerpt 25% of the time, the estimated reduction would fall to **1.71 million tokens**. At about 67%, the extra reads would cancel out the savings.
+
+![Simulation of repeat reads. With no repeats, agents read 2.73 million fewer code tokens. At a 67.2% repeat rate, the savings disappear. If every shortened result is read again in full, agents read 1.33 million extra tokens.](docs/agent-budget.svg)
+
+[See the calculation and assumptions](docs/agent-usage.md#what-if-we-limited-each-step-to-1533-code-tokens)
+
+</details>
+
+<details>
+<summary>How much code did the agents look up?</summary>
 
 We found explicit source lookups in **723 turns (56.1%)**. They accounted for **18.9% of the text tokens recorded by shell and file-reading tools**. Other inputs include instructions, conversation history and results from other tools.
 
@@ -25,13 +40,13 @@ We found explicit source lookups in **723 turns (56.1%)**. They accounted for **
 
 New input exceeded output in 1,287 turns. The median turn had 3.40 new input tokens per output token. Counting repeated cache reads brings the overall ratio to about 198 to 1.
 
-These observations come from one T3 installation. The agents handled different tasks. [How we counted](docs/agent-usage.md) explains the sample, cache accounting and missing tool output. The 128K study below tests answer accuracy. Token savings in a live agent loop remain unmeasured.
+These observations come from one T3 installation. The agents handled different tasks. [How we counted](docs/agent-usage.md) explains the sample, cache accounting and missing tool output.
 
 </details>
 
 ## Abstract
 
-How much code does a model need to read to answer a question? **Mnemore** keeps the code locally and indexes each line with its file path and enclosing function or class. It ranks lines by the words they share with the question, giving rare matches more weight. It then adds nearby code and follows selected names to a unique definition in another file. The model reads up to ten excerpts within a 1,536-token context budget, followed by the question.
+Can a model still answer accurately when it sees only short excerpts? **Mnemore** keeps the code locally and indexes each line with its file path and enclosing function or class. It ranks lines by the words they share with the question, giving rare matches more weight. It then adds nearby code and follows selected names to a unique definition in another file. The model reads up to ten excerpts totaling at most 1,533 tokens. Three chat tokens bring the limit to 1,536 before the question.
 
 We asked Qwen3-4B 36 hand-written questions about Django, pytest and Rich, using a 131,072-token sample per project. With Mnemore, **29 of 36 answers matched exactly** using **1,290 context tokens on average**, about 1% of full context. The same model got 27 right with the entire sample and 22 with BM25 under matched token budgets. This small study cannot establish a general advantage over full context.
 
@@ -141,6 +156,7 @@ Without Make, run `python3 -B -m scripts.verify` for the artifact checks. The [m
 
 ## Research roadmap
 
+- Replay the same coding tasks with and without Mnemore. Compare total input tokens, repeat reads and passing tests.
 - Evaluate the same retrieval rules on larger, held-out repositories.
 - Test questions without explicit symbol names and trace cross-file dependencies.
 - Measure how quickly edits and deletions change the retrieved evidence.
