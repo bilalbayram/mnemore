@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="998" height="406" viewBox="0 0 998 406" role="img" aria-labelledby="title desc">
+  <title id="title">How repeat reads affect estimated code token savings</title>
+  <desc id="desc">With a 1,533-token limit, the model reads 2,727,492 fewer code tokens if every excerpt suffices. The saving falls to 1,713,341 tokens at a 25% repeat probability, reaches zero at 67.2%, and becomes 1,329,111 extra tokens at 100%.</desc>
+  <rect width="998" height="406" rx="20" fill="#101d29"/>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" fill="#edf4f9">
+    <g font-size="16" font-weight="600" letter-spacing="1.4" fill="#a9c3d1">
+      <text x="30" y="37">ESTIMATED CODE TOKENS SAVED</text>
+      <text x="968" y="37" text-anchor="end">SIMULATION · 867 SHORTENED STEPS</text>
+    </g>
+    <path d="M106 118H952 M106 173H952 M106 283H952" stroke="#344959" stroke-dasharray="4 5"/>
+    <g font-size="19" text-anchor="end" fill="#b7ceda">
+      <text x="85" y="124">+2M</text>
+      <text x="85" y="179">+1M</text>
+      <text x="85" y="234">0</text>
+      <text x="85" y="289">−1M</text>
+    </g>
+    <!-- x = 106 + 846p. Zero lies at y = 228, with 55 px per million tokens. -->
+    <path d="M106 78L674.82 228H106Z" fill="#5ce3bf" opacity=".13"/>
+    <path d="M674.82 228L952 301.10V228Z" fill="#f1b99e" opacity=".15"/>
+    <path d="M106 228H952" stroke="#87a0b8" stroke-width="2"/>
+    <path d="M106 78L674.82 228" stroke="#5ce3bf" stroke-width="4"/>
+    <path d="M674.82 228L952 301.10" stroke="#f1b99e" stroke-width="4"/>
+    <path d="M317.5 134V322 M674.82 205V228" stroke="#b7ceda" stroke-dasharray="4 5"/>
+    <g stroke="#101d29" stroke-width="3" fill="#5ce3bf">
+      <circle cx="106" cy="78" r="8"/>
+      <circle cx="317.5" cy="133.77" r="8"/>
+      <circle cx="674.82" cy="228" r="8" fill="#edf4f9"/>
+      <circle cx="952" cy="301.1" r="8" fill="#f1b99e"/>
+    </g>
+    <g font-size="21" font-weight="600">
+      <text x="125" y="75" fill="#78efd2">2.73M fewer</text>
+      <text x="331" y="110" fill="#78efd2">1.71M fewer</text>
+      <text x="700" y="198" text-anchor="middle">Break-even at 67.2%</text>
+      <text x="933" y="317" text-anchor="end" fill="#f1b99e">1.33M extra</text>
+    </g>
+    <g font-size="19" text-anchor="middle" fill="#b7ceda">
+      <text x="106" y="347">0%</text>
+      <text x="317.5" y="347">25%</text>
+      <text x="529" y="347">50%</text>
+      <text x="740.5" y="347">75%</text>
+      <text x="952" y="347">100%</text>
+      <text x="529" y="385" fill="#edf4f9" font-weight="500">Probability of reading the full original text after an excerpt</text>
+    </g>
+  </g>
+</svg>
