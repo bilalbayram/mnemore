@@ -1,0 +1,3840 @@
+{
+  "groups": {
+    "all": {
+      "windows": {
+        "n": 36,
+        "correct": 29,
+        "normalized": 29,
+        "mean_tokens": 1290.42,
+        "median_ms": 443.19,
+        "evidence_complete": 26,
+        "anchors_found": 35
+      },
+      "matched": {
+        "n": 36,
+        "correct": 22,
+        "normalized": 23,
+        "mean_tokens": 1284.89,
+        "median_ms": 765.43,
+        "evidence_complete": 23,
+        "anchors_found": 32
+      },
+      "full": {
+        "n": 36,
+        "correct": 27,
+        "normalized": 28,
+        "mean_tokens": 131075,
+        "median_ms": 8533.39
+      },
+      "lines": {
+        "n": 36,
+        "correct": 13,
+        "normalized": 13,
+        "mean_tokens": 66.33,
+        "median_ms": 431.51,
+        "evidence_complete": 7,
+        "anchors_found": 11
+      },
+      "cls": {
+        "n": 36,
+        "correct": 6,
+        "normalized": 6,
+        "mean_tokens": 1255.67,
+        "median_ms": 240.08
+      },
+      "closed": {
+        "n": 36,
+        "correct": 8,
+        "normalized": 8,
+        "mean_tokens": 3,
+        "median_ms": 176.88
+      },
+      "tail": {
+        "n": 36,
+        "correct": 7,
+        "normalized": 7,
+        "mean_tokens": 1536,
+        "median_ms": 431.46
+      }
+    },
+    "django": {
+      "windows": {
+        "n": 12,
+        "correct": 12,
+        "normalized": 12,
+        "mean_tokens": 1240.5,
+        "median_ms": 432.38,
+        "evidence_complete": 10,
+        "anchors_found": 14
+      },
+      "matched": {
+        "n": 12,
+        "correct": 9,
+        "normalized": 9,
+        "mean_tokens": 1235,
+        "median_ms": 774.8,
+        "evidence_complete": 8,
+        "anchors_found": 12
+      },
+      "full": {
+        "n": 12,
+        "correct": 10,
+        "normalized": 10,
+        "mean_tokens": 131075,
+        "median_ms": 8533.39
+      },
+      "lines": {
+        "n": 12,
+        "correct": 6,
+        "normalized": 6,
+        "mean_tokens": 66.75,
+        "median_ms": 436.83,
+        "evidence_complete": 4,
+        "anchors_found": 6
+      },
+      "cls": {
+        "n": 12,
+        "correct": 3,
+        "normalized": 3,
+        "mean_tokens": 1240,
+        "median_ms": 240.85
+      },
+      "closed": {
+        "n": 12,
+        "correct": 4,
+        "normalized": 4,
+        "mean_tokens": 3,
+        "median_ms": 225.49
+      },
+      "tail": {
+        "n": 12,
+        "correct": 3,
+        "normalized": 3,
+        "mean_tokens": 1536,
+        "median_ms": 439.99
+      }
+    },
+    "pytest": {
+      "windows": {
+        "n": 12,
+        "correct": 10,
+        "normalized": 10,
+        "mean_tokens": 1283.42,
+        "median_ms": 422.22,
+        "evidence_complete": 9,
+        "anchors_found": 11
+      },
+      "matched": {
+        "n": 12,
+        "correct": 6,
+        "normalized": 6,
+        "mean_tokens": 1278,
+        "median_ms": 778.35,
+        "evidence_complete": 7,
+        "anchors_found": 10
+      },
+      "full": {
+        "n": 12,
+        "correct": 9,
+        "normalized": 9,
+        "mean_tokens": 131075,
+        "median_ms": 7277.69
+      },
+      "lines": {
+        "n": 12,
+        "correct": 4,
+        "normalized": 4,
+        "mean_tokens": 69.25,
+        "median_ms": 434.49,
+        "evidence_complete": 2,
+        "anchors_found": 4
+      },
+      "cls": {
+        "n": 12,
+        "correct": 1,
+        "normalized": 1,
+        "mean_tokens": 1316,
+        "median_ms": 272.77
+      },
+      "closed": {
+        "n": 12,
+        "correct": 2,
+        "normalized": 2,
+        "mean_tokens": 3,
+        "median_ms": 229.62
+      },
+      "tail": {
+        "n": 12,
+        "correct": 1,
+        "normalized": 1,
+        "mean_tokens": 1536,
+        "median_ms": 407.15
+      }
+    },
+    "rich": {
+      "windows": {
+        "n": 12,
+        "correct": 7,
+        "normalized": 7,
+        "mean_tokens": 1347.33,
+        "median_ms": 462.95,
+        "evidence_complete": 7,
+        "anchors_found": 10
+      },
+      "matched": {
+        "n": 12,
+        "correct": 7,
+        "normalized": 8,
+        "mean_tokens": 1341.67,
+        "median_ms": 727.1,
+        "evidence_complete": 8,
+        "anchors_found": 10
+      },
+      "full": {
+        "n": 12,
+        "correct": 8,
+        "normalized": 9,
+        "mean_tokens": 131075,
+        "median_ms": 8524.04
+      },
+      "lines": {
+        "n": 12,
+        "correct": 3,
+        "normalized": 3,
+        "mean_tokens": 63,
+        "median_ms": 393.61,
+        "evidence_complete": 1,
+        "anchors_found": 1
+      },
+      "cls": {
+        "n": 12,
+        "correct": 2,
+        "normalized": 2,
+        "mean_tokens": 1211,
+        "median_ms": 239.41
+      },
+      "closed": {
+        "n": 12,
+        "correct": 2,
+        "normalized": 2,
+        "mean_tokens": 3,
+        "median_ms": 172.88
+      },
+      "tail": {
+        "n": 12,
+        "correct": 3,
+        "normalized": 3,
+        "mean_tokens": 1536,
+        "median_ms": 437.68
+      }
+    },
+    "direct": {
+      "windows": {
+        "n": 15,
+        "correct": 13,
+        "normalized": 13,
+        "mean_tokens": 1339.13,
+        "median_ms": 447.12,
+        "evidence_complete": 13,
+        "anchors_found": 13
+      },
+      "matched": {
+        "n": 15,
+        "correct": 8,
+        "normalized": 9,
+        "mean_tokens": 1334.47,
+        "median_ms": 741.29,
+        "evidence_complete": 10,
+        "anchors_found": 10
+      },
+      "full": {
+        "n": 15,
+        "correct": 11,
+        "normalized": 12,
+        "mean_tokens": 131075,
+        "median_ms": 8654.72
+      },
+      "lines": {
+        "n": 15,
+        "correct": 7,
+        "normalized": 7,
+        "mean_tokens": 62.6,
+        "median_ms": 381.26,
+        "evidence_complete": 4,
+        "anchors_found": 4
+      },
+      "cls": {
+        "n": 15,
+        "correct": 2,
+        "normalized": 2,
+        "mean_tokens": 1255.67,
+        "median_ms": 308.96
+      },
+      "closed": {
+        "n": 15,
+        "correct": 3,
+        "normalized": 3,
+        "mean_tokens": 3,
+        "median_ms": 174.96
+      },
+      "tail": {
+        "n": 15,
+        "correct": 3,
+        "normalized": 3,
+        "mean_tokens": 1536,
+        "median_ms": 481.56
+      }
+    },
+    "logic": {
+      "windows": {
+        "n": 12,
+        "correct": 10,
+        "normalized": 10,
+        "mean_tokens": 1236.25,
+        "median_ms": 388.04,
+        "evidence_complete": 10,
+        "anchors_found": 13
+      },
+      "matched": {
+        "n": 12,
+        "correct": 7,
+        "normalized": 7,
+        "mean_tokens": 1230.75,
+        "median_ms": 761.71,
+        "evidence_complete": 10,
+        "anchors_found": 12
+      },
+      "full": {
+        "n": 12,
+        "correct": 11,
+        "normalized": 11,
+        "mean_tokens": 131075,
+        "median_ms": 8507.95
+      },
+      "lines": {
+        "n": 12,
+        "correct": 4,
+        "normalized": 4,
+        "mean_tokens": 66.83,
+        "median_ms": 452.56,
+        "evidence_complete": 3,
+        "anchors_found": 4
+      },
+      "cls": {
+        "n": 12,
+        "correct": 2,
+        "normalized": 2,
+        "mean_tokens": 1255.67,
+        "median_ms": 276.64
+      },
+      "closed": {
+        "n": 12,
+        "correct": 3,
+        "normalized": 3,
+        "mean_tokens": 3,
+        "median_ms": 186.12
+      },
+      "tail": {
+        "n": 12,
+        "correct": 3,
+        "normalized": 3,
+        "mean_tokens": 1536,
+        "median_ms": 436.02
+      }
+    },
+    "multi": {
+      "windows": {
+        "n": 9,
+        "correct": 6,
+        "normalized": 6,
+        "mean_tokens": 1281.44,
+        "median_ms": 463.59,
+        "evidence_complete": 3,
+        "anchors_found": 9
+      },
+      "matched": {
+        "n": 9,
+        "correct": 7,
+        "normalized": 7,
+        "mean_tokens": 1274.44,
+        "median_ms": 802.9,
+        "evidence_complete": 3,
+        "anchors_found": 10
+      },
+      "full": {
+        "n": 9,
+        "correct": 5,
+        "normalized": 5,
+        "mean_tokens": 131075,
+        "median_ms": 8533.79
+      },
+      "lines": {
+        "n": 9,
+        "correct": 2,
+        "normalized": 2,
+        "mean_tokens": 71.89,
+        "median_ms": 438.22,
+        "evidence_complete": 0,
+        "anchors_found": 3
+      },
+      "cls": {
+        "n": 9,
+        "correct": 2,
+        "normalized": 2,
+        "mean_tokens": 1255.67,
+        "median_ms": 235.35
+      },
+      "closed": {
+        "n": 9,
+        "correct": 2,
+        "normalized": 2,
+        "mean_tokens": 3,
+        "median_ms": 173.16
+      },
+      "tail": {
+        "n": 9,
+        "correct": 1,
+        "normalized": 1,
+        "mean_tokens": 1536,
+        "median_ms": 384.22
+      }
+    }
+  },
+  "paired": {
+    "matched": {
+      "only_windows": [
+        "D02",
+        "D05",
+        "D12",
+        "P02",
+        "P03",
+        "P06",
+        "P07",
+        "R05"
+      ],
+      "only_other": [
+        "R10"
+      ],
+      "both": [
+        "D01",
+        "D03",
+        "D04",
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D11",
+        "P01",
+        "P04",
+        "P05",
+        "P08",
+        "P09",
+        "P12",
+        "R01",
+        "R03",
+        "R04",
+        "R07",
+        "R08",
+        "R12"
+      ],
+      "neither": [
+        "P10",
+        "P11",
+        "R02",
+        "R06",
+        "R09",
+        "R11"
+      ]
+    },
+    "full": {
+      "only_windows": [
+        "D06",
+        "D10",
+        "P01",
+        "P07",
+        "R04"
+      ],
+      "only_other": [
+        "P11",
+        "R06",
+        "R09"
+      ],
+      "both": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D07",
+        "D08",
+        "D09",
+        "D11",
+        "D12",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P08",
+        "P09",
+        "P12",
+        "R01",
+        "R03",
+        "R05",
+        "R07",
+        "R08",
+        "R12"
+      ],
+      "neither": [
+        "P10",
+        "R02",
+        "R10",
+        "R11"
+      ]
+    },
+    "lines": {
+      "only_windows": [
+        "D01",
+        "D02",
+        "D05",
+        "D06",
+        "D07",
+        "D10",
+        "P01",
+        "P02",
+        "P03",
+        "P05",
+        "P08",
+        "P09",
+        "R01",
+        "R03",
+        "R07",
+        "R12"
+      ],
+      "only_other": [],
+      "both": [
+        "D03",
+        "D04",
+        "D08",
+        "D09",
+        "D11",
+        "D12",
+        "P04",
+        "P06",
+        "P07",
+        "P12",
+        "R04",
+        "R05",
+        "R08"
+      ],
+      "neither": [
+        "P10",
+        "P11",
+        "R02",
+        "R06",
+        "R09",
+        "R10",
+        "R11"
+      ]
+    },
+    "cls": {
+      "only_windows": [
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D10",
+        "D11",
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P12",
+        "R03",
+        "R04",
+        "R05",
+        "R07",
+        "R12"
+      ],
+      "only_other": [],
+      "both": [
+        "D01",
+        "D09",
+        "D12",
+        "P05",
+        "R01",
+        "R08"
+      ],
+      "neither": [
+        "P10",
+        "P11",
+        "R02",
+        "R06",
+        "R09",
+        "R10",
+        "R11"
+      ]
+    },
+    "closed": {
+      "only_windows": [
+        "D02",
+        "D03",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D10",
+        "D11",
+        "P01",
+        "P02",
+        "P04",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P12",
+        "R03",
+        "R04",
+        "R05",
+        "R07",
+        "R12"
+      ],
+      "only_other": [],
+      "both": [
+        "D01",
+        "D04",
+        "D09",
+        "D12",
+        "P03",
+        "P05",
+        "R01",
+        "R08"
+      ],
+      "neither": [
+        "P10",
+        "P11",
+        "R02",
+        "R06",
+        "R09",
+        "R10",
+        "R11"
+      ]
+    },
+    "tail": {
+      "only_windows": [
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D10",
+        "D11",
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P07",
+        "P08",
+        "P09",
+        "P12",
+        "R03",
+        "R04",
+        "R05",
+        "R07"
+      ],
+      "only_other": [],
+      "both": [
+        "D01",
+        "D09",
+        "D12",
+        "P06",
+        "R01",
+        "R08",
+        "R12"
+      ],
+      "neither": [
+        "P10",
+        "P11",
+        "R02",
+        "R06",
+        "R09",
+        "R10",
+        "R11"
+      ]
+    }
+  },
+  "timing": {
+    "django": {
+      "closed": {
+        "build_ms": 0.02,
+        "build_peak_bytes": 8044955136,
+        "peak_bytes": 8078005248
+      },
+      "tail": {
+        "build_ms": 0.01,
+        "build_peak_bytes": 8053474816,
+        "peak_bytes": 8777414144
+      },
+      "lines": {
+        "source_json_bytes": 633486,
+        "build_ms": 6.37,
+        "build_peak_bytes": 8053474816,
+        "peak_bytes": 8110988288
+      },
+      "windows": {
+        "source_json_bytes": 633486,
+        "build_ms": 224.23,
+        "build_peak_bytes": 8053474816,
+        "peak_bytes": 8719900672
+      },
+      "full": {
+        "cache_tokens": 131075,
+        "kv_bytes": 19327795200,
+        "cache_layers_gpu": 16,
+        "cache_layers_cpu": 20,
+        "build_ms": 158774.13,
+        "build_peak_bytes": 16643606016,
+        "peak_bytes": 19370405376
+      },
+      "cls": {
+        "register_bytes": 23600404,
+        "ttt_steps": 129.0,
+        "prefill_ms": 127862.36,
+        "kv_bytes": 182845440,
+        "adapter_bytes": 47185920,
+        "build_ms": 128149.32,
+        "build_peak_bytes": 15740172800,
+        "peak_bytes": 15740172800
+      },
+      "matched": {
+        "source_json_bytes": 633486,
+        "build_ms": 6.66,
+        "build_peak_bytes": 8053474816,
+        "peak_bytes": 8718074880
+      }
+    },
+    "pytest": {
+      "closed": {
+        "build_ms": 0.01,
+        "build_peak_bytes": 8061994496,
+        "peak_bytes": 8089232896
+      },
+      "tail": {
+        "build_ms": 0.01,
+        "build_peak_bytes": 8061994496,
+        "peak_bytes": 8788672512
+      },
+      "lines": {
+        "source_json_bytes": 614072,
+        "build_ms": 6.18,
+        "build_peak_bytes": 8061994496,
+        "peak_bytes": 8128637440
+      },
+      "windows": {
+        "source_json_bytes": 614072,
+        "build_ms": 201.03,
+        "build_peak_bytes": 8061994496,
+        "peak_bytes": 8768588800
+      },
+      "full": {
+        "cache_tokens": 131075,
+        "kv_bytes": 19327795200,
+        "cache_layers_gpu": 16,
+        "cache_layers_cpu": 20,
+        "build_ms": 162296.55,
+        "build_peak_bytes": 16643606016,
+        "peak_bytes": 19375492608
+      },
+      "cls": {
+        "register_bytes": 23600404,
+        "ttt_steps": 129.0,
+        "prefill_ms": 129543.13,
+        "kv_bytes": 194052096,
+        "adapter_bytes": 47185920,
+        "build_ms": 129882.1,
+        "build_peak_bytes": 15740172800,
+        "peak_bytes": 15740172800
+      },
+      "matched": {
+        "source_json_bytes": 614072,
+        "build_ms": 6.17,
+        "build_peak_bytes": 8053474816,
+        "peak_bytes": 8759156224
+      }
+    },
+    "rich": {
+      "closed": {
+        "build_ms": 0.02,
+        "build_peak_bytes": 8061994496,
+        "peak_bytes": 8088330240
+      },
+      "tail": {
+        "build_ms": 0.03,
+        "build_peak_bytes": 8061994496,
+        "peak_bytes": 8787759616
+      },
+      "lines": {
+        "source_json_bytes": 618416,
+        "build_ms": 7.68,
+        "build_peak_bytes": 8061994496,
+        "peak_bytes": 8127268352
+      },
+      "windows": {
+        "source_json_bytes": 618416,
+        "build_ms": 209.75,
+        "build_peak_bytes": 8061994496,
+        "peak_bytes": 8777261568
+      },
+      "full": {
+        "cache_tokens": 131075,
+        "kv_bytes": 19327795200,
+        "cache_layers_gpu": 16,
+        "cache_layers_cpu": 20,
+        "build_ms": 161721.77,
+        "build_peak_bytes": 16643606016,
+        "peak_bytes": 19373797888
+      },
+      "cls": {
+        "register_bytes": 23600404,
+        "ttt_steps": 129.0,
+        "prefill_ms": 129665.96,
+        "kv_bytes": 178569216,
+        "adapter_bytes": 47185920,
+        "build_ms": 129946.29,
+        "build_peak_bytes": 15740172800,
+        "peak_bytes": 15740172800
+      },
+      "matched": {
+        "source_json_bytes": 618416,
+        "build_ms": 7.22,
+        "build_peak_bytes": 8053474816,
+        "peak_bytes": 8766003200
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "D01",
+      "kind": "direct",
+      "evidence": "core/mail/backends/smtp:35",
+      "answer": "EMAIL_PORT",
+      "question": "In Django's SMTP EmailBackend constructor, which settings attribute supplies the fallback port? Give the bare attribute name.",
+      "project": "django",
+      "sources": [
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/mail/backends/smtp.py#L35",
+          "approx_token": 1307,
+          "line_sha256": "f0260cdc4bad91623689a3a319ef2add0f2bfac59c1754b42139fe7df17d73d6"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "EMAIL_PORT",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 3,
+          "question_tokens": 41,
+          "query_ms": 5908.09
+        },
+        "tail": {
+          "answer": "EMAIL_PORT",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1536,
+          "question_tokens": 41,
+          "query_ms": 592.57
+        },
+        "lines": {
+          "answer": "EMAIL_FALLBACK_PORT",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 66,
+          "question_tokens": 41,
+          "query_ms": 515.08,
+          "search_ms": 224.41,
+          "anchors_found": 1
+        },
+        "windows": {
+          "answer": "EMAIL_PORT",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1151,
+          "question_tokens": 41,
+          "query_ms": 378.24,
+          "search_ms": 46.96,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "EMAIL_PORT",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 8654.72,
+          "context_tokens": 131075,
+          "question_tokens": 41
+        },
+        "cls": {
+          "answer": "EMAIL_PORT",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1240,
+          "question_tokens": 41,
+          "query_ms": 243.22,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "EMAIL_PORT",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 705.93,
+          "context_tokens": 1151,
+          "question_tokens": 41,
+          "search_ms": 359.65,
+          "anchors_found": 1,
+          "lines_selected": 111
+        }
+      }
+    },
+    {
+      "id": "D02",
+      "kind": "logic",
+      "evidence": "core/cache/backends/redis:107",
+      "answer": "delete",
+      "question": "When RedisCacheClient.set is called with timeout=0, which Redis client method is invoked on the key? Give only the method name.",
+      "project": "django",
+      "sources": [
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/cache/backends/redis.py#L107",
+          "approx_token": 19516,
+          "line_sha256": "78285ac6140c929d5d900b3e17aa7607137440c6d528d24e40c7d24f0db97b45"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "SETNX",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 47,
+          "query_ms": 176.92
+        },
+        "tail": {
+          "answer": "setex",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 47,
+          "query_ms": 409.95
+        },
+        "lines": {
+          "answer": "setex",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 68,
+          "question_tokens": 47,
+          "query_ms": 414.66,
+          "search_ms": 239.65,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "delete",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1413,
+          "question_tokens": 47,
+          "query_ms": 375.89,
+          "search_ms": 46.85,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "delete",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 5998.13,
+          "context_tokens": 131075,
+          "question_tokens": 47
+        },
+        "cls": {
+          "answer": "setex",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1240,
+          "question_tokens": 47,
+          "query_ms": 238.48,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "expire",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 839.4,
+          "context_tokens": 1409,
+          "question_tokens": 47,
+          "search_ms": 382.77,
+          "anchors_found": 1,
+          "lines_selected": 126
+        }
+      }
+    },
+    {
+      "id": "D03",
+      "kind": "direct",
+      "evidence": "core/handlers/asgi:46",
+      "answer": "60",
+      "question": "How many seconds is ASGIRequest.body_receive_timeout in Django? Give an integer.",
+      "project": "django",
+      "sources": [
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/handlers/asgi.py#L46",
+          "approx_token": 34924,
+          "line_sha256": "4a3fbc5532227b021011239dfb8dc52a936bc7666155f5d2c4efe3f6f262f1d0"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "300",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 36,
+          "query_ms": 234.99
+        },
+        "tail": {
+          "answer": "300",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 36,
+          "query_ms": 468.37
+        },
+        "lines": {
+          "answer": "60",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 70,
+          "question_tokens": 36,
+          "query_ms": 369.76,
+          "search_ms": 195.3,
+          "anchors_found": 1
+        },
+        "windows": {
+          "answer": "60",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1405,
+          "question_tokens": 36,
+          "query_ms": 433.43,
+          "search_ms": 42.23,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "60",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 8515.95,
+          "context_tokens": 131075,
+          "question_tokens": 36
+        },
+        "cls": {
+          "answer": "300",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1240,
+          "question_tokens": 36,
+          "query_ms": 309.32,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "60",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 669.2,
+          "context_tokens": 1393,
+          "question_tokens": 36,
+          "search_ms": 287.07,
+          "anchors_found": 1,
+          "lines_selected": 142
+        }
+      }
+    },
+    {
+      "id": "D04",
+      "kind": "logic",
+      "evidence": "core/paginator:83,core/paginator:84",
+      "answer": "17",
+      "question": "In Django Paginator.get_page, if validation raises EmptyPage and this paginator has 17 pages, which page number will be requested? Give an integer.",
+      "project": "django",
+      "sources": [
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/paginator.py#L83",
+          "approx_token": 33411,
+          "line_sha256": "b981da9485b912417486747dd147db76767b8b4437596e0bb9d00868c86fbfa5"
+        },
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/paginator.py#L84",
+          "approx_token": 33416,
+          "line_sha256": "d77427215e76656aab983825a25b43f05b60003e5dce4624254028bdea98acb5"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "17",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 3,
+          "question_tokens": 50,
+          "query_ms": 195.33
+        },
+        "tail": {
+          "answer": "18",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 50,
+          "query_ms": 411.9
+        },
+        "lines": {
+          "answer": "17",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 76,
+          "question_tokens": 50,
+          "query_ms": 432.26,
+          "search_ms": 258.78,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "17",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1104,
+          "question_tokens": 50,
+          "query_ms": 374.73,
+          "search_ms": 45.59,
+          "anchors_found": 2
+        },
+        "full": {
+          "answer": "17",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 8532.99,
+          "context_tokens": 131075,
+          "question_tokens": 50
+        },
+        "cls": {
+          "answer": "18",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1240,
+          "question_tokens": 50,
+          "query_ms": 245.44,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "17",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 745.53,
+          "context_tokens": 1103,
+          "question_tokens": 50,
+          "search_ms": 423.27,
+          "anchors_found": 2,
+          "lines_selected": 97
+        }
+      }
+    },
+    {
+      "id": "D05",
+      "kind": "logic",
+      "evidence": "utils/autoreload:274",
+      "answer": "3",
+      "question": "Which child process return code makes restart_with_reloader loop again in Django's autoreloader? Give the integer.",
+      "project": "django",
+      "sources": [
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/utils/autoreload.py#L274",
+          "approx_token": 40116,
+          "line_sha256": "ed05dfeb09601a0140b68aaa95acf47a32901384647ac3134ea7a066bb94caa8"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "130",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 42,
+          "query_ms": 232.78
+        },
+        "tail": {
+          "answer": "139",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 42,
+          "query_ms": 481.38
+        },
+        "lines": {
+          "answer": "139",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 67,
+          "question_tokens": 42,
+          "query_ms": 463.59,
+          "search_ms": 232.36,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "3",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1119,
+          "question_tokens": 42,
+          "query_ms": 315.08,
+          "search_ms": 42.28,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "3",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 6002.61,
+          "context_tokens": 131075,
+          "question_tokens": 42
+        },
+        "cls": {
+          "answer": "139",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1240,
+          "question_tokens": 42,
+          "query_ms": 321.37,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "1",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 635.16,
+          "context_tokens": 1108,
+          "question_tokens": 42,
+          "search_ms": 376.24,
+          "anchors_found": 0,
+          "lines_selected": 108
+        }
+      }
+    },
+    {
+      "id": "D06",
+      "kind": "direct",
+      "evidence": "core/files/images:58",
+      "answer": "1024",
+      "question": "How many bytes is the initial chunk_size in Django get_image_dimensions? Give an integer.",
+      "project": "django",
+      "sources": [
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/files/images.py#L58",
+          "approx_token": 48410,
+          "line_sha256": "b41910f376f5607d54b6b9872763bb651369910c54c26d96888ec1c198491b7c"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "4",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 37,
+          "query_ms": 115.47
+        },
+        "tail": {
+          "answer": "0",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 37,
+          "query_ms": 351.81
+        },
+        "lines": {
+          "answer": "0",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 56,
+          "question_tokens": 37,
+          "query_ms": 337.97,
+          "search_ms": 214.71,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "1024",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1075,
+          "question_tokens": 37,
+          "query_ms": 470.46,
+          "search_ms": 40.85,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "64",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 8519.69,
+          "context_tokens": 131075,
+          "question_tokens": 37
+        },
+        "cls": {
+          "answer": "0",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1240,
+          "question_tokens": 37,
+          "query_ms": 161.93,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "1024",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 766.7,
+          "context_tokens": 1071,
+          "question_tokens": 37,
+          "search_ms": 348.22,
+          "anchors_found": 1,
+          "lines_selected": 101
+        }
+      }
+    },
+    {
+      "id": "D07",
+      "kind": "multi",
+      "evidence": "utils/html:102,core/serializers/json:110",
+      "answer": "duration_iso_string",
+      "question": "With no custom encoder, Django json_script serializes a datetime.timedelta. Which helper function formats that duration inside the selected encoder? Give the bare function name.",
+      "project": "django",
+      "sources": [
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/utils/html.py#L102",
+          "approx_token": 84075,
+          "line_sha256": "2f2504b338ee65a2175efd7073470e500d7c8c8e73db5444df7caf64243be5b1"
+        },
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/serializers/json.py#L110",
+          "approx_token": 53670,
+          "line_sha256": "f2e60378f05c44b056b7855816d45b89daa628be21525926b1ccedc6cdfcc962"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "format_timedelta",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 50,
+          "query_ms": 226.8
+        },
+        "tail": {
+          "answer": "None",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 50,
+          "query_ms": 354.1
+        },
+        "lines": {
+          "answer": "default",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 60,
+          "question_tokens": 50,
+          "query_ms": 387.96,
+          "search_ms": 268.4,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "duration_iso_string",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1261,
+          "question_tokens": 50,
+          "query_ms": 480.17,
+          "search_ms": 43.58,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "duration_iso_string",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 11093.69,
+          "context_tokens": 131075,
+          "question_tokens": 50
+        },
+        "cls": {
+          "answer": "format_duration",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1240,
+          "question_tokens": 50,
+          "query_ms": 235.35,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "duration_iso_string",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 820.94,
+          "context_tokens": 1254,
+          "question_tokens": 50,
+          "search_ms": 395.56,
+          "anchors_found": 1,
+          "lines_selected": 112
+        }
+      }
+    },
+    {
+      "id": "D08",
+      "kind": "multi",
+      "evidence": "core/serializers/jsonl:25,core/serializers/json:104",
+      "answer": "ValueError",
+      "question": "When Django's JSON Lines Serializer uses its default encoder on a timezone-aware datetime.time object, which exception does the encoder raise? Give the bare class name.",
+      "project": "django",
+      "sources": [
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/serializers/jsonl.py#L25",
+          "approx_token": 81507,
+          "line_sha256": "680c42b81b2b025b22bdc50de3e532ff93ea5d17bb7319c3c6b0b3cae79e7ff5"
+        },
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/serializers/json.py#L104",
+          "approx_token": 53625,
+          "line_sha256": "09c4f5f0b588fa05f14b387c0f5702597d986669b9df8bcb09595bdf62250bd8"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "TypeError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 50,
+          "query_ms": 113.6
+        },
+        "tail": {
+          "answer": "TypeError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 50,
+          "query_ms": 360.84
+        },
+        "lines": {
+          "answer": "ValueError",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 72,
+          "question_tokens": 50,
+          "query_ms": 463.06,
+          "search_ms": 287.8,
+          "anchors_found": 1
+        },
+        "windows": {
+          "answer": "ValueError",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1186,
+          "question_tokens": 50,
+          "query_ms": 381.42,
+          "search_ms": 46.17,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "ValueError",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 8533.79,
+          "context_tokens": 131075,
+          "question_tokens": 50
+        },
+        "cls": {
+          "answer": "TypeError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1240,
+          "question_tokens": 50,
+          "query_ms": 161.02,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "ValueError",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 782.9,
+          "context_tokens": 1172,
+          "question_tokens": 50,
+          "search_ms": 452.33,
+          "anchors_found": 1,
+          "lines_selected": 108
+        }
+      }
+    },
+    {
+      "id": "D09",
+      "kind": "logic",
+      "evidence": "utils/timesince:59",
+      "answer": "ValueError",
+      "question": "What exception does Django timesince raise when called with depth=0? Give the bare class name.",
+      "project": "django",
+      "sources": [
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/utils/timesince.py#L59",
+          "approx_token": 72467,
+          "line_sha256": "a26ad63a5a84518c8f66dd999febb638e52e11429f282735244aa9e104034270"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "ValueError",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 3,
+          "question_tokens": 39,
+          "query_ms": 169.45
+        },
+        "tail": {
+          "answer": "ValueError",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1536,
+          "question_tokens": 39,
+          "query_ms": 412.58
+        },
+        "lines": {
+          "answer": "ValueError",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 51,
+          "question_tokens": 39,
+          "query_ms": 390.3,
+          "search_ms": 214.51,
+          "anchors_found": 1
+        },
+        "windows": {
+          "answer": "ValueError",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1322,
+          "question_tokens": 39,
+          "query_ms": 431.34,
+          "search_ms": 44.97,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "ValueError",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 8503.26,
+          "context_tokens": 131075,
+          "question_tokens": 39
+        },
+        "cls": {
+          "answer": "ValueError",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1240,
+          "question_tokens": 39,
+          "query_ms": 237.67,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "ValueError",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 711.43,
+          "context_tokens": 1317,
+          "question_tokens": 39,
+          "search_ms": 333.58,
+          "anchors_found": 1,
+          "lines_selected": 128
+        }
+      }
+    },
+    {
+      "id": "D10",
+      "kind": "multi",
+      "evidence": "utils/html:356,utils/http:40",
+      "answer": "2048",
+      "question": "In Django Urlizer.handle_word, what is the numeric maximum length of middle allowed for the simple URL regex test? Give an integer.",
+      "project": "django",
+      "sources": [
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/utils/html.py#L356",
+          "approx_token": 86116,
+          "line_sha256": "6b7094c9b7b25c44434e41a90b28711f3968bf83c55e0a67bb49e6d89e20442b"
+        },
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/utils/http.py#L40",
+          "approx_token": 110615,
+          "line_sha256": "661395c3343894c0ffa2cbe8cd363c0cc7830bdabbad98049fa80a5f2c41b2d1"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "100",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 46,
+          "query_ms": 224.95
+        },
+        "tail": {
+          "answer": "255",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 46,
+          "query_ms": 467.4
+        },
+        "lines": {
+          "answer": "50",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 80,
+          "question_tokens": 46,
+          "query_ms": 441.4,
+          "search_ms": 258.42,
+          "anchors_found": 1
+        },
+        "windows": {
+          "answer": "2048",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1253,
+          "question_tokens": 46,
+          "query_ms": 531.96,
+          "search_ms": 45.94,
+          "anchors_found": 2
+        },
+        "full": {
+          "answer": "500",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 11026.99,
+          "context_tokens": 131075,
+          "question_tokens": 46
+        },
+        "cls": {
+          "answer": "0",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1240,
+          "question_tokens": 46,
+          "query_ms": 164.16,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "2048",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 1095.88,
+          "context_tokens": 1247,
+          "question_tokens": 46,
+          "search_ms": 618.72,
+          "anchors_found": 2,
+          "lines_selected": 106
+        }
+      }
+    },
+    {
+      "id": "D11",
+      "kind": "direct",
+      "evidence": "utils/text:193",
+      "answer": "5000000",
+      "question": "What is the integer value of Django Truncator.MAX_LENGTH_HTML? Use digits only.",
+      "project": "django",
+      "sources": [
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/utils/text.py#L193",
+          "approx_token": 107933,
+          "line_sha256": "58bf197cf3d75aabfaf98d17477ef29afdce98dec6d793337d0e35743329c164"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "1000000",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 37,
+          "query_ms": 444.86
+        },
+        "tail": {
+          "answer": "1000",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 37,
+          "query_ms": 519.54
+        },
+        "lines": {
+          "answer": "5000000",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 64,
+          "question_tokens": 37,
+          "query_ms": 892.05,
+          "search_ms": 433.43,
+          "anchors_found": 1
+        },
+        "windows": {
+          "answer": "5000000",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1354,
+          "question_tokens": 37,
+          "query_ms": 715.49,
+          "search_ms": 44.29,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "5000000",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 21152.92,
+          "context_tokens": 131075,
+          "question_tokens": 37
+        },
+        "cls": {
+          "answer": "1000000",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1240,
+          "question_tokens": 37,
+          "query_ms": 603.37,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "5000000",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 984.46,
+          "context_tokens": 1354,
+          "question_tokens": 37,
+          "search_ms": 335.81,
+          "anchors_found": 1,
+          "lines_selected": 106
+        }
+      }
+    },
+    {
+      "id": "D12",
+      "kind": "direct",
+      "evidence": "core/files/uploadedfile:58",
+      "answer": "255",
+      "question": "In Django UploadedFile._set_name, if the basename exceeds how many characters is it shortened? Give an integer.",
+      "project": "django",
+      "sources": [
+        {
+          "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/files/uploadedfile.py#L58",
+          "approx_token": 130400,
+          "line_sha256": "4cc2d45ed7b893add6e9f70978dec645b6d94a294d3f030f66e590c20b268590"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "255",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 3,
+          "question_tokens": 42,
+          "query_ms": 226.03
+        },
+        "tail": {
+          "answer": "255",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1536,
+          "question_tokens": 42,
+          "query_ms": 481.56
+        },
+        "lines": {
+          "answer": "255",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 71,
+          "question_tokens": 42,
+          "query_ms": 462.66,
+          "search_ms": 230.59,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "255",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1243,
+          "question_tokens": 42,
+          "query_ms": 516.76,
+          "search_ms": 48.35,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "255",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 11073.06,
+          "context_tokens": 131075,
+          "question_tokens": 42
+        },
+        "cls": {
+          "answer": "255",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1240,
+          "question_tokens": 42,
+          "query_ms": 308.96,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "The provided text does not contain any information about the character limit for shortening a basename in Django's UploadedFile._set",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 1890.42,
+          "context_tokens": 1241,
+          "question_tokens": 42,
+          "search_ms": 415.76,
+          "anchors_found": 0,
+          "lines_selected": 96
+        }
+      }
+    },
+    {
+      "id": "P01",
+      "kind": "logic",
+      "evidence": "assertion/truncate:14,assertion/truncate:15",
+      "answer": "640",
+      "question": "Compute the numeric default character threshold DEFAULT_MAX_CHARS for pytest assertion truncation. Give an integer.",
+      "project": "pytest",
+      "sources": [
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/assertion/truncate.py#L14",
+          "approx_token": 280,
+          "line_sha256": "61b8023d442d7c3bf21a5784756407e7a428261ada857b7a8c954bc13f32c357"
+        },
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/assertion/truncate.py#L15",
+          "approx_token": 287,
+          "line_sha256": "474062f44068836d2cf35be066186aa7c9151873a4e7f9e0ceda407c7635c00b"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "100",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 38,
+          "query_ms": 232.21
+        },
+        "tail": {
+          "answer": "100",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 38,
+          "query_ms": 476.52
+        },
+        "lines": {
+          "answer": "5440",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 76,
+          "question_tokens": 38,
+          "query_ms": 486.39,
+          "search_ms": 196.76,
+          "anchors_found": 1
+        },
+        "windows": {
+          "answer": "640",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1322,
+          "question_tokens": 38,
+          "query_ms": 499.82,
+          "search_ms": 45.16,
+          "anchors_found": 2
+        },
+        "full": {
+          "answer": "8",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 6011.67,
+          "context_tokens": 131075,
+          "question_tokens": 38
+        },
+        "cls": {
+          "answer": "100",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1316,
+          "question_tokens": 38,
+          "query_ms": 325.05,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "640",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 777.89,
+          "context_tokens": 1319,
+          "question_tokens": 38,
+          "search_ms": 323.91,
+          "anchors_found": 2,
+          "lines_selected": 107
+        }
+      }
+    },
+    {
+      "id": "P02",
+      "kind": "direct",
+      "evidence": "tmpdir:228",
+      "answer": "3",
+      "question": "How many sessions does pytest's tmp_path_retention_count ini setting keep by default? Give an integer.",
+      "project": "pytest",
+      "sources": [
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/tmpdir.py#L228",
+          "approx_token": 6716,
+          "line_sha256": "9953ee748ba905399a57160d4ece7733a79b7cfa2c7cc721a42077bf8e314be4"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "10",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 40,
+          "query_ms": 173.98
+        },
+        "tail": {
+          "answer": "0",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 40,
+          "query_ms": 365.86
+        },
+        "lines": {
+          "answer": "10",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 72,
+          "question_tokens": 40,
+          "query_ms": 393.59,
+          "search_ms": 217.86,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "3",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1310,
+          "question_tokens": 40,
+          "query_ms": 391.51,
+          "search_ms": 44.68,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "3",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 5993.21,
+          "context_tokens": 131075,
+          "question_tokens": 40
+        },
+        "cls": {
+          "answer": "0",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1316,
+          "question_tokens": 40,
+          "query_ms": 165.8,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "0",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 648.72,
+          "context_tokens": 1302,
+          "question_tokens": 40,
+          "search_ms": 306.26,
+          "anchors_found": 0,
+          "lines_selected": 124
+        }
+      }
+    },
+    {
+      "id": "P03",
+      "kind": "direct",
+      "evidence": "python_api:384",
+      "answer": "1e-6",
+      "question": "What is the exact Python literal assigned to ApproxScalar.DEFAULT_RELATIVE_TOLERANCE in pytest? Preserve its source spelling.",
+      "project": "pytest",
+      "sources": [
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/python_api.py#L384",
+          "approx_token": 10347,
+          "line_sha256": "a374922f79e33ddf887c23fabd67be1492bc2105378a974f610de2c472fdeb7d"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "1e-6",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 3,
+          "question_tokens": 43,
+          "query_ms": 287.18
+        },
+        "tail": {
+          "answer": "The provided code snippet does not contain any reference to `ApproxScalar.DEFAULT_RELATIVE_TOLERANCE` or its value.",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 43,
+          "query_ms": 1614.68
+        },
+        "lines": {
+          "answer": "Decimal(\"1e-6\")",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 78,
+          "question_tokens": 43,
+          "query_ms": 674.26,
+          "search_ms": 216.28,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "1e-6",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1505,
+          "question_tokens": 43,
+          "query_ms": 593.54,
+          "search_ms": 60.72,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "1e-6",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 13614.34,
+          "context_tokens": 131075,
+          "question_tokens": 43
+        },
+        "cls": {
+          "answer": "The exact Python literal assigned to `ApproxScalar.DEFAULT_RELATIVE_TOLERANCE` in pytest is not present in the provided",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1316,
+          "question_tokens": 43,
+          "query_ms": 1815.9,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "Decimal(\"1e-6\")",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 1077.99,
+          "context_tokens": 1503,
+          "question_tokens": 43,
+          "search_ms": 393.03,
+          "anchors_found": 1,
+          "lines_selected": 123
+        }
+      }
+    },
+    {
+      "id": "P04",
+      "kind": "direct",
+      "evidence": "terminal:74",
+      "answer": "fE",
+      "question": "What is the exact case-sensitive string value of _REPORTCHARS_DEFAULT in pytest terminal reporting? Omit quotes.",
+      "project": "pytest",
+      "sources": [
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/terminal.py#L74",
+          "approx_token": 23748,
+          "line_sha256": "f6e558e9d750156001da54cd3c729505b6a32937d89645a34aa1edf5b8518585"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "_reportchars_default",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 42,
+          "query_ms": 231.21
+        },
+        "tail": {
+          "answer": "The provided code does not contain any reference to `_REPORTCHARS_DEFAULT`. Therefore, based on the given content, the",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 42,
+          "query_ms": 1595.61
+        },
+        "lines": {
+          "answer": "fE",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 67,
+          "question_tokens": 42,
+          "query_ms": 381.26,
+          "search_ms": 210.88,
+          "anchors_found": 1
+        },
+        "windows": {
+          "answer": "fE",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1251,
+          "question_tokens": 42,
+          "query_ms": 439.25,
+          "search_ms": 48.79,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "fE",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 8536.76,
+          "context_tokens": 131075,
+          "question_tokens": 42
+        },
+        "cls": {
+          "answer": "The provided content is a corrupted and malformed Python file snippet, heavily mixed with syntax errors, incomplete statements, and non-",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1316,
+          "question_tokens": 42,
+          "query_ms": 1854.68,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "fE",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 767.34,
+          "context_tokens": 1251,
+          "question_tokens": 42,
+          "search_ms": 374.13,
+          "anchors_found": 1,
+          "lines_selected": 103
+        }
+      }
+    },
+    {
+      "id": "P05",
+      "kind": "multi",
+      "evidence": "assertion/__init__:172,assertion/truncate:46",
+      "answer": "2",
+      "question": "The pytest assertion comparison hook passes the explanation to a truncation helper. Outside CI with positive limits, what is the lowest assertion verbosity level that turns truncation off? Give an integer.",
+      "project": "pytest",
+      "sources": [
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/assertion/__init__.py#L172",
+          "approx_token": 39178,
+          "line_sha256": "9a00ec9bf646ab73403f48d4682e1720d6993f724eec5c08fa623df239788743"
+        },
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/assertion/truncate.py#L46",
+          "approx_token": 595,
+          "line_sha256": "696d633ab7f8aec71abe2904988802805adcd96071f645520b49728d266312e2"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "2",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 3,
+          "question_tokens": 56,
+          "query_ms": 118.17
+        },
+        "tail": {
+          "answer": "0",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 56,
+          "query_ms": 367.63
+        },
+        "lines": {
+          "answer": "0",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 83,
+          "question_tokens": 56,
+          "query_ms": 397.0,
+          "search_ms": 277.56,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "2",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1328,
+          "question_tokens": 56,
+          "query_ms": 405.18,
+          "search_ms": 52.28,
+          "anchors_found": 0
+        },
+        "full": {
+          "answer": "2",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 6008.34,
+          "context_tokens": 131075,
+          "question_tokens": 56
+        },
+        "cls": {
+          "answer": "2",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1316,
+          "question_tokens": 56,
+          "query_ms": 164.13,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "2",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 802.9,
+          "context_tokens": 1317,
+          "question_tokens": 56,
+          "search_ms": 451.41,
+          "anchors_found": 0,
+          "lines_selected": 106
+        }
+      }
+    },
+    {
+      "id": "P06",
+      "kind": "logic",
+      "evidence": "monkeypatch:328",
+      "answer": "NEW|OLD",
+      "question": "With variable X initially set to OLD, what exact value results from pytest MonkeyPatch.setenv(\"X\", \"NEW\", prepend=\"|\")? Omit quotes.",
+      "project": "pytest",
+      "sources": [
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/monkeypatch.py#L328",
+          "approx_token": 56424,
+          "line_sha256": "39b5f73c9735749d49ad07eefc3cc73e2fe42f6c654a029acc7b115a13966f79"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "OLD|NEW",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 52,
+          "query_ms": 231.88
+        },
+        "tail": {
+          "answer": "NEW|OLD",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1536,
+          "question_tokens": 52,
+          "query_ms": 498.23
+        },
+        "lines": {
+          "answer": "NEW|OLD",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 94,
+          "question_tokens": 52,
+          "query_ms": 457.99,
+          "search_ms": 224.99,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "NEW|OLD",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1437,
+          "question_tokens": 52,
+          "query_ms": 512.05,
+          "search_ms": 51.63,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "NEW|OLD",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 11053.53,
+          "context_tokens": 131075,
+          "question_tokens": 52
+        },
+        "cls": {
+          "answer": "OLD|NEW",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1316,
+          "question_tokens": 52,
+          "query_ms": 307.84,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "OLD|NEW",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 793.19,
+          "context_tokens": 1432,
+          "question_tokens": 52,
+          "search_ms": 337.09,
+          "anchors_found": 1,
+          "lines_selected": 127
+        }
+      }
+    },
+    {
+      "id": "P07",
+      "kind": "direct",
+      "evidence": "junitxml:419",
+      "answer": "xunit2",
+      "question": "What is the default value of the pytest junit_family ini setting? Give just the string without quotes.",
+      "project": "pytest",
+      "sources": [
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/junitxml.py#L419",
+          "approx_token": 84279,
+          "line_sha256": "22c81c5a7f6e64be0c5839c71388c4f3fe25adac25fde32c8051339001473951"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "auto",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 39,
+          "query_ms": 114.91
+        },
+        "tail": {
+          "answer": "auto",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 39,
+          "query_ms": 367.76
+        },
+        "lines": {
+          "answer": "xunit2",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 75,
+          "question_tokens": 39,
+          "query_ms": 430.76,
+          "search_ms": 203.26,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "xunit2",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1204,
+          "question_tokens": 39,
+          "query_ms": 447.12,
+          "search_ms": 46.66,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "xunit1",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 11043.22,
+          "context_tokens": 131075,
+          "question_tokens": 39
+        },
+        "cls": {
+          "answer": "auto",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1316,
+          "question_tokens": 39,
+          "query_ms": 162.34,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "xunit1",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 741.29,
+          "context_tokens": 1197,
+          "question_tokens": 39,
+          "search_ms": 343.16,
+          "anchors_found": 0,
+          "lines_selected": 110
+        }
+      }
+    },
+    {
+      "id": "P08",
+      "kind": "multi",
+      "evidence": "fixtures:230,scope:91",
+      "answer": "Function",
+      "question": "Which Scope member is omitted from the list of high scopes iterated by pytest fixtures.reorder_items? Give the exact capitalized enum member name without the class prefix.",
+      "project": "pytest",
+      "sources": [
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/fixtures.py#L230",
+          "approx_token": 88275,
+          "line_sha256": "92047a49a1e6c6526be56619dbcf1592b6eb6fe42e6e89f4c7f59211c43b6820"
+        },
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/scope.py#L91",
+          "approx_token": 2106,
+          "line_sha256": "2ff2f676ae0cc8d749c2f578981c4b9553660a24ab393ed7456737484752fded"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "SCOPE_SINGLETON",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 51,
+          "query_ms": 285.4
+        },
+        "tail": {
+          "answer": "None",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 51,
+          "query_ms": 365.5
+        },
+        "lines": {
+          "answer": "TESTSESSION",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 50,
+          "question_tokens": 51,
+          "query_ms": 438.22,
+          "search_ms": 264.9,
+          "anchors_found": 1
+        },
+        "windows": {
+          "answer": "Function",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1137,
+          "question_tokens": 51,
+          "query_ms": 334.15,
+          "search_ms": 52.54,
+          "anchors_found": 2
+        },
+        "full": {
+          "answer": "Function",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 5997.68,
+          "context_tokens": 131075,
+          "question_tokens": 51
+        },
+        "cls": {
+          "answer": "FUNCTION_SCOPE",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1316,
+          "question_tokens": 51,
+          "query_ms": 237.71,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "Function",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 732.41,
+          "context_tokens": 1130,
+          "question_tokens": 51,
+          "search_ms": 449.34,
+          "anchors_found": 2,
+          "lines_selected": 97
+        }
+      }
+    },
+    {
+      "id": "P09",
+      "kind": "logic",
+      "evidence": "fixtures:256",
+      "answer": "3",
+      "question": "For a non-function scope, what minimum number of items avoids the immediate early return at the start of pytest reorder_items_atscope? Give an integer.",
+      "project": "pytest",
+      "sources": [
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/fixtures.py#L256",
+          "approx_token": 88499,
+          "line_sha256": "0e680a610accb66096e2ea1c3738cf9c8758cea1240d9eb70165e5e39cb0cceb"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "1",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 50,
+          "query_ms": 116.32
+        },
+        "tail": {
+          "answer": "0",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 50,
+          "query_ms": 385.55
+        },
+        "lines": {
+          "answer": "1",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 71,
+          "question_tokens": 50,
+          "query_ms": 367.34,
+          "search_ms": 250.22,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "3",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1292,
+          "question_tokens": 50,
+          "query_ms": 392.58,
+          "search_ms": 51.65,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "3",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 6018.63,
+          "context_tokens": 131075,
+          "question_tokens": 50
+        },
+        "cls": {
+          "answer": "1",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1316,
+          "question_tokens": 50,
+          "query_ms": 162.12,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "3",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 778.81,
+          "context_tokens": 1283,
+          "question_tokens": 50,
+          "search_ms": 436.5,
+          "anchors_found": 1,
+          "lines_selected": 107
+        }
+      }
+    },
+    {
+      "id": "P10",
+      "kind": "multi",
+      "evidence": "nodes:213,stash:112",
+      "answer": "_storage",
+      "question": "In pytest, for key in node.stash membership, which private attribute on the stash object does its containment method check? Give only the attribute name, including underscores.",
+      "project": "pytest",
+      "sources": [
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/nodes.py#L213",
+          "approx_token": 19035,
+          "line_sha256": "847797927f640960498ba6935612a73e27d552febcc4be3308a8dd1c47139a1f"
+        },
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/stash.py#L112",
+          "approx_token": 108310,
+          "line_sha256": "51f0363a1107f05a90bdbc7eb4786a874ebc0ba8ce15ab4618ab3f739dba36ac"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "_contains_key",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 52,
+          "query_ms": 228.02
+        },
+        "tail": {
+          "answer": "__members__",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 52,
+          "query_ms": 486.41
+        },
+        "lines": {
+          "answer": "__contains__",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 65,
+          "question_tokens": 52,
+          "query_ms": 479.71,
+          "search_ms": 250.77,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "__members__",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1319,
+          "question_tokens": 52,
+          "query_ms": 511.89,
+          "search_ms": 52.64,
+          "anchors_found": 0
+        },
+        "full": {
+          "answer": "__contains__",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 11058.64,
+          "context_tokens": 131075,
+          "question_tokens": 52
+        },
+        "cls": {
+          "answer": "__members__",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1316,
+          "question_tokens": 52,
+          "query_ms": 309.41,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "tmppath_result_key",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 996.2,
+          "context_tokens": 1319,
+          "question_tokens": 52,
+          "search_ms": 431.43,
+          "anchors_found": 1,
+          "lines_selected": 126
+        }
+      }
+    },
+    {
+      "id": "P11",
+      "kind": "direct",
+      "evidence": "main:178",
+      "answer": "prepend",
+      "question": "In pytest, what is the default value of the --import-mode command-line option? Give the string without quotes.",
+      "project": "pytest",
+      "sources": [
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/main.py#L178",
+          "approx_token": 114421,
+          "line_sha256": "9668bd1c0f991c2c2d83e674a5e614095165cfacddd0ae8b5249547801dda063"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "auto",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 42,
+          "query_ms": 115.44
+        },
+        "tail": {
+          "answer": "auto",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 42,
+          "query_ms": 367.54
+        },
+        "lines": {
+          "answer": "auto",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 54,
+          "question_tokens": 42,
+          "query_ms": 335.88,
+          "search_ms": 209.24,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "auto",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1299,
+          "question_tokens": 42,
+          "query_ms": 397.87,
+          "search_ms": 55.85,
+          "anchors_found": 0
+        },
+        "full": {
+          "answer": "prepend",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 6002.82,
+          "context_tokens": 131075,
+          "question_tokens": 42
+        },
+        "cls": {
+          "answer": "auto",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1316,
+          "question_tokens": 42,
+          "query_ms": 161.98,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "auto",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 735.74,
+          "context_tokens": 1292,
+          "question_tokens": 42,
+          "search_ms": 392.99,
+          "anchors_found": 0,
+          "lines_selected": 103
+        }
+      }
+    },
+    {
+      "id": "P12",
+      "kind": "logic",
+      "evidence": "threadexception:72",
+      "answer": "ExceptionGroup",
+      "question": "When pytest collect_thread_exception has accumulated two errors, which exception class does it raise to wrap them? Give the bare class name.",
+      "project": "pytest",
+      "sources": [
+        {
+          "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/threadexception.py#L72",
+          "approx_token": 129397,
+          "line_sha256": "20739f6e87b191bcbb0bdad97b2d4b415ad6d40e50f979aec0d0896a229c5576"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "CollectThreadError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 45,
+          "query_ms": 342.64
+        },
+        "tail": {
+          "answer": "BaseException",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 45,
+          "query_ms": 428.75
+        },
+        "lines": {
+          "answer": "ExceptionGroup",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 46,
+          "question_tokens": 45,
+          "query_ms": 638.56,
+          "search_ms": 463.57,
+          "anchors_found": 1
+        },
+        "windows": {
+          "answer": "ExceptionGroup",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 997,
+          "question_tokens": 45,
+          "query_ms": 358.91,
+          "search_ms": 42.58,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "ExceptionGroup",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 8544.9,
+          "context_tokens": 131075,
+          "question_tokens": 45
+        },
+        "cls": {
+          "answer": "pytest.exceptions.ExceptionGroup",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1316,
+          "question_tokens": 45,
+          "query_ms": 381.81,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "ExceptionGroup",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 915.51,
+          "context_tokens": 991,
+          "question_tokens": 45,
+          "search_ms": 600.24,
+          "anchors_found": 1,
+          "lines_selected": 91
+        }
+      }
+    },
+    {
+      "id": "R01",
+      "kind": "logic",
+      "evidence": "syntax:147",
+      "answer": "default",
+      "question": "When Rich PygmentsSyntaxTheme cannot find a requested style by name, what literal fallback name does it pass to get_style_by_name? Omit quotes.",
+      "project": "rich",
+      "sources": [
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/syntax.py#L147",
+          "approx_token": 3266,
+          "line_sha256": "c1d46757e4ad902886acdc8fbde5fd13e9077f3bc6d2c582d34589ab3d0d1c63"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "default",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 3,
+          "question_tokens": 50,
+          "query_ms": 121.24
+        },
+        "tail": {
+          "answer": "default",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1536,
+          "question_tokens": 50,
+          "query_ms": 373.32
+        },
+        "lines": {
+          "answer": "monokai",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 63,
+          "question_tokens": 50,
+          "query_ms": 487.62,
+          "search_ms": 243.48,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "default",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1216,
+          "question_tokens": 50,
+          "query_ms": 342.68,
+          "search_ms": 50.22,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "default",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 6005.74,
+          "context_tokens": 131075,
+          "question_tokens": 50
+        },
+        "cls": {
+          "answer": "default",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1211,
+          "question_tokens": 50,
+          "query_ms": 168.76,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "default",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 662.16,
+          "context_tokens": 1208,
+          "question_tokens": 50,
+          "search_ms": 369.94,
+          "anchors_found": 1,
+          "lines_selected": 127
+        }
+      }
+    },
+    {
+      "id": "R02",
+      "kind": "direct",
+      "evidence": "layout:264",
+      "answer": "column",
+      "question": "What is the default string value of the splitter argument of Rich Layout.split? Omit quotes.",
+      "project": "rich",
+      "sources": [
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/layout.py#L264",
+          "approx_token": 12688,
+          "line_sha256": "12f19ecb9db273849d93af205b3481e04fbc31bf3cd9e9fc45abe6d6e6f961eb"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": ",",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 38,
+          "query_ms": 119.81
+        },
+        "tail": {
+          "answer": "None",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 38,
+          "query_ms": 371.89
+        },
+        "lines": {
+          "answer": "row",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 66,
+          "question_tokens": 38,
+          "query_ms": 315.98,
+          "search_ms": 199.09,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "row",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1479,
+          "question_tokens": 38,
+          "query_ms": 409.51,
+          "search_ms": 54.12,
+          "anchors_found": 0
+        },
+        "full": {
+          "answer": "\"column\"",
+          "strict": false,
+          "normalized": true,
+          "query_ms": 11074.29,
+          "context_tokens": 131075,
+          "question_tokens": 38
+        },
+        "cls": {
+          "answer": "\"\"",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1211,
+          "question_tokens": 38,
+          "query_ms": 165.51,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "\"column\"",
+          "strict": false,
+          "normalized": true,
+          "query_ms": 756.69,
+          "context_tokens": 1477,
+          "question_tokens": 38,
+          "search_ms": 295.41,
+          "anchors_found": 1,
+          "lines_selected": 136
+        }
+      }
+    },
+    {
+      "id": "R03",
+      "kind": "logic",
+      "evidence": "prompt:351,prompt:362",
+      "answer": "InvalidResponse",
+      "question": "What exception does Rich Confirm.process_response raise on the input string 'maybe'? Give the bare class name.",
+      "project": "rich",
+      "sources": [
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/prompt.py#L351",
+          "approx_token": 26750,
+          "line_sha256": "a8b7f4c58d4a54f9ac3a7677810fd2fd9782c6e3f26f93e7b4ec0b6ec6adb2e5"
+        },
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/prompt.py#L362",
+          "approx_token": 26863,
+          "line_sha256": "a50c527e4ecfdad5f57a37952f830aa44a911d82872e6113a6907dac5d566cb6"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "ValueError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 40,
+          "query_ms": 176.84
+        },
+        "tail": {
+          "answer": "ValueError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 40,
+          "query_ms": 443.54
+        },
+        "lines": {
+          "answer": "ColorParseError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 56,
+          "question_tokens": 40,
+          "query_ms": 447.14,
+          "search_ms": 218.43,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "InvalidResponse",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1144,
+          "question_tokens": 40,
+          "query_ms": 383.5,
+          "search_ms": 41.03,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "InvalidResponse",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 8535.43,
+          "context_tokens": 131075,
+          "question_tokens": 40
+        },
+        "cls": {
+          "answer": "No exception is raised.",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1211,
+          "question_tokens": 40,
+          "query_ms": 463.4,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "InvalidResponse",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 620.8,
+          "context_tokens": 1139,
+          "question_tokens": 40,
+          "search_ms": 283.25,
+          "anchors_found": 0,
+          "lines_selected": 137
+        }
+      }
+    },
+    {
+      "id": "R04",
+      "kind": "direct",
+      "evidence": "traceback:87",
+      "answer": "88",
+      "question": "What integer is the default code_width parameter for Rich traceback.install?",
+      "project": "rich",
+      "sources": [
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/traceback.py#L87",
+          "approx_token": 28618,
+          "line_sha256": "e307f608fe9251c3afa97491b9991e3ebe265910f90c1cf1fde7bb2402f18203"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "4096",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 32,
+          "query_ms": 289.78
+        },
+        "tail": {
+          "answer": "The default value for the `code_width` parameter in `rich.traceback.install` is not explicitly defined in the provided",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 32,
+          "query_ms": 1616.52
+        },
+        "lines": {
+          "answer": "88",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 41,
+          "question_tokens": 32,
+          "query_ms": 358.38,
+          "search_ms": 182.78,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "88",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1524,
+          "question_tokens": 32,
+          "query_ms": 718.64,
+          "search_ms": 298.26,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "The default value for the `code_width` parameter in `Rich traceback.install` is not explicitly defined in the provided code",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 61629.69,
+          "context_tokens": 131075,
+          "question_tokens": 32
+        },
+        "cls": {
+          "answer": "80",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1211,
+          "question_tokens": 32,
+          "query_ms": 360.58,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "88",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 708.71,
+          "context_tokens": 1518,
+          "question_tokens": 32,
+          "search_ms": 291.45,
+          "anchors_found": 1,
+          "lines_selected": 129
+        }
+      }
+    },
+    {
+      "id": "R05",
+      "kind": "direct",
+      "evidence": "table:376",
+      "answer": "ellipsis",
+      "question": "In Rich Table.add_column, what is the default overflow method string? Omit quotes.",
+      "project": "rich",
+      "sources": [
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/table.py#L376",
+          "approx_token": 40565,
+          "line_sha256": "8974990dbc52060a1aab34c52fc031d8ca558c1072a46b8db40068fb749beeab"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "clip",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 37,
+          "query_ms": 116.25
+        },
+        "tail": {
+          "answer": "truncate",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 37,
+          "query_ms": 379.59
+        },
+        "lines": {
+          "answer": "ellipsis",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 46,
+          "question_tokens": 37,
+          "query_ms": 315.17,
+          "search_ms": 198.19,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "ellipsis",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1321,
+          "question_tokens": 37,
+          "query_ms": 399.69,
+          "search_ms": 49.91,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "ellipsis",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 6004.34,
+          "context_tokens": 131075,
+          "question_tokens": 37
+        },
+        "cls": {
+          "answer": "\"fold\"",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1211,
+          "question_tokens": 37,
+          "query_ms": 313.78,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "fold",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 645.01,
+          "context_tokens": 1308,
+          "question_tokens": 37,
+          "search_ms": 298.52,
+          "anchors_found": 0,
+          "lines_selected": 130
+        }
+      }
+    },
+    {
+      "id": "R06",
+      "kind": "logic",
+      "evidence": "filesize:27",
+      "answer": "1 byte",
+      "question": "What exact text does Rich filesize.decimal(1) return with default arguments? Omit quotes.",
+      "project": "rich",
+      "sources": [
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/filesize.py#L27",
+          "approx_token": 50215,
+          "line_sha256": "cd6eca14bbc176bc81bef9ab1db4d79e8ceed5b663be9bf353697093d8503f2c"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "1.0",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 39,
+          "query_ms": 229.95
+        },
+        "tail": {
+          "answer": "1.0",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 39,
+          "query_ms": 510.79
+        },
+        "lines": {
+          "answer": "1B",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 58,
+          "question_tokens": 39,
+          "query_ms": 369.49,
+          "search_ms": 196.04,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "1.0 B",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1295,
+          "question_tokens": 39,
+          "query_ms": 564.77,
+          "search_ms": 47.3,
+          "anchors_found": 0
+        },
+        "full": {
+          "answer": "1 byte",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 8512.65,
+          "context_tokens": 131075,
+          "question_tokens": 39
+        },
+        "cls": {
+          "answer": "1.0",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1211,
+          "question_tokens": 39,
+          "query_ms": 317.24,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "1",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 623.54,
+          "context_tokens": 1290,
+          "question_tokens": 39,
+          "search_ms": 281.61,
+          "anchors_found": 1,
+          "lines_selected": 157
+        }
+      }
+    },
+    {
+      "id": "R07",
+      "kind": "direct",
+      "evidence": "progress_bar:15",
+      "answer": "20",
+      "question": "What is the integer value of PULSE_SIZE in Rich progress_bar?",
+      "project": "rich",
+      "sources": [
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/progress_bar.py#L15",
+          "approx_token": 52920,
+          "line_sha256": "df4dbf1afb02aaaf08f929d019523fdf6ea2bb8549715109c2da822b5e57be07"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "30",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 33,
+          "query_ms": 174.96
+        },
+        "tail": {
+          "answer": "The provided text does not mention or define a variable named `PULSE_SIZE` in the context of Rich's progress_bar",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 33,
+          "query_ms": 1625.15
+        },
+        "lines": {
+          "answer": "6",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 70,
+          "question_tokens": 33,
+          "query_ms": 302.01,
+          "search_ms": 185.23,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "20",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1476,
+          "question_tokens": 33,
+          "query_ms": 462.32,
+          "search_ms": 52.08,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "20",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 8504.96,
+          "context_tokens": 131075,
+          "question_tokens": 33
+        },
+        "cls": {
+          "answer": "The provided text does not contain any information about the integer value of PULSE_SIZE in Rich progress_bar. Therefore, based",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1211,
+          "question_tokens": 33,
+          "query_ms": 1792.08,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "20",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 695.03,
+          "context_tokens": 1472,
+          "question_tokens": 33,
+          "search_ms": 293.36,
+          "anchors_found": 1,
+          "lines_selected": 135
+        }
+      }
+    },
+    {
+      "id": "R08",
+      "kind": "multi",
+      "evidence": "layout:113,_ratio:53",
+      "answer": "1",
+      "question": "Inside the helper used by Rich RowSplitter to compute child widths, what integer replaces a falsy edge ratio in the denominator of the portion calculation?",
+      "project": "rich",
+      "sources": [
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/layout.py#L113",
+          "approx_token": 11613,
+          "line_sha256": "70c85a6be314a0b378ca7462c328f8373e16bbe524d5cb1b7c4b20f38fc355ba"
+        },
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/_ratio.py#L53",
+          "approx_token": 124187,
+          "line_sha256": "8002ab228be0cef7ccf4064c59dac53784970becf971f5f6ef8d6719994a3ded"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "1",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 3,
+          "question_tokens": 49,
+          "query_ms": 116.01
+        },
+        "tail": {
+          "answer": "1",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1536,
+          "question_tokens": 49,
+          "query_ms": 384.22
+        },
+        "lines": {
+          "answer": "1",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 94,
+          "question_tokens": 49,
+          "query_ms": 376.27,
+          "search_ms": 258.31,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "1",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1518,
+          "question_tokens": 49,
+          "query_ms": 649.93,
+          "search_ms": 282.81,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "1",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 5991.23,
+          "context_tokens": 131075,
+          "question_tokens": 49
+        },
+        "cls": {
+          "answer": "1",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1211,
+          "question_tokens": 49,
+          "query_ms": 163.67,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "1",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 764.16,
+          "context_tokens": 1512,
+          "question_tokens": 49,
+          "search_ms": 397.83,
+          "anchors_found": 2,
+          "lines_selected": 106
+        }
+      }
+    },
+    {
+      "id": "R09",
+      "kind": "logic",
+      "evidence": "style:542",
+      "answer": "StyleSyntaxError",
+      "question": "What bare exception class does Rich Style.parse raise if the final token is link with no following URL?",
+      "project": "rich",
+      "sources": [
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/style.py#L542",
+          "approx_token": 89061,
+          "line_sha256": "3a687c40a60b024e4ecad59c6c730c33036138d29925793dbdeea8e135d62b2c"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "ValueError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 39,
+          "query_ms": 172.64
+        },
+        "tail": {
+          "answer": "ValueError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 39,
+          "query_ms": 443.29
+        },
+        "lines": {
+          "answer": "errors.StyleSyntaxError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 76,
+          "question_tokens": 39,
+          "query_ms": 520.06,
+          "search_ms": 233.62,
+          "anchors_found": 1
+        },
+        "windows": {
+          "answer": "errors.StyleSyntaxError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1174,
+          "question_tokens": 39,
+          "query_ms": 509.25,
+          "search_ms": 51.27,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "StyleSyntaxError",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 11044.01,
+          "context_tokens": 131075,
+          "question_tokens": 39
+        },
+        "cls": {
+          "answer": "ValueError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1211,
+          "question_tokens": 39,
+          "query_ms": 237.13,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "errors.StyleSyntaxError",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 823.94,
+          "context_tokens": 1170,
+          "question_tokens": 39,
+          "search_ms": 376.58,
+          "anchors_found": 1,
+          "lines_selected": 126
+        }
+      }
+    },
+    {
+      "id": "R10",
+      "kind": "multi",
+      "evidence": "console:1502,errors:13",
+      "answer": "StyleError",
+      "question": "In Rich Console.get_style, parsing fails with no default supplied. What is the immediate base class of the new exception raised by get_style? Give just the base class name.",
+      "project": "rich",
+      "sources": [
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/console.py#L1502",
+          "approx_token": 113392,
+          "line_sha256": "c46bdcc611f003567d4815e22615c5fdbff698f13091d6564ed9098ffdb33bcd"
+        },
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/errors.py#L13",
+          "approx_token": 28039,
+          "line_sha256": "424d27aaa18209194c3215d541e997f4e7edf71d3780600c1e2027b08a1f6764"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "ValueError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 54,
+          "query_ms": 173.16
+        },
+        "tail": {
+          "answer": "ValueError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 54,
+          "query_ms": 432.06
+        },
+        "lines": {
+          "answer": "TypeError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 69,
+          "question_tokens": 54,
+          "query_ms": 410.94,
+          "search_ms": 277.62,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "MissingStyle",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1306,
+          "question_tokens": 54,
+          "query_ms": 463.59,
+          "search_ms": 56.06,
+          "anchors_found": 0
+        },
+        "full": {
+          "answer": "MissingStyle",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 8509.38,
+          "context_tokens": 131075,
+          "question_tokens": 54
+        },
+        "cls": {
+          "answer": "ValueError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1211,
+          "question_tokens": 54,
+          "query_ms": 241.69,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "StyleError",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 904.71,
+          "context_tokens": 1305,
+          "question_tokens": 54,
+          "search_ms": 500.55,
+          "anchors_found": 0,
+          "lines_selected": 120
+        }
+      }
+    },
+    {
+      "id": "R11",
+      "kind": "multi",
+      "evidence": "console:1828,errors:33",
+      "answer": "ConsoleError",
+      "question": "What is the direct superclass of the exception raised by Rich Console.update_screen when the alternate screen is inactive? Give the bare superclass name.",
+      "project": "rich",
+      "sources": [
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/console.py#L1828",
+          "approx_token": 116076,
+          "line_sha256": "da2bcb6eb1b5496fcf16672e542c9035e9a0ddc58a227e64cc1ef37fbb858c14"
+        },
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/errors.py#L33",
+          "approx_token": 28114,
+          "line_sha256": "360fec63a6b23c4238c446eb0625aba3b3a5b49a5c520adf12a8097f9dafdf42"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "ValueError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 46,
+          "query_ms": 173.11
+        },
+        "tail": {
+          "answer": "ValueError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1536,
+          "question_tokens": 46,
+          "query_ms": 430.85
+        },
+        "lines": {
+          "answer": "BrokenPipeError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 74,
+          "question_tokens": 46,
+          "query_ms": 472.23,
+          "search_ms": 239.67,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "NoAltScreen",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1225,
+          "question_tokens": 46,
+          "query_ms": 452.69,
+          "search_ms": 47.41,
+          "anchors_found": 2
+        },
+        "full": {
+          "answer": "NoAltScreen",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 11043.49,
+          "context_tokens": 131075,
+          "question_tokens": 46
+        },
+        "cls": {
+          "answer": "ValueError",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1211,
+          "question_tokens": 46,
+          "query_ms": 237.07,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "NoAltScreen",
+          "strict": false,
+          "normalized": false,
+          "query_ms": 745.49,
+          "context_tokens": 1214,
+          "question_tokens": 46,
+          "search_ms": 348.54,
+          "anchors_found": 1,
+          "lines_selected": 131
+        }
+      }
+    },
+    {
+      "id": "R12",
+      "kind": "direct",
+      "evidence": "markdown:537",
+      "answer": "monokai",
+      "question": "Which code_theme string does Rich Markdown use by default? Omit quotes.",
+      "project": "rich",
+      "sources": [
+        {
+          "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/markdown.py#L537",
+          "approx_token": 128778,
+          "line_sha256": "9212aeb79728dc6d08ea644c03d517ef6f3ce9df1c3d60dafcabad8e16ff3cde"
+        }
+      ],
+      "outputs": {
+        "closed": {
+          "answer": "default",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 3,
+          "question_tokens": 34,
+          "query_ms": 116.85
+        },
+        "tail": {
+          "answer": "monokai",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1536,
+          "question_tokens": 34,
+          "query_ms": 512.93
+        },
+        "lines": {
+          "answer": "default",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 43,
+          "question_tokens": 34,
+          "query_ms": 528.84,
+          "search_ms": 413.03,
+          "anchors_found": 0
+        },
+        "windows": {
+          "answer": "monokai",
+          "strict": true,
+          "normalized": true,
+          "context_tokens": 1490,
+          "question_tokens": 34,
+          "query_ms": 527.59,
+          "search_ms": 57.79,
+          "anchors_found": 1
+        },
+        "full": {
+          "answer": "monokai",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 11057.81,
+          "context_tokens": 131075,
+          "question_tokens": 34
+        },
+        "cls": {
+          "answer": "default",
+          "strict": false,
+          "normalized": false,
+          "context_tokens": 1211,
+          "question_tokens": 34,
+          "query_ms": 163.58,
+          "flagged": true,
+          "spill": "CAPACITY_EXCEEDED"
+        },
+        "matched": {
+          "answer": "monokai",
+          "strict": true,
+          "normalized": true,
+          "query_ms": 917.51,
+          "context_tokens": 1487,
+          "question_tokens": 34,
+          "search_ms": 454.6,
+          "anchors_found": 1,
+          "lines_selected": 140
+        }
+      }
+    }
+  ]
+}

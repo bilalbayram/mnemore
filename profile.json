@@ -1,0 +1,48 @@
+{
+  "python": "3.11.10",
+  "platform": "Darwin",
+  "projects": {
+    "django": {
+      "windows": {
+        "stored_bytes": 633486,
+        "retained_python_bytes": 19748968,
+        "build_peak": 20429547,
+        "queries_peak_including_retained": 20269434
+      },
+      "lines": {
+        "stored_bytes": 633486,
+        "retained_python_bytes": 634007,
+        "build_peak": 3177585,
+        "queries_peak_including_retained": 12670620
+      }
+    },
+    "pytest": {
+      "windows": {
+        "stored_bytes": 614072,
+        "retained_python_bytes": 18175550,
+        "build_peak": 18861605,
+        "queries_peak_including_retained": 18688447
+      },
+      "lines": {
+        "stored_bytes": 614072,
+        "retained_python_bytes": 614577,
+        "build_peak": 3074515,
+        "queries_peak_including_retained": 12268917
+      }
+    },
+    "rich": {
+      "windows": {
+        "stored_bytes": 618416,
+        "retained_python_bytes": 17486170,
+        "build_peak": 18517048,
+        "queries_peak_including_retained": 18026154
+      },
+      "lines": {
+        "stored_bytes": 618416,
+        "retained_python_bytes": 618905,
+        "build_peak": 4950573,
+        "queries_peak_including_retained": 12514131
+      }
+    }
+  }
+}

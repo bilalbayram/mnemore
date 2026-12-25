@@ -1,0 +1,520 @@
+{
+  "questions_sha256": "0387e60ca1e686f0ac6e7c7bbc4af1b3d2e2a47bcb7d76b28481a2ca60a5809c",
+  "projects": {
+    "django": {
+      "sha256": "ba51d972eaaa0bf8a57c31020efd58f59529fe5df43985866532a34edac8fb67",
+      "source_bytes": 606103,
+      "tokens": 131072,
+      "file_starts": {
+        "django/core/checks/files.py": 11,
+        "django/core/mail/backends/base.py": 128,
+        "django/core/cache/backends/dummy.py": 467,
+        "django/core/cache/__init__.py": 710,
+        "django/core/mail/backends/smtp.py": 1139,
+        "django/utils/ipv6.py": 2268,
+        "django/core/checks/templates.py": 2696,
+        "django/core/management/commands/flush.py": 2766,
+        "django/core/mail/backends/filebased.py": 3488,
+        "django/core/checks/database.py": 4006,
+        "django/utils/lorem_ipsum.py": 4087,
+        "django/core/files/storage/__init__.py": 5775,
+        "django/utils/datastructures.py": 5916,
+        "django/utils/formats.py": 8225,
+        "django/utils/crypto.py": 10698,
+        "django/core/servers/basehttp.py": 11334,
+        "django/utils/dates.py": 13521,
+        "django/core/management/__init__.py": 14258,
+        "django/utils/tree.py": 17824,
+        "django/core/cache/backends/redis.py": 18795,
+        "django/utils/numberformat.py": 20537,
+        "django/utils/xmlutils.py": 21406,
+        "django/core/management/commands/loaddata.py": 21672,
+        "django/core/checks/model_checks.py": 24878,
+        "django/core/files/storage/base.py": 26718,
+        "django/utils/_os.py": 28375,
+        "django/core/files/utils.py": 28895,
+        "django/utils/choices.py": 29465,
+        "django/core/serializers/base.py": 30348,
+        "django/core/paginator.py": 32902,
+        "django/core/handlers/asgi.py": 34686,
+        "django/utils/inspect.py": 37442,
+        "django/utils/autoreload.py": 38065,
+        "django/core/wsgi.py": 43221,
+        "django/utils/module_loading.py": 43320,
+        "django/utils/decorators.py": 44126,
+        "django/core/checks/security/base.py": 45780,
+        "django/core/files/images.py": 48075,
+        "django/core/management/commands/sqlflush.py": 48649,
+        "django/utils/cache.py": 48862,
+        "django/core/checks/commands.py": 52716,
+        "django/core/serializers/json.py": 52931,
+        "django/utils/feedgenerator.py": 53715,
+        "django/utils/encoding.py": 57732,
+        "django/utils/translation/trans_null.py": 60014,
+        "django/core/cache/backends/db.py": 60301,
+        "django/core/serializers/pyyaml.py": 62468,
+        "django/core/files/move.py": 63152,
+        "django/utils/functional.py": 63830,
+        "django/utils/dateformat.py": 67013,
+        "django/core/management/commands/squashmigrations.py": 69733,
+        "django/utils/timesince.py": 71793,
+        "django/core/files/storage/filesystem.py": 73184,
+        "django/utils/deconstruct.py": 75088,
+        "django/utils/timezone.py": 75504,
+        "django/utils/translation/__init__.py": 77167,
+        "django/core/cache/utils.py": 79056,
+        "django/utils/hashable.py": 79151,
+        "django/core/management/commands/sqlmigrate.py": 79322,
+        "django/utils/translation/reloader.py": 79996,
+        "django/core/files/__init__.py": 80237,
+        "django/core/management/commands/optimizemigration.py": 80268,
+        "django/core/mail/utils.py": 81221,
+        "django/core/serializers/jsonl.py": 81358,
+        "django/core/cache/backends/memcached.py": 81825,
+        "django/utils/html.py": 83335,
+        "django/core/management/utils.py": 87410,
+        "django/utils/asyncio.py": 88695,
+        "django/utils/termcolors.py": 88927,
+        "django/core/management/commands/dumpdata.py": 90834,
+        "django/core/signing.py": 92845,
+        "django/core/checks/security/sessions.py": 95104,
+        "django/core/management/commands/runserver.py": 95734,
+        "django/core/management/commands/startapp.py": 97429,
+        "django/core/checks/messages.py": 97540,
+        "django/core/files/temp.py": 98134,
+        "django/core/management/commands/createcachetable.py": 98679,
+        "django/core/management/color.py": 99589,
+        "django/core/management/commands/compilemessages.py": 100307,
+        "django/core/checks/__init__.py": 101676,
+        "django/utils/duration.py": 102027,
+        "django/core/mail/backends/dummy.py": 102362,
+        "django/core/management/templates.py": 102415,
+        "django/core/mail/__init__.py": 105453,
+        "django/utils/text.py": 106640,
+        "django/utils/http.py": 110139,
+        "django/core/management/commands/migrate.py": 113643,
+        "django/core/checks/urls.py": 117580,
+        "django/utils/regex_helper.py": 118659,
+        "django/core/management/commands/testserver.py": 121313,
+        "django/core/handlers/base.py": 121768,
+        "django/core/management/commands/test.py": 124434,
+        "django/core/mail/backends/__init__.py": 124912,
+        "django/utils/itercompat.py": 124930,
+        "django/core/management/base.py": 125060,
+        "django/core/signals.py": 130023,
+        "django/core/files/uploadedfile.py": 130061,
+        "django/core/files/storage/mixins.py": 130986
+      },
+      "evidence": {
+        "D01": [
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/mail/backends/smtp.py#L35",
+            "approx_token": 1307,
+            "line_sha256": "f0260cdc4bad91623689a3a319ef2add0f2bfac59c1754b42139fe7df17d73d6"
+          }
+        ],
+        "D02": [
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/cache/backends/redis.py#L107",
+            "approx_token": 19516,
+            "line_sha256": "78285ac6140c929d5d900b3e17aa7607137440c6d528d24e40c7d24f0db97b45"
+          }
+        ],
+        "D03": [
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/handlers/asgi.py#L46",
+            "approx_token": 34924,
+            "line_sha256": "4a3fbc5532227b021011239dfb8dc52a936bc7666155f5d2c4efe3f6f262f1d0"
+          }
+        ],
+        "D04": [
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/paginator.py#L83",
+            "approx_token": 33411,
+            "line_sha256": "b981da9485b912417486747dd147db76767b8b4437596e0bb9d00868c86fbfa5"
+          },
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/paginator.py#L84",
+            "approx_token": 33416,
+            "line_sha256": "d77427215e76656aab983825a25b43f05b60003e5dce4624254028bdea98acb5"
+          }
+        ],
+        "D05": [
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/utils/autoreload.py#L274",
+            "approx_token": 40116,
+            "line_sha256": "ed05dfeb09601a0140b68aaa95acf47a32901384647ac3134ea7a066bb94caa8"
+          }
+        ],
+        "D06": [
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/files/images.py#L58",
+            "approx_token": 48410,
+            "line_sha256": "b41910f376f5607d54b6b9872763bb651369910c54c26d96888ec1c198491b7c"
+          }
+        ],
+        "D07": [
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/utils/html.py#L102",
+            "approx_token": 84075,
+            "line_sha256": "2f2504b338ee65a2175efd7073470e500d7c8c8e73db5444df7caf64243be5b1"
+          },
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/serializers/json.py#L110",
+            "approx_token": 53670,
+            "line_sha256": "f2e60378f05c44b056b7855816d45b89daa628be21525926b1ccedc6cdfcc962"
+          }
+        ],
+        "D08": [
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/serializers/jsonl.py#L25",
+            "approx_token": 81507,
+            "line_sha256": "680c42b81b2b025b22bdc50de3e532ff93ea5d17bb7319c3c6b0b3cae79e7ff5"
+          },
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/serializers/json.py#L104",
+            "approx_token": 53625,
+            "line_sha256": "09c4f5f0b588fa05f14b387c0f5702597d986669b9df8bcb09595bdf62250bd8"
+          }
+        ],
+        "D09": [
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/utils/timesince.py#L59",
+            "approx_token": 72467,
+            "line_sha256": "a26ad63a5a84518c8f66dd999febb638e52e11429f282735244aa9e104034270"
+          }
+        ],
+        "D10": [
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/utils/html.py#L356",
+            "approx_token": 86116,
+            "line_sha256": "6b7094c9b7b25c44434e41a90b28711f3968bf83c55e0a67bb49e6d89e20442b"
+          },
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/utils/http.py#L40",
+            "approx_token": 110615,
+            "line_sha256": "661395c3343894c0ffa2cbe8cd363c0cc7830bdabbad98049fa80a5f2c41b2d1"
+          }
+        ],
+        "D11": [
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/utils/text.py#L193",
+            "approx_token": 107933,
+            "line_sha256": "58bf197cf3d75aabfaf98d17477ef29afdce98dec6d793337d0e35743329c164"
+          }
+        ],
+        "D12": [
+          {
+            "url": "https://github.com/django/django/blob/47fe39af56ecd0ad73b9c7562511015e96b91b80/django/core/files/uploadedfile.py#L58",
+            "approx_token": 130400,
+            "line_sha256": "4cc2d45ed7b893add6e9f70978dec645b6d94a294d3f030f66e590c20b268590"
+          }
+        ]
+      }
+    },
+    "pytest": {
+      "sha256": "0bc49136c965522a35ef7da2868579734b1ba37ce38cddb086941f6c174ac400",
+      "source_bytes": 590371,
+      "tokens": 131072,
+      "file_starts": {
+        "src/_pytest/tracemalloc.py": 13,
+        "src/_pytest/assertion/truncate.py": 212,
+        "src/_pytest/scope.py": 1504,
+        "src/_pytest/_py/error.py": 2135,
+        "src/_pytest/_code/source.py": 2984,
+        "src/_pytest/tmpdir.py": 4804,
+        "src/_pytest/python_api.py": 7441,
+        "src/_pytest/timing.py": 14650,
+        "src/_pytest/helpconfig.py": 15349,
+        "src/_pytest/nodes.py": 17425,
+        "src/_pytest/terminal.py": 23348,
+        "src/_pytest/pastebin.py": 36944,
+        "src/_pytest/assertion/__init__.py": 37921,
+        "src/_pytest/recwarn.py": 39512,
+        "src/_pytest/freeze_support.py": 42439,
+        "src/_pytest/_py/path.py": 42743,
+        "src/_pytest/config/compat.py": 53269,
+        "src/_pytest/monkeypatch.py": 53944,
+        "src/_pytest/deprecated.py": 57213,
+        "src/_pytest/hookspec.py": 57997,
+        "src/_pytest/raises.py": 67510,
+        "src/_pytest/junitxml.py": 80760,
+        "src/_pytest/__init__.py": 86498,
+        "src/_pytest/fixtures.py": 86602,
+        "src/_pytest/_io/__init__.py": 103495,
+        "src/_pytest/legacypath.py": 103549,
+        "src/_pytest/stash.py": 107557,
+        "src/_pytest/faulthandler.py": 108358,
+        "src/_pytest/config/exceptions.py": 109227,
+        "src/_pytest/debugging.py": 109294,
+        "src/_pytest/_argcomplete.py": 112440,
+        "src/_pytest/main.py": 113313,
+        "src/_pytest/logging.py": 121421,
+        "src/_pytest/threadexception.py": 128958,
+        "src/_pytest/warnings.py": 130017
+      },
+      "evidence": {
+        "P01": [
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/assertion/truncate.py#L14",
+            "approx_token": 280,
+            "line_sha256": "61b8023d442d7c3bf21a5784756407e7a428261ada857b7a8c954bc13f32c357"
+          },
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/assertion/truncate.py#L15",
+            "approx_token": 287,
+            "line_sha256": "474062f44068836d2cf35be066186aa7c9151873a4e7f9e0ceda407c7635c00b"
+          }
+        ],
+        "P02": [
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/tmpdir.py#L228",
+            "approx_token": 6716,
+            "line_sha256": "9953ee748ba905399a57160d4ece7733a79b7cfa2c7cc721a42077bf8e314be4"
+          }
+        ],
+        "P03": [
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/python_api.py#L384",
+            "approx_token": 10347,
+            "line_sha256": "a374922f79e33ddf887c23fabd67be1492bc2105378a974f610de2c472fdeb7d"
+          }
+        ],
+        "P04": [
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/terminal.py#L74",
+            "approx_token": 23748,
+            "line_sha256": "f6e558e9d750156001da54cd3c729505b6a32937d89645a34aa1edf5b8518585"
+          }
+        ],
+        "P05": [
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/assertion/__init__.py#L172",
+            "approx_token": 39178,
+            "line_sha256": "9a00ec9bf646ab73403f48d4682e1720d6993f724eec5c08fa623df239788743"
+          },
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/assertion/truncate.py#L46",
+            "approx_token": 595,
+            "line_sha256": "696d633ab7f8aec71abe2904988802805adcd96071f645520b49728d266312e2"
+          }
+        ],
+        "P06": [
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/monkeypatch.py#L328",
+            "approx_token": 56424,
+            "line_sha256": "39b5f73c9735749d49ad07eefc3cc73e2fe42f6c654a029acc7b115a13966f79"
+          }
+        ],
+        "P07": [
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/junitxml.py#L419",
+            "approx_token": 84279,
+            "line_sha256": "22c81c5a7f6e64be0c5839c71388c4f3fe25adac25fde32c8051339001473951"
+          }
+        ],
+        "P08": [
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/fixtures.py#L230",
+            "approx_token": 88275,
+            "line_sha256": "92047a49a1e6c6526be56619dbcf1592b6eb6fe42e6e89f4c7f59211c43b6820"
+          },
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/scope.py#L91",
+            "approx_token": 2106,
+            "line_sha256": "2ff2f676ae0cc8d749c2f578981c4b9553660a24ab393ed7456737484752fded"
+          }
+        ],
+        "P09": [
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/fixtures.py#L256",
+            "approx_token": 88499,
+            "line_sha256": "0e680a610accb66096e2ea1c3738cf9c8758cea1240d9eb70165e5e39cb0cceb"
+          }
+        ],
+        "P10": [
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/nodes.py#L213",
+            "approx_token": 19035,
+            "line_sha256": "847797927f640960498ba6935612a73e27d552febcc4be3308a8dd1c47139a1f"
+          },
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/stash.py#L112",
+            "approx_token": 108310,
+            "line_sha256": "51f0363a1107f05a90bdbc7eb4786a874ebc0ba8ce15ab4618ab3f739dba36ac"
+          }
+        ],
+        "P11": [
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/main.py#L178",
+            "approx_token": 114421,
+            "line_sha256": "9668bd1c0f991c2c2d83e674a5e614095165cfacddd0ae8b5249547801dda063"
+          }
+        ],
+        "P12": [
+          {
+            "url": "https://github.com/pytest-dev/pytest/blob/bfae4224fd554d3d7f2c277a4cc092b6ec6af3ae/src/_pytest/threadexception.py#L72",
+            "approx_token": 129397,
+            "line_sha256": "20739f6e87b191bcbb0bdad97b2d4b415ad6d40e50f979aec0d0896a229c5576"
+          }
+        ]
+      }
+    },
+    "rich": {
+      "sha256": "b25e4367ec5b2b6c552104a425eb97e6b6d47af28104db266d3d23ae3db8c92e",
+      "source_bytes": 592141,
+      "tokens": 131072,
+      "file_starts": {
+        "rich/align.py": 9,
+        "rich/syntax.py": 2189,
+        "rich/screen.py": 9713,
+        "rich/_export_format.py": 10062,
+        "rich/protocol.py": 10669,
+        "rich/layout.py": 11002,
+        "rich/rule.py": 14040,
+        "rich/pretty.py": 15096,
+        "rich/markup.py": 22778,
+        "rich/prompt.py": 24552,
+        "rich/palette.py": 27186,
+        "rich/errors.py": 27997,
+        "rich/traceback.py": 28138,
+        "rich/jupyter.py": 35165,
+        "rich/measure.py": 35954,
+        "rich/table.py": 37030,
+        "rich/emoji.py": 45482,
+        "rich/columns.py": 46058,
+        "rich/ansi.py": 47561,
+        "rich/_windows.py": 49302,
+        "rich/region.py": 49710,
+        "rich/_loop.py": 49760,
+        "rich/filesize.py": 50050,
+        "rich/_inspect.py": 50708,
+        "rich/progress_bar.py": 52823,
+        "rich/_win32_console.py": 54682,
+        "rich/terminal_theme.py": 59901,
+        "rich/color.py": 61520,
+        "rich/progress.py": 67281,
+        "rich/file_proxy.py": 80512,
+        "rich/__main__.py": 80901,
+        "rich/control.py": 82983,
+        "rich/style.py": 84624,
+        "rich/text.py": 90979,
+        "rich/pager.py": 101404,
+        "rich/_null_file.py": 101610,
+        "rich/themes.py": 101985,
+        "rich/console.py": 102014,
+        "rich/_log_render.py": 123057,
+        "rich/_ratio.py": 123765,
+        "rich/markdown.py": 125016,
+        "rich/diagnose.py": 130441,
+        "rich/live.py": 130679
+      },
+      "evidence": {
+        "R01": [
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/syntax.py#L147",
+            "approx_token": 3266,
+            "line_sha256": "c1d46757e4ad902886acdc8fbde5fd13e9077f3bc6d2c582d34589ab3d0d1c63"
+          }
+        ],
+        "R02": [
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/layout.py#L264",
+            "approx_token": 12688,
+            "line_sha256": "12f19ecb9db273849d93af205b3481e04fbc31bf3cd9e9fc45abe6d6e6f961eb"
+          }
+        ],
+        "R03": [
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/prompt.py#L351",
+            "approx_token": 26750,
+            "line_sha256": "a8b7f4c58d4a54f9ac3a7677810fd2fd9782c6e3f26f93e7b4ec0b6ec6adb2e5"
+          },
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/prompt.py#L362",
+            "approx_token": 26863,
+            "line_sha256": "a50c527e4ecfdad5f57a37952f830aa44a911d82872e6113a6907dac5d566cb6"
+          }
+        ],
+        "R04": [
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/traceback.py#L87",
+            "approx_token": 28618,
+            "line_sha256": "e307f608fe9251c3afa97491b9991e3ebe265910f90c1cf1fde7bb2402f18203"
+          }
+        ],
+        "R05": [
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/table.py#L376",
+            "approx_token": 40565,
+            "line_sha256": "8974990dbc52060a1aab34c52fc031d8ca558c1072a46b8db40068fb749beeab"
+          }
+        ],
+        "R06": [
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/filesize.py#L27",
+            "approx_token": 50215,
+            "line_sha256": "cd6eca14bbc176bc81bef9ab1db4d79e8ceed5b663be9bf353697093d8503f2c"
+          }
+        ],
+        "R07": [
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/progress_bar.py#L15",
+            "approx_token": 52920,
+            "line_sha256": "df4dbf1afb02aaaf08f929d019523fdf6ea2bb8549715109c2da822b5e57be07"
+          }
+        ],
+        "R08": [
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/layout.py#L113",
+            "approx_token": 11613,
+            "line_sha256": "70c85a6be314a0b378ca7462c328f8373e16bbe524d5cb1b7c4b20f38fc355ba"
+          },
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/_ratio.py#L53",
+            "approx_token": 124187,
+            "line_sha256": "8002ab228be0cef7ccf4064c59dac53784970becf971f5f6ef8d6719994a3ded"
+          }
+        ],
+        "R09": [
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/style.py#L542",
+            "approx_token": 89061,
+            "line_sha256": "3a687c40a60b024e4ecad59c6c730c33036138d29925793dbdeea8e135d62b2c"
+          }
+        ],
+        "R10": [
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/console.py#L1502",
+            "approx_token": 113392,
+            "line_sha256": "c46bdcc611f003567d4815e22615c5fdbff698f13091d6564ed9098ffdb33bcd"
+          },
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/errors.py#L13",
+            "approx_token": 28039,
+            "line_sha256": "424d27aaa18209194c3215d541e997f4e7edf71d3780600c1e2027b08a1f6764"
+          }
+        ],
+        "R11": [
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/console.py#L1828",
+            "approx_token": 116076,
+            "line_sha256": "da2bcb6eb1b5496fcf16672e542c9035e9a0ddc58a227e64cc1ef37fbb858c14"
+          },
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/errors.py#L33",
+            "approx_token": 28114,
+            "line_sha256": "360fec63a6b23c4238c446eb0625aba3b3a5b49a5c520adf12a8097f9dafdf42"
+          }
+        ],
+        "R12": [
+          {
+            "url": "https://github.com/Textualize/rich/blob/494f83c923ca54ecc943bf5e60c0004e65fbb54e/rich/markdown.py#L537",
+            "approx_token": 128778,
+            "line_sha256": "9212aeb79728dc6d08ea644c03d517ef6f3ce9df1c3d60dafcabad8e16ff3cde"
+          }
+        ]
+      }
+    }
+  }
+}

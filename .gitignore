@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+repos/
+Qwen*/
+*.tmp
+.DS_Store

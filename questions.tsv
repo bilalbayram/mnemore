@@ -1,0 +1,37 @@
+id	kind	evidence	answer	question
+D01	direct	core/mail/backends/smtp:35	EMAIL_PORT	In Django's SMTP EmailBackend constructor, which settings attribute supplies the fallback port? Give the bare attribute name.
+D02	logic	core/cache/backends/redis:107	delete	When RedisCacheClient.set is called with timeout=0, which Redis client method is invoked on the key? Give only the method name.
+D03	direct	core/handlers/asgi:46	60	How many seconds is ASGIRequest.body_receive_timeout in Django? Give an integer.
+D04	logic	core/paginator:83,core/paginator:84	17	In Django Paginator.get_page, if validation raises EmptyPage and this paginator has 17 pages, which page number will be requested? Give an integer.
+D05	logic	utils/autoreload:274	3	Which child process return code makes restart_with_reloader loop again in Django's autoreloader? Give the integer.
+D06	direct	core/files/images:58	1024	How many bytes is the initial chunk_size in Django get_image_dimensions? Give an integer.
+D07	multi	utils/html:102,core/serializers/json:110	duration_iso_string	With no custom encoder, Django json_script serializes a datetime.timedelta. Which helper function formats that duration inside the selected encoder? Give the bare function name.
+D08	multi	core/serializers/jsonl:25,core/serializers/json:104	ValueError	When Django's JSON Lines Serializer uses its default encoder on a timezone-aware datetime.time object, which exception does the encoder raise? Give the bare class name.
+D09	logic	utils/timesince:59	ValueError	What exception does Django timesince raise when called with depth=0? Give the bare class name.
+D10	multi	utils/html:356,utils/http:40	2048	In Django Urlizer.handle_word, what is the numeric maximum length of middle allowed for the simple URL regex test? Give an integer.
+D11	direct	utils/text:193	5000000	What is the integer value of Django Truncator.MAX_LENGTH_HTML? Use digits only.
+D12	direct	core/files/uploadedfile:58	255	In Django UploadedFile._set_name, if the basename exceeds how many characters is it shortened? Give an integer.
+P01	logic	assertion/truncate:14,assertion/truncate:15	640	Compute the numeric default character threshold DEFAULT_MAX_CHARS for pytest assertion truncation. Give an integer.
+P02	direct	tmpdir:228	3	How many sessions does pytest's tmp_path_retention_count ini setting keep by default? Give an integer.
+P03	direct	python_api:384	1e-6	What is the exact Python literal assigned to ApproxScalar.DEFAULT_RELATIVE_TOLERANCE in pytest? Preserve its source spelling.
+P04	direct	terminal:74	fE	What is the exact case-sensitive string value of _REPORTCHARS_DEFAULT in pytest terminal reporting? Omit quotes.
+P05	multi	assertion/__init__:172,assertion/truncate:46	2	The pytest assertion comparison hook passes the explanation to a truncation helper. Outside CI with positive limits, what is the lowest assertion verbosity level that turns truncation off? Give an integer.
+P06	logic	monkeypatch:328	NEW|OLD	With variable X initially set to OLD, what exact value results from pytest MonkeyPatch.setenv("X", "NEW", prepend="|")? Omit quotes.
+P07	direct	junitxml:419	xunit2	What is the default value of the pytest junit_family ini setting? Give just the string without quotes.
+P08	multi	fixtures:230,scope:91	Function	Which Scope member is omitted from the list of high scopes iterated by pytest fixtures.reorder_items? Give the exact capitalized enum member name without the class prefix.
+P09	logic	fixtures:256	3	For a non-function scope, what minimum number of items avoids the immediate early return at the start of pytest reorder_items_atscope? Give an integer.
+P10	multi	nodes:213,stash:112	_storage	In pytest, for key in node.stash membership, which private attribute on the stash object does its containment method check? Give only the attribute name, including underscores.
+P11	direct	main:178	prepend	In pytest, what is the default value of the --import-mode command-line option? Give the string without quotes.
+P12	logic	threadexception:72	ExceptionGroup	When pytest collect_thread_exception has accumulated two errors, which exception class does it raise to wrap them? Give the bare class name.
+R01	logic	syntax:147	default	When Rich PygmentsSyntaxTheme cannot find a requested style by name, what literal fallback name does it pass to get_style_by_name? Omit quotes.
+R02	direct	layout:264	column	What is the default string value of the splitter argument of Rich Layout.split? Omit quotes.
+R03	logic	prompt:351,prompt:362	InvalidResponse	What exception does Rich Confirm.process_response raise on the input string 'maybe'? Give the bare class name.
+R04	direct	traceback:87	88	What integer is the default code_width parameter for Rich traceback.install?
+R05	direct	table:376	ellipsis	In Rich Table.add_column, what is the default overflow method string? Omit quotes.
+R06	logic	filesize:27	1 byte	What exact text does Rich filesize.decimal(1) return with default arguments? Omit quotes.
+R07	direct	progress_bar:15	20	What is the integer value of PULSE_SIZE in Rich progress_bar?
+R08	multi	layout:113,_ratio:53	1	Inside the helper used by Rich RowSplitter to compute child widths, what integer replaces a falsy edge ratio in the denominator of the portion calculation?
+R09	logic	style:542	StyleSyntaxError	What bare exception class does Rich Style.parse raise if the final token is link with no following URL?
+R10	multi	console:1502,errors:13	StyleError	In Rich Console.get_style, parsing fails with no default supplied. What is the immediate base class of the new exception raised by get_style? Give just the base class name.
+R11	multi	console:1828,errors:33	ConsoleError	What is the direct superclass of the exception raised by Rich Console.update_screen when the alternate screen is inactive? Give the bare superclass name.
+R12	direct	markdown:537	monokai	Which code_theme string does Rich Markdown use by default? Omit quotes.

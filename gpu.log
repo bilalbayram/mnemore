@@ -1,0 +1,48 @@
+0 s name, memory.total [MiB]
+0 s NVIDIA L4, 23034 MiB
+OK Symbolia-Assurance/hybrid-cls-v2 787f30969
+OK django/django 47fe39af5
+OK pytest-dev/pytest bfae4224f
+OK Textualize/rich 494f83c92
+33 s RUN GPU NVIDIA L4 torch 2.14.1+cu130
+37 s RUN Loading Qwen/Qwen3-4B-Instruct-2507
+67 s RUN Model ready 262144
+69 s RUN Start django 131072 closed
+77 s RUN Done django closed 4 12 build_ms 0.02 peak_MiB 7704
+78 s RUN Start django 131072 tail
+83 s RUN Done django tail 3 12 build_ms 0.01 peak_MiB 8371
+83 s RUN Start django 131072 lines
+89 s RUN Done django lines 6 12 build_ms 6.37 peak_MiB 7735
+89 s RUN Start django 131072 windows
+95 s RUN Done django windows 12 12 build_ms 224.23 peak_MiB 8316
+95 s RUN Start django 131072 full
+148 s RUN ERROR django full OutOfMemoryError('CUDA out of memory. Tried to allocate 2.00 GiB. GPU 0 has a total capacity of 22.03 GiB of which 1.66 GiB is free. Including non-PyTorch memory, this process has 20.37 GiB memory in use. Of the allocated memory 19.94 GiB is allocated by PyTorch, and 203.31 MiB is reserved by PyTorch but unallocated.')
+149 s RUN Start django 131072 cls
+280 s RUN Done django cls 3 12 build_ms 128149.32 peak_MiB 15011
+282 s RUN Start pytest 131072 closed
+285 s RUN Done pytest closed 2 12 build_ms 0.01 peak_MiB 7714
+285 s RUN Start pytest 131072 tail
+292 s RUN Done pytest tail 1 12 build_ms 0.01 peak_MiB 8382
+293 s RUN Start pytest 131072 lines
+298 s RUN Done pytest lines 4 12 build_ms 6.18 peak_MiB 7752
+298 s RUN Start pytest 131072 windows
+304 s RUN Done pytest windows 10 12 build_ms 201.03 peak_MiB 8362
+304 s RUN Start pytest 131072 full
+361 s RUN ERROR pytest full OutOfMemoryError('CUDA out of memory. Tried to allocate 2.00 GiB. GPU 0 has a total capacity of 22.03 GiB of which 1.51 GiB is free. Including non-PyTorch memory, this process has 20.51 GiB memory in use. Of the allocated memory 19.95 GiB is allocated by PyTorch, and 335.19 MiB is reserved by PyTorch but unallocated.')
+362 s RUN Start pytest 131072 cls
+498 s RUN Done pytest cls 1 12 build_ms 129882.1 peak_MiB 15011
+499 s RUN Start rich 131072 closed
+501 s RUN Done rich closed 2 12 build_ms 0.02 peak_MiB 7714
+502 s RUN Start rich 131072 tail
+509 s RUN Done rich tail 3 12 build_ms 0.03 peak_MiB 8381
+509 s RUN Start rich 131072 lines
+514 s RUN Done rich lines 3 12 build_ms 7.68 peak_MiB 7751
+515 s RUN Start rich 131072 windows
+521 s RUN Done rich windows 7 12 build_ms 209.75 peak_MiB 8371
+521 s RUN Start rich 131072 full
+579 s RUN ERROR rich full OutOfMemoryError('CUDA out of memory. Tried to allocate 2.00 GiB. GPU 0 has a total capacity of 22.03 GiB of which 1.51 GiB is free. Including non-PyTorch memory, this process has 20.51 GiB memory in use. Of the allocated memory 19.95 GiB is allocated by PyTorch, and 335.19 MiB is reserved by PyTorch but unallocated.')
+579 s RUN Start rich 131072 cls
+714 s RUN Done rich cls 2 12 build_ms 129946.29 peak_MiB 15011
+SHA256 092d7b9a52f98e391fdcd7044ef8945e306636c86d05430edd3f25e1f3f82d72
+END128 12124
+Geçen saniye 717

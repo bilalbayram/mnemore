@@ -1,0 +1,68 @@
+Betikler ve 36 soru hazır.
+0 s name, memory.total [MiB]
+0 s NVIDIA L4, 23034 MiB
+OK Symbolia-Assurance/hybrid-cls-v2 787f30969
+OK django/django 47fe39af5
+OK pytest-dev/pytest bfae4224f
+OK Textualize/rich 494f83c92
+MCP_READY
+
+61 s RUN GPU NVIDIA L4 2.14.1+cu130
+61 s RUN Loading Qwen/Qwen3-4B-Instruct-2507
+RUNNING
+105 s RUN Cache check True
+105 s RUN Start django 131072 matched
+105 s RUN Queries D04 matched 4
+105 s RUN Queries D08 matched 8
+105 s RUN Queries D12 matched 12
+105 s RUN Done django matched 9 12 build_ms 6.66 peak_MiB 8314
+105 s RUN Start django 131072 full
+RUNNING
+RUNNING
+RUNNING
+240 s RUN Full KV 131075 tokens 16 GPU layers
+RUNNING
+288 s RUN Queries D04 full 4
+RUNNING
+332 s RUN Queries D08 full 8
+RUNNING
+376 s RUN Queries D12 full 12
+376 s RUN Done django full 10 12 build_ms 158774.13 peak_MiB 18473
+376 s RUN Start pytest 131072 matched
+376 s RUN Queries P04 matched 4
+376 s RUN Queries P08 matched 8
+376 s RUN Queries P12 matched 12
+376 s RUN Done pytest matched 6 12 build_ms 6.17 peak_MiB 8353
+376 s RUN Start pytest 131072 full
+RUNNING
+RUNNING
+RUNNING
+RUNNING
+552 s RUN Full KV 131075 tokens 16 GPU layers
+RUNNING
+596 s RUN Queries P04 full 4
+RUNNING
+639 s RUN Queries P08 full 8
+639 s RUN Queries P12 full 12
+639 s RUN Done pytest full 9 12 build_ms 162296.55 peak_MiB 18478
+639 s RUN Start rich 131072 matched
+639 s RUN Queries R04 matched 4
+639 s RUN Queries R08 matched 8
+639 s RUN Queries R12 matched 12
+639 s RUN Done rich matched 7 12 build_ms 7.22 peak_MiB 8360
+639 s RUN Start rich 131072 full
+RUNNING
+RUNNING
+RUNNING
+RUNNING
+815 s RUN Full KV 131075 tokens 16 GPU layers
+RUNNING
+RUNNING
+904 s RUN Queries R04 full 4
+RUNNING
+947 s RUN Queries R08 full 8
+RUNNING
+962 s RUN Queries R12 full 12
+962 s RUN Done rich full 8 12 build_ms 161721.77 peak_MiB 18476
+TERMINATED 0
+SHA256 0dc67aba23dfd90b8952b02f05baed04196880392b4df06a307f6899e674f574

@@ -1,0 +1,445 @@
+{
+  "D01": {
+    "limit": 1148,
+    "tokens": 1148,
+    "selected": 111,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "django/core/mail/backends/smtp.py",
+        35
+      ]
+    ]
+  },
+  "D02": {
+    "limit": 1410,
+    "tokens": 1406,
+    "selected": 126,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "django/core/cache/backends/redis.py",
+        107
+      ]
+    ]
+  },
+  "D03": {
+    "limit": 1402,
+    "tokens": 1390,
+    "selected": 142,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "django/core/handlers/asgi.py",
+        46
+      ]
+    ]
+  },
+  "D04": {
+    "limit": 1101,
+    "tokens": 1100,
+    "selected": 97,
+    "matches": 2,
+    "n": 2,
+    "references": [
+      [
+        "django/core/paginator.py",
+        83
+      ],
+      [
+        "django/core/paginator.py",
+        84
+      ]
+    ]
+  },
+  "D05": {
+    "limit": 1116,
+    "tokens": 1105,
+    "selected": 108,
+    "matches": 0,
+    "n": 1,
+    "references": []
+  },
+  "D06": {
+    "limit": 1072,
+    "tokens": 1068,
+    "selected": 101,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "django/core/files/images.py",
+        58
+      ]
+    ]
+  },
+  "D07": {
+    "limit": 1258,
+    "tokens": 1251,
+    "selected": 112,
+    "matches": 1,
+    "n": 2,
+    "references": [
+      [
+        "django/utils/html.py",
+        102
+      ]
+    ]
+  },
+  "D08": {
+    "limit": 1183,
+    "tokens": 1169,
+    "selected": 108,
+    "matches": 1,
+    "n": 2,
+    "references": [
+      [
+        "django/core/serializers/json.py",
+        104
+      ]
+    ]
+  },
+  "D09": {
+    "limit": 1319,
+    "tokens": 1314,
+    "selected": 128,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "django/utils/timesince.py",
+        59
+      ]
+    ]
+  },
+  "D10": {
+    "limit": 1250,
+    "tokens": 1244,
+    "selected": 106,
+    "matches": 2,
+    "n": 2,
+    "references": [
+      [
+        "django/utils/html.py",
+        356
+      ],
+      [
+        "django/utils/http.py",
+        40
+      ]
+    ]
+  },
+  "D11": {
+    "limit": 1351,
+    "tokens": 1351,
+    "selected": 106,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "django/utils/text.py",
+        193
+      ]
+    ]
+  },
+  "D12": {
+    "limit": 1240,
+    "tokens": 1238,
+    "selected": 96,
+    "matches": 0,
+    "n": 1,
+    "references": []
+  },
+  "P01": {
+    "limit": 1319,
+    "tokens": 1316,
+    "selected": 107,
+    "matches": 2,
+    "n": 2,
+    "references": [
+      [
+        "src/_pytest/assertion/truncate.py",
+        14
+      ],
+      [
+        "src/_pytest/assertion/truncate.py",
+        15
+      ]
+    ]
+  },
+  "P02": {
+    "limit": 1307,
+    "tokens": 1299,
+    "selected": 124,
+    "matches": 0,
+    "n": 1,
+    "references": []
+  },
+  "P03": {
+    "limit": 1502,
+    "tokens": 1500,
+    "selected": 123,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "src/_pytest/python_api.py",
+        384
+      ]
+    ]
+  },
+  "P04": {
+    "limit": 1248,
+    "tokens": 1248,
+    "selected": 103,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "src/_pytest/terminal.py",
+        74
+      ]
+    ]
+  },
+  "P05": {
+    "limit": 1325,
+    "tokens": 1314,
+    "selected": 106,
+    "matches": 0,
+    "n": 2,
+    "references": []
+  },
+  "P06": {
+    "limit": 1434,
+    "tokens": 1429,
+    "selected": 127,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "src/_pytest/monkeypatch.py",
+        328
+      ]
+    ]
+  },
+  "P07": {
+    "limit": 1201,
+    "tokens": 1194,
+    "selected": 110,
+    "matches": 0,
+    "n": 1,
+    "references": []
+  },
+  "P08": {
+    "limit": 1134,
+    "tokens": 1127,
+    "selected": 97,
+    "matches": 2,
+    "n": 2,
+    "references": [
+      [
+        "src/_pytest/fixtures.py",
+        230
+      ],
+      [
+        "src/_pytest/scope.py",
+        91
+      ]
+    ]
+  },
+  "P09": {
+    "limit": 1289,
+    "tokens": 1280,
+    "selected": 107,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "src/_pytest/fixtures.py",
+        256
+      ]
+    ]
+  },
+  "P10": {
+    "limit": 1316,
+    "tokens": 1316,
+    "selected": 126,
+    "matches": 1,
+    "n": 2,
+    "references": [
+      [
+        "src/_pytest/nodes.py",
+        213
+      ]
+    ]
+  },
+  "P11": {
+    "limit": 1296,
+    "tokens": 1289,
+    "selected": 103,
+    "matches": 0,
+    "n": 1,
+    "references": []
+  },
+  "P12": {
+    "limit": 994,
+    "tokens": 988,
+    "selected": 91,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "src/_pytest/threadexception.py",
+        72
+      ]
+    ]
+  },
+  "R01": {
+    "limit": 1213,
+    "tokens": 1205,
+    "selected": 127,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "rich/syntax.py",
+        147
+      ]
+    ]
+  },
+  "R02": {
+    "limit": 1476,
+    "tokens": 1474,
+    "selected": 136,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "rich/layout.py",
+        264
+      ]
+    ]
+  },
+  "R03": {
+    "limit": 1141,
+    "tokens": 1136,
+    "selected": 137,
+    "matches": 0,
+    "n": 2,
+    "references": []
+  },
+  "R04": {
+    "limit": 1521,
+    "tokens": 1515,
+    "selected": 129,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "rich/traceback.py",
+        87
+      ]
+    ]
+  },
+  "R05": {
+    "limit": 1318,
+    "tokens": 1305,
+    "selected": 130,
+    "matches": 0,
+    "n": 1,
+    "references": []
+  },
+  "R06": {
+    "limit": 1292,
+    "tokens": 1287,
+    "selected": 157,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "rich/filesize.py",
+        27
+      ]
+    ]
+  },
+  "R07": {
+    "limit": 1473,
+    "tokens": 1469,
+    "selected": 135,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "rich/progress_bar.py",
+        15
+      ]
+    ]
+  },
+  "R08": {
+    "limit": 1515,
+    "tokens": 1509,
+    "selected": 106,
+    "matches": 2,
+    "n": 2,
+    "references": [
+      [
+        "rich/layout.py",
+        113
+      ],
+      [
+        "rich/_ratio.py",
+        53
+      ]
+    ]
+  },
+  "R09": {
+    "limit": 1171,
+    "tokens": 1167,
+    "selected": 126,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "rich/style.py",
+        542
+      ]
+    ]
+  },
+  "R10": {
+    "limit": 1303,
+    "tokens": 1302,
+    "selected": 120,
+    "matches": 0,
+    "n": 2,
+    "references": []
+  },
+  "R11": {
+    "limit": 1222,
+    "tokens": 1211,
+    "selected": 131,
+    "matches": 1,
+    "n": 2,
+    "references": [
+      [
+        "rich/console.py",
+        1828
+      ]
+    ]
+  },
+  "R12": {
+    "limit": 1487,
+    "tokens": 1484,
+    "selected": 140,
+    "matches": 1,
+    "n": 1,
+    "references": [
+      [
+        "rich/markdown.py",
+        537
+      ]
+    ]
+  }
+}
