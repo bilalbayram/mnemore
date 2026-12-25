@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mnemore · Python kodunun izlediği yol</title>
+<style>
+:root{color-scheme:light dark;--ink:var(--foreground,light-dark(#202d3a,#f2f4f8));--soft:color-mix(in srgb,var(--ink) 74%,transparent);--line:var(--border,light-dark(#d9e0e6,#394553));--flow:var(--chart-2,light-dark(#0d7964,#39ceb4));--q:var(--chart-1,light-dark(#3355bd,#7c9eef));--retr:var(--chart-3,light-dark(#ad5c15,#e5ac55))}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:14px/1.45 var(--font-sans,system-ui,sans-serif);font-variant-numeric:tabular-nums}main{max-width:850px;margin:auto}header,.demohead,.numbers{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}button,select{color:inherit;background:transparent;border:1px solid var(--line);border-radius:6px;padding:5px 9px;cursor:pointer;font:inherit;font-size:13px}select{background:var(--background,Canvas);max-width:100%}
+#bars{display:grid;gap:13px;margin:16px 0 12px}.track{height:12px;overflow:hidden;border-radius:3px;background:color-mix(in srgb,var(--ink) 8%,transparent);margin-top:5px}.bar{height:12px;border-radius:3px}
+.label,strong{font-weight:610}.score{font-size:13px;color:var(--soft);white-space:nowrap}.score strong{font-size:14px;color:var(--ink);margin-right:9px}
+#note,#unit,.meta{color:var(--soft);font-size:13px}#note{margin:0}section{margin-top:16px;padding-top:15px;border-top:1px solid var(--line)}
+code,.code,button{font:13px/1.6 var(--font-mono,ui-monospace,monospace)}.buttons{display:flex;gap:5px}
+button{min-width:36px;padding:3px 10px}button[aria-pressed=true]{background:color-mix(in srgb,var(--flow) 15%, transparent);border-color:var(--flow);font-weight:700}
+#trace{display:grid;gap:3px;margin-top:11px}.step{display:grid;align-items:center;grid-template-columns:60px 1fr auto;gap:5px;min-height:26px}.line{font-size:12px;color:var(--soft)}.muted{opacity:.56}.output{color:var(--ink);font-weight:640}.mark{font-size:12px;color:var(--soft)}a{color:inherit;text-underline-offset:3px}
+@media(max-width:430px){.label,.score,.score strong{font-size:12px}.demohead{gap:8px}.code{font-size:12px}.score strong{margin-right:5px}.step{grid-template-columns:49px 1fr auto}.line,.mark{font-size:11px}}
+</style>
+</head>
+<body>
+<main>
+<header><select id="group" aria-label="Karşılaştırma">
+<option value="known">Girdisi yeterli 75 soru</option>
+<option value="uncertain">Girdisi eksik 10 soru</option>
+<option value="all_three">Üç girdide de doğru sonuç</option>
+<optgroup label="Girdisi yeterli sorular"><option value="pytorch">PyTorch</option><option value="ray">Ray</option><option value="pandas">pandas</option><option value="tensorflow">TensorFlow</option><option value="transformers">Transformers</option></optgroup>
+</select><span id="unit"></span></header>
+<div aria-live="polite"><div id="bars"></div><p id="note"></p></div>
+<section>
+<div class="demohead"><strong>pandas · DataFrame._get_agg_axis</strong><div class="buttons"><code>axis_num</code><button type="button">0</button><button type="button">1</button><button type="button">-1</button></div></div>
+<div id="trace" aria-live="polite"></div>
+</section>
+</main>
+<script>
+const {results,cases} = __DATA__;
+const $=id=>document.getElementById(id), chooser=$("group");
+const fmt=new Intl.NumberFormat("tr-TR",{maximumFractionDigits:1});
+const methods=[["flow","Mnemore · Akış analizi","--flow"],["function","Qwen · Tam işlev","--q"],["windows","Qwen · Arama sonuçları","--retr"]];
+function scores(){
+ const key=chooser.value;const data=results[key]||results.project[key];
+ $("unit").textContent=key==="all_three"?"25 işlev":key==="uncertain"?"Belirsizliği tanıma":"Doğru çıkış satırı";
+ $("bars").innerHTML=methods.map(([k,name,color])=>{
+  const pct=100*data[k]/data.n;
+  return '<div><div class="numbers"><span class="label">'+name+'</span><span class="score"><strong>%'+fmt.format(pct)+'</strong>'+data[k]+' / '+data.n+'</span></div><div class="track"><div class="bar" style="width:'+pct+'%;background:var('+color+')"></div></div></div>';
+ }).join("");
+ $("note").textContent=key==="all_three"?"Bir işlevin başarılı sayılması için üç farklı girdinin tamamında doğru çıkışa ulaşılması gerekiyor.":key==="uncertain"?"Birden çok olası çıkış varsa beklenen yanıt UNKNOWN. Desteklenmeyen bir işlemde durmak yanlış sayıldı.":"Akış analizi verilen parametrelerle kaynak kodu izler. Qwen aynı soruyu satır numaralı kodla yanıtlar.";
+}
+const buttons=[...document.querySelectorAll("button")];
+function show(axis){
+ const choice=cases.find(c=>c.axis===axis);
+ buttons.forEach(b=>b.setAttribute("aria-pressed",String(Number(b.innerText)===axis)));
+ const steps=cases.find(c=>c.axis===1).path;
+ $("trace").innerHTML=steps.map(([n,test],i)=>{
+  const step=choice.path[i];
+  return '<div class="step '+(step?'':'muted')+'"><span class="line">'+n+'</span><span class="code">'+test+'</span><span class="mark">'+(step?(step[2]?'Sağlandı':'Sağlanmadı'):'Atlandı')+'</span></div>';
+ }).join("")+'<div class="step output"><span class="line">'+choice.line+'</span><a class="code" href="'+choice.link+'" target="_blank" rel="noopener noreferrer">'+({0:"return self.columns",1:"return self.index","-1":"raise ValueError(…)"})[axis]+'</a><span class="mark">Çıkış</span></div>';
+}
+chooser.onchange=scores;buttons.forEach(b=>b.onclick=()=>show(Number(b.innerText)));scores();show(1);
+</script>
+</body></html>

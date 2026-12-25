@@ -1,0 +1,27 @@
+2 s Requesting one L4
+43 s RUNTIME NVIDIA L4
+47 s Uploaded unlabeled archive 132013
+103 s RUN Loading Qwen/Qwen3-4B-Instruct-2507 NVIDIA L4
+181 s RUN Paired 5
+181 s RUN Paired 10
+181 s Saved [10, 10]
+232 s RUN Paired 15
+232 s RUN Paired 20
+232 s RUN Paired 25
+232 s RUN Paired 30
+232 s RUN Paired 35
+232 s RUN Paired 40
+232 s RUN Paired 45
+232 s RUN Paired 50
+232 s RUN Paired 55
+232 s RUN Paired 60
+232 s RUN Paired 65
+232 s RUN Paired 70
+232 s RUN Paired 75
+232 s RUN Paired 80
+232 s RUN Paired 85
+232 s RUN Verified 170 predictions
+232 s EXIT 0
+232 s Saved [85, 85]
+232 s Finished 0b29dece75bdc2a476acf3b787b2f8853c4bb307e387246fcdd61202e7c2c883
+238 s Released, active runtimes 0

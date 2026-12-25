@@ -1,0 +1,3869 @@
+{
+  "prior": {
+    "pandas-02": {
+      "path": "pandas/core/indexing.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1376,
+          "kind": "return",
+          "call": "_multi_take",
+          "steps": [
+            {
+              "line": 1375,
+              "test": "self._multi_take_opportunity(tup)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-11": {
+      "path": "pandas/core/indexes/accessors.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 82,
+          "kind": "return",
+          "call": "PeriodArray",
+          "steps": [
+            {
+              "line": 81,
+              "test": "isinstance(data.dtype, PeriodDtype)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-13": {
+      "path": "pandas/io/formats/style_render.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 2491,
+          "kind": "return",
+          "call": "_escape_latex",
+          "steps": [
+            {
+              "line": 2490,
+              "test": "len(mode) == 0",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-19": {
+      "path": "pandas/io/formats/csvs.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 132,
+          "kind": "return",
+          "call": "_get_index_label_multiindex",
+          "steps": [
+            {
+              "line": 131,
+              "test": "isinstance(self.obj.index, ABCMultiIndex)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-25": {
+      "path": "pandas/core/indexers/utils.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 323,
+          "kind": "return",
+          "call": "sum",
+          "steps": [
+            {
+              "line": 321,
+              "test": "indexer.dtype == bool",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-30": {
+      "path": "pandas/io/sas/sas7bdat.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 334,
+          "kind": "return",
+          "call": "read_float_with_byteswap",
+          "steps": [
+            {
+              "line": 333,
+              "test": "width == 4",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-31": {
+      "path": "pandas/core/groupby/ops.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 550,
+          "kind": "return",
+          "call": "_groupby_op",
+          "steps": [
+            {
+              "line": 548,
+              "test": "not isinstance(values, np.ndarray)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-34": {
+      "path": "pandas/io/pytables.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 5115,
+          "kind": "return",
+          "call": "IndexCol",
+          "steps": [
+            {
+              "line": 5114,
+              "test": "inferred_type in ['integer', 'floating']",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-46": {
+      "path": "pandas/core/apply.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1416,
+          "kind": "return",
+          "call": "apply_str",
+          "steps": [
+            {
+              "line": 1414,
+              "test": "isinstance(self.func, str)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-49": {
+      "path": "pandas/plotting/_matplotlib/converter.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 311,
+          "kind": "return",
+          "call": "try_parse",
+          "steps": [
+            {
+              "line": 310,
+              "test": "isinstance(values, str)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-51": {
+      "path": "pandas/core/arrays/datetimelike.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 2245,
+          "kind": "return",
+          "call": "copy",
+          "steps": [
+            {
+              "line": 2243,
+              "test": "nanos == 0",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-54": {
+      "path": "pandas/util/version/__init__.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 513,
+          "kind": "return",
+          "call": "tuple",
+          "steps": [
+            {
+              "line": 512,
+              "test": "local is not None",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-55": {
+      "path": "pandas/core/arrays/period.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 367,
+          "kind": "return",
+          "call": "int64",
+          "steps": [
+            {
+              "line": 365,
+              "test": "value is NaT",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-56": {
+      "path": "pandas/io/clipboard/__init__.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 551,
+          "kind": "return",
+          "call": "init_windows_clipboard",
+          "steps": [
+            {
+              "line": 550,
+              "test": "os.name == 'nt' or platform.system() == 'Windows'",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-57": {
+      "path": "pandas/tseries/frequencies.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 414,
+          "kind": "return",
+          "call": "_get_daily_rule",
+          "steps": [
+            {
+              "line": 413,
+              "test": "self.is_unique",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pandas-60": {
+      "path": "pandas/core/reshape/reshape.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 601,
+          "kind": "return",
+          "call": "_stack_multi_columns",
+          "steps": [
+            {
+              "line": 600,
+              "test": "isinstance(frame.columns, MultiIndex)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-03": {
+      "path": "torch/_refs/__init__.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 5137,
+          "kind": "return",
+          "call": "iota",
+          "steps": [
+            {
+              "line": 5136,
+              "test": "is_integer",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-09": {
+      "path": "torch/ao/quantization/pt2e/utils.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 411,
+          "kind": "return",
+          "call": "all",
+          "steps": [
+            {
+              "line": 410,
+              "test": "isinstance(arg, (tuple, list))",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-14": {
+      "path": "torch/_numpy/_util.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 246,
+          "kind": "return",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 245,
+              "test": "len(inputs) == 0",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-20": {
+      "path": "torch/fx/experimental/symbolic_shapes.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1519,
+          "kind": "return",
+          "call": "guard_bool",
+          "steps": [
+            {
+              "line": 1518,
+              "test": "isinstance(a, (SymBool, bool))",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-23": {
+      "path": "torch/onnx/_internal/fx/type_utils.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 69,
+          "kind": "return",
+          "call": "get",
+          "steps": [
+            {
+              "line": 68,
+              "test": "is_sequence",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-24": {
+      "path": "torch/_inductor/codegen/wrapper.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 2734,
+          "kind": "return",
+          "call": "codegen_reference",
+          "steps": [
+            {
+              "line": 2733,
+              "test": "isinstance(s, (ir.Buffer, ir.MutableBox, ReinterpretView))",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-25": {
+      "path": "torch/_numpy/_dtypes.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 29,
+          "kind": "return",
+          "call": "astype",
+          "steps": [
+            {
+              "line": 28,
+              "test": "isinstance(value, ndarray)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-28": {
+      "path": "torch/_dynamo/variables/builtin.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 2110,
+          "kind": "return",
+          "call": "GetAttrVariable",
+          "steps": [
+            {
+              "line": 2109,
+              "test": "name in cmp_name_to_op_mapping",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-29": {
+      "path": "torch/amp/autocast_mode.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 554,
+          "kind": "return",
+          "call": "partial",
+          "steps": [
+            {
+              "line": 553,
+              "test": "bwd is None",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-31": {
+      "path": "torch/onnx/_internal/onnxruntime.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 407,
+          "kind": "return",
+          "call": "tensor",
+          "steps": [
+            {
+              "line": 406,
+              "test": "isinstance(dynamo_value, float)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-37": {
+      "path": "torch/distributed/tensor/_ops/_view_ops.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 114,
+          "kind": "return",
+          "call": "Singleton",
+          "steps": [
+            {
+              "line": 112,
+              "test": "len(dims) == 0",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-38": {
+      "path": "torch/autograd/profiler_util.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 582,
+          "kind": "return",
+          "call": "elapsed_us",
+          "steps": [
+            {
+              "line": 581,
+              "test": "self.device_type == DeviceType.CPU",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-42": {
+      "path": "torch/_library/utils.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 110,
+          "kind": "return",
+          "call": "is_functional",
+          "steps": [
+            {
+              "line": 109,
+              "test": "isinstance(schema, torch._C.FunctionSchema)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-43": {
+      "path": "torch/onnx/_internal/exporter/_torchlib/ops/nn.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 147,
+          "kind": "return",
+          "call": "_aten_scaled_dot_product_attention_no_mask_onnx",
+          "steps": [
+            {
+              "line": 146,
+              "test": "attn_mask is None",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-49": {
+      "path": "torch/distributed/elastic/agent/server/api.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 112,
+          "kind": "return",
+          "call": "basename",
+          "steps": [
+            {
+              "line": 111,
+              "test": "isinstance(self.entrypoint, str)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "pytorch-57": {
+      "path": "torch/_dynamo/variables/misc.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 189,
+          "kind": "return",
+          "call": "LambdaVariable",
+          "steps": [
+            {
+              "line": 188,
+              "test": "inner_fn is object.__init__",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-01": {
+      "path": "python/ray/util/collective/collective_group/nccl_util.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 212,
+          "kind": "return",
+          "call": "list",
+          "steps": [
+            {
+              "line": 211,
+              "test": "isinstance(tensor, torch.Tensor)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-03": {
+      "path": "python/ray/data/_internal/arrow_ops/transform_pyarrow.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 842,
+          "kind": "return",
+          "call": "_concatenate_extension_column",
+          "steps": [
+            {
+              "line": 839,
+              "test": "_is_column_extension_type(array)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-12": {
+      "path": "python/ray/serve/_private/utils.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 600,
+          "kind": "return",
+          "call": "create_task",
+          "steps": [
+            {
+              "line": 598,
+              "test": "isinstance(obj, DeploymentResponse)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-15": {
+      "path": "python/ray/train/v2/_internal/execution/context.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 203,
+          "kind": "return",
+          "call": "_TrainingResult",
+          "steps": [
+            {
+              "line": 202,
+              "test": "not checkpoint",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-16": {
+      "path": "python/ray/autoscaler/_private/subprocess_output_util.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 243,
+          "kind": "return",
+          "call": "check_call",
+          "steps": [
+            {
+              "line": 242,
+              "test": "use_login_shells or process_runner != subprocess",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-23": {
+      "path": "python/ray/_private/thirdparty/dacite/core.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 88,
+          "kind": "return",
+          "call": "_build_value_for_union",
+          "steps": [
+            {
+              "line": 87,
+              "test": "is_union(type_)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-28": {
+      "path": "python/ray/data/_expression_evaluator.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 67,
+          "kind": "return",
+          "call": "_eval_expr_recursive",
+          "steps": [
+            {
+              "line": 66,
+              "test": "isinstance(batch, pd.DataFrame)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-31": {
+      "path": "python/ray/data/_internal/table_block.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 144,
+          "kind": "return",
+          "call": "_concat_tables",
+          "steps": [
+            {
+              "line": 143,
+              "test": "len(tables) > 0",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-35": {
+      "path": "python/ray/data/aggregate.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 878,
+          "kind": "return",
+          "call": "set",
+          "steps": [
+            {
+              "line": 877,
+              "test": "isinstance(x, list)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-36": {
+      "path": "python/ray/air/_internal/device_manager/__init__.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 78,
+          "kind": "return",
+          "call": "CPUTorchDeviceManager",
+          "steps": [
+            {
+              "line": 77,
+              "test": "device_type.lower() == 'cpu'",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-37": {
+      "path": "python/ray/air/_internal/uri_utils.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 90,
+          "kind": "return",
+          "call": "str",
+          "steps": [
+            {
+              "line": 89,
+              "test": "not parsed_uri.scheme",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-39": {
+      "path": "python/ray/tune/experimental/output.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1018,
+          "kind": "return",
+          "call": "join",
+          "steps": [
+            {
+              "line": 1017,
+              "test": "trial.status != Trial.RUNNING",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-43": {
+      "path": "python/ray/client_builder.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 328,
+          "kind": "return",
+          "call": "_LocalClientBuilder",
+          "steps": [
+            {
+              "line": 327,
+              "test": "address == 'local'",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-53": {
+      "path": "python/ray/_private/serialization.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 396,
+          "kind": "return",
+          "call": "WorkerCrashedError",
+          "steps": [
+            {
+              "line": 395,
+              "test": "error_type == ErrorType.Value('WORKER_DIED')",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-54": {
+      "path": "python/ray/cross_language.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 123,
+          "kind": "return",
+          "call": "JavaFunctionDescriptor",
+          "steps": [
+            {
+              "line": 122,
+              "test": "language == Language.JAVA",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ray-56": {
+      "path": "python/ray/autoscaler/_private/aliyun/utils.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 431,
+          "kind": "return",
+          "call": "get",
+          "steps": [
+            {
+              "line": 430,
+              "test": "response is not None",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-04": {
+      "path": "tensorflow/python/ops/op_selector.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 213,
+          "kind": "return",
+          "call": "get_operations",
+          "steps": [
+            {
+              "line": 212,
+              "test": "allow_graph",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-05": {
+      "path": "tensorflow/python/keras/engine/sequential.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 463,
+          "kind": "return",
+          "call": "argmax",
+          "steps": [
+            {
+              "line": 462,
+              "test": "proba.shape[-1] > 1",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-06": {
+      "path": "tensorflow/python/ops/variables.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1052,
+          "kind": "return",
+          "call": "not_equal",
+          "steps": [
+            {
+              "line": 1048,
+              "test": "tensor_lib.Tensor._USE_EQUALITY and ops.executing_eagerly_outside_functions()",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-10": {
+      "path": "tensorflow/python/autograph/pyct/parser.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 145,
+          "kind": "return",
+          "call": "_parse_lambda",
+          "steps": [
+            {
+              "line": 144,
+              "test": "inspect_utils.islambda(entity)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-13": {
+      "path": "tensorflow/python/tpu/tpu_embedding_v3.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 258,
+          "kind": "return",
+          "call": "read_value",
+          "steps": [
+            {
+              "line": 257,
+              "test": "tpu_util.enclosing_tpu_context() is None",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-15": {
+      "path": "tensorflow/python/ops/resources.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 116,
+          "kind": "return",
+          "call": "group",
+          "steps": [
+            {
+              "line": 115,
+              "test": "resource_list",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-30": {
+      "path": "tensorflow/python/ops/nn_ops.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 3217,
+          "kind": "return",
+          "call": "conv3d",
+          "steps": [
+            {
+              "line": 3214,
+              "test": "ndims in (5, 4, 3, 2, 1, 0, None)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-38": {
+      "path": "tensorflow/python/keras/distribute/distributed_training_utils_v1.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1145,
+          "kind": "return",
+          "call": "sparse_concat_v2",
+          "steps": [
+            {
+              "line": 1144,
+              "test": "isinstance(outputs[0], sparse_tensor.SparseTensor)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-40": {
+      "path": "tensorflow/python/debug/lib/grpc_debug_test_server.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 305,
+          "kind": "return",
+          "call": "_code_def_to_traceback",
+          "steps": [
+            {
+              "line": 304,
+              "test": "log_entry.name == op_name",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-42": {
+      "path": "tensorflow/python/ops/math_ops.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 5489,
+          "kind": "return",
+          "call": "zeros_like",
+          "steps": [
+            {
+              "line": 5488,
+              "test": "len(coeffs) < 1",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-45": {
+      "path": "tensorflow/python/framework/type_spec.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 669,
+          "kind": "return",
+          "call": "is_compatible_with",
+          "steps": [
+            {
+              "line": 668,
+              "test": "isinstance(a, TypeSpec)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-47": {
+      "path": "tensorflow/python/summary/summary.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 325,
+          "kind": "return",
+          "call": "constant",
+          "steps": [
+            {
+              "line": 324,
+              "test": "_distribute_summary_op_util.skip_summary()",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-55": {
+      "path": "tensorflow/python/keras/engine/training_utils.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 221,
+          "kind": "return",
+          "call": "tuple",
+          "steps": [
+            {
+              "line": 220,
+              "test": "isinstance(maybe_list, list)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-57": {
+      "path": "tensorflow/python/ops/structured/structured_tensor.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1638,
+          "kind": "return",
+          "call": "DynamicRaggedShape",
+          "steps": [
+            {
+              "line": 1637,
+              "test": "isinstance(shape, tensor.Tensor)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-58": {
+      "path": "tensorflow/python/autograph/pyct/ast_util.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 188,
+          "kind": "return",
+          "call": "no_match",
+          "steps": [
+            {
+              "line": 187,
+              "test": "not hasattr(pattern, f)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "tensorflow-60": {
+      "path": "tensorflow/python/framework/function.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1248,
+          "kind": "return",
+          "call": "AttrValue",
+          "steps": [
+            {
+              "line": 1247,
+              "test": "isinstance(value, int)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-10": {
+      "path": "src/transformers/models/kyutai_speech_to_text/modeling_kyutai_speech_to_text.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 265,
+          "kind": "return",
+          "call": "linear",
+          "steps": [
+            {
+              "line": 264,
+              "test": "self.use_flexible_linear",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-11": {
+      "path": "src/transformers/models/blip/modeling_blip_text.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 929,
+          "kind": "return",
+          "call": "contiguous",
+          "steps": [
+            {
+              "line": 928,
+              "test": "return_logits",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-14": {
+      "path": "src/transformers/models/bloom/modeling_bloom.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 175,
+          "kind": "return",
+          "call": "apply",
+          "steps": [
+            {
+              "line": 174,
+              "test": "self.training",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-22": {
+      "path": "src/transformers/models/deberta_v2/configuration_deberta_v2.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 170,
+          "kind": "return",
+          "call": "OrderedDict",
+          "steps": [
+            {
+              "line": 169,
+              "test": "self._config.type_vocab_size > 0",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-24": {
+      "path": "src/transformers/models/zamba2/modeling_zamba2.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 469,
+          "kind": "return",
+          "call": "reshape",
+          "steps": [
+            {
+              "line": 467,
+              "test": "len(input_tensor.shape) == 3",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-31": {
+      "path": "src/transformers/data/data_collator.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 47,
+          "kind": "return",
+          "call": "numpy_call",
+          "steps": [
+            {
+              "line": 46,
+              "test": "return_tensors == 'np'",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-32": {
+      "path": "src/transformers/models/donut/processing_donut.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 88,
+          "kind": "return",
+          "call": "current_processor",
+          "steps": [
+            {
+              "line": 87,
+              "test": "self._in_target_context_manager",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-33": {
+      "path": "src/transformers/models/csm/generation_csm.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 487,
+          "kind": "return",
+          "call": "CsmGenerateOutput",
+          "steps": [
+            {
+              "line": 486,
+              "test": "generate_returned_dict",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-36": {
+      "path": "src/transformers/models/plbart/modeling_plbart.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1063,
+          "kind": "return",
+          "call": "tuple",
+          "steps": [
+            {
+              "line": 1062,
+              "test": "not return_dict",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-40": {
+      "path": "src/transformers/models/deberta/modeling_deberta.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 129,
+          "kind": "return",
+          "call": "build_relative_position",
+          "steps": [
+            {
+              "line": 128,
+              "test": "query_layer.size(-2) != key_layer.size(-2)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-42": {
+      "path": "src/transformers/tokenization_mistral_common.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 742,
+          "kind": "return",
+          "call": "_control_tokens",
+          "steps": [
+            {
+              "line": 741,
+              "test": "self._tokenizer_type == MistralTokenizerType.spm",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-45": {
+      "path": "src/transformers/models/openai/modeling_tf_openai.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 389,
+          "kind": "return",
+          "call": "tuple",
+          "steps": [
+            {
+              "line": 388,
+              "test": "not return_dict",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-52": {
+      "path": "src/transformers/models/bridgetower/modeling_bridgetower.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 336,
+          "kind": "return",
+          "call": "LayerNorm",
+          "steps": [
+            {
+              "line": 335,
+              "test": "self.link_tower_type == 'interpolate'",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-54": {
+      "path": "src/transformers/convert_slow_tokenizer.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1437,
+          "kind": "return",
+          "call": "Sequence",
+          "steps": [
+            {
+              "line": 1436,
+              "test": "not precompiled_charsmap",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-58": {
+      "path": "src/transformers/models/rag/modeling_tf_rag.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1175,
+          "kind": "return",
+          "call": "greedy_search",
+          "steps": [
+            {
+              "line": 1174,
+              "test": "generation_config.num_beams == 1",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "transformers-60": {
+      "path": "src/transformers/models/blip/modeling_tf_blip_text.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 566,
+          "kind": "return",
+          "call": "tuple",
+          "steps": [
+            {
+              "line": 565,
+              "test": "not return_dict",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    }
+  },
+  "new": {
+    "07c359b0e6": {
+      "path": "pandas/compat/numpy/function.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 398,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 397,
+              "test": "axis is None",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "0dbd0067a6": {
+      "path": "pandas/io/pytables.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 5330,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 5328,
+              "test": "kind in ('datetime64', 'string') or 'datetime64' in kind",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "1b2d6b5470": {
+      "path": "pandas/core/arrays/period.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 413,
+          "kind": "return",
+          "call": "asarray",
+          "steps": [
+            {
+              "line": 409,
+              "test": "dtype == 'i8'",
+              "taken": true,
+              "assumed": false
+            },
+            {
+              "line": 412,
+              "test": "not copy",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "207023ab7b": {
+      "path": "pandas/compat/numpy/function.py",
+      "status": "ambiguous",
+      "exits": [
+        {
+          "line": 400,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 397,
+              "test": "axis is None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 399,
+              "test": "axis >= ndim or (axis < 0 and ndim + axis < 0)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": null,
+          "kind": "end",
+          "call": null,
+          "steps": [
+            {
+              "line": 397,
+              "test": "axis is None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 399,
+              "test": "axis >= ndim or (axis < 0 and ndim + axis < 0)",
+              "taken": false,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "285fc24d19": {
+      "path": "pandas/io/pytables.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 5329,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 5328,
+              "test": "kind in ('datetime64', 'string') or 'datetime64' in kind",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "353677f21d": {
+      "path": "pandas/core/arrays/sparse/array.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 798,
+          "kind": "return",
+          "call": "fillna",
+          "steps": [
+            {
+              "line": 792,
+              "test": "method is None and value is None or (method is not None and value is not None)",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 797,
+              "test": "method is not None",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "4e0fb30593": {
+      "path": "pandas/core/arrays/period.py",
+      "status": "ambiguous",
+      "exits": [
+        {
+          "line": 430,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 409,
+              "test": "dtype == 'i8'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 417,
+              "test": "copy is False",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 429,
+              "test": "dtype == bool",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": 433,
+          "kind": "return",
+          "call": "array",
+          "steps": [
+            {
+              "line": 409,
+              "test": "dtype == 'i8'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 417,
+              "test": "copy is False",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 429,
+              "test": "dtype == bool",
+              "taken": false,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "52a9d345d0": {
+      "path": "pandas/io/pytables.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 5329,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 5328,
+              "test": "kind in ('datetime64', 'string') or 'datetime64' in kind",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "623a09d50d": {
+      "path": "pandas/core/frame.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 11948,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 11943,
+              "test": "axis_num == 0",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 11945,
+              "test": "axis_num == 1",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "688344cea2": {
+      "path": "pandas/core/arrays/sparse/array.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 795,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 792,
+              "test": "method is None and value is None or (method is not None and value is not None)",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "702c8c5cc7": {
+      "path": "pandas/core/frame.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 11944,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 11943,
+              "test": "axis_num == 0",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "7794c7bce9": {
+      "path": "pandas/core/arrays/sparse/array.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 809,
+          "kind": "return",
+          "call": "_simple_new",
+          "steps": [
+            {
+              "line": 792,
+              "test": "method is None and value is None or (method is not None and value is not None)",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 797,
+              "test": "method is not None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 803,
+              "test": "self._null_fill_value",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": 809,
+          "kind": "return",
+          "call": "_simple_new",
+          "steps": [
+            {
+              "line": 792,
+              "test": "method is None and value is None or (method is not None and value is not None)",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 797,
+              "test": "method is not None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 803,
+              "test": "self._null_fill_value",
+              "taken": false,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "7d385e0f2a": {
+      "path": "pandas/core/arrays/sparse/array.py",
+      "status": "ambiguous",
+      "exits": [
+        {
+          "line": 795,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 792,
+              "test": "method is None and value is None or (method is not None and value is not None)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": 809,
+          "kind": "return",
+          "call": "_simple_new",
+          "steps": [
+            {
+              "line": 792,
+              "test": "method is None and value is None or (method is not None and value is not None)",
+              "taken": false,
+              "assumed": true
+            },
+            {
+              "line": 797,
+              "test": "method is not None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 803,
+              "test": "self._null_fill_value",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": 809,
+          "kind": "return",
+          "call": "_simple_new",
+          "steps": [
+            {
+              "line": 792,
+              "test": "method is None and value is None or (method is not None and value is not None)",
+              "taken": false,
+              "assumed": true
+            },
+            {
+              "line": 797,
+              "test": "method is not None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 803,
+              "test": "self._null_fill_value",
+              "taken": false,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "977fa6e832": {
+      "path": "pandas/core/frame.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 11946,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 11943,
+              "test": "axis_num == 0",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 11945,
+              "test": "axis_num == 1",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "a88335a90e": {
+      "path": "pandas/core/arrays/period.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 415,
+          "kind": "return",
+          "call": "array",
+          "steps": [
+            {
+              "line": 409,
+              "test": "dtype == 'i8'",
+              "taken": true,
+              "assumed": false
+            },
+            {
+              "line": 412,
+              "test": "not copy",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "a94c114d42": {
+      "path": "pandas/compat/numpy/function.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 400,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 397,
+              "test": "axis is None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 399,
+              "test": "axis >= ndim or (axis < 0 and ndim + axis < 0)",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "b914e9f633": {
+      "path": "pandas/compat/numpy/function.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": null,
+          "kind": "end",
+          "call": null,
+          "steps": [
+            {
+              "line": 397,
+              "test": "axis is None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 399,
+              "test": "axis >= ndim or (axis < 0 and ndim + axis < 0)",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "1b4a1a89a6": {
+      "path": "torch/_numpy/_util.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 103,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 102,
+              "test": "axis is None",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "257c341574": {
+      "path": "torch/_numpy/_util.py",
+      "status": "ambiguous",
+      "exits": [
+        {
+          "line": 103,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 102,
+              "test": "axis is None",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": 105,
+          "kind": "raise",
+          "call": "NotImplementedError",
+          "steps": [
+            {
+              "line": 102,
+              "test": "axis is None",
+              "taken": false,
+              "assumed": true
+            },
+            {
+              "line": 104,
+              "test": "len(axis) != 1",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": 106,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 102,
+              "test": "axis is None",
+              "taken": false,
+              "assumed": true
+            },
+            {
+              "line": 104,
+              "test": "len(axis) != 1",
+              "taken": false,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "36fa19a7a5": {
+      "path": "torch/_numpy/_util.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 106,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 102,
+              "test": "axis is None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 104,
+              "test": "len(axis) != 1",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "3e8bbbd3f8": {
+      "path": "torch/_numpy/_util.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 52,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 48,
+              "test": "not -ndim <= ax < ndim",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 50,
+              "test": "ax < 0",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "404a3dda81": {
+      "path": "torch/_numpy/_util.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 49,
+          "kind": "raise",
+          "call": "AxisError",
+          "steps": [
+            {
+              "line": 48,
+              "test": "not -ndim <= ax < ndim",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "4365732c11": {
+      "path": "torch/_numpy/_util.py",
+      "status": "ambiguous",
+      "exits": [
+        {
+          "line": 49,
+          "kind": "raise",
+          "call": "AxisError",
+          "steps": [
+            {
+              "line": 48,
+              "test": "not -ndim <= ax < ndim",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": 52,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 48,
+              "test": "not -ndim <= ax < ndim",
+              "taken": false,
+              "assumed": true
+            },
+            {
+              "line": 50,
+              "test": "ax < 0",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "5b2b620d98": {
+      "path": "torch/_refs/__init__.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 921,
+          "kind": "return",
+          "call": "mul",
+          "steps": [
+            {
+              "line": 916,
+              "test": "decimals == 0",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "620999da3a": {
+      "path": "torch/_refs/__init__.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1222,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 1214,
+              "test": "rounding_mode is None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 1216,
+              "test": "rounding_mode == 'trunc'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 1218,
+              "test": "rounding_mode == 'floor'",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "63b6154d0a": {
+      "path": "torch/_numpy/_util.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 49,
+          "kind": "raise",
+          "call": "AxisError",
+          "steps": [
+            {
+              "line": 48,
+              "test": "not -ndim <= ax < ndim",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "640afd283b": {
+      "path": "torch/_lazy/debug.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 18,
+          "kind": "return",
+          "call": "_get_tensors_text",
+          "steps": [
+            {
+              "line": 17,
+              "test": "ir_format == 'text'",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "8af8068d1c": {
+      "path": "torch/_numpy/_util.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 105,
+          "kind": "raise",
+          "call": "NotImplementedError",
+          "steps": [
+            {
+              "line": 102,
+              "test": "axis is None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 104,
+              "test": "len(axis) != 1",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "a8efd416a5": {
+      "path": "torch/_refs/__init__.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1215,
+          "kind": "return",
+          "call": "true_divide",
+          "steps": [
+            {
+              "line": 1214,
+              "test": "rounding_mode is None",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "b32651690c": {
+      "path": "torch/_refs/__init__.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 917,
+          "kind": "return",
+          "call": "round",
+          "steps": [
+            {
+              "line": 916,
+              "test": "decimals == 0",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "b40f343558": {
+      "path": "torch/_lazy/debug.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 22,
+          "kind": "raise",
+          "call": "RuntimeError",
+          "steps": [
+            {
+              "line": 17,
+              "test": "ir_format == 'text'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 19,
+              "test": "ir_format == 'backend'",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "da155fab88": {
+      "path": "torch/_refs/__init__.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 921,
+          "kind": "return",
+          "call": "mul",
+          "steps": [
+            {
+              "line": 916,
+              "test": "decimals == 0",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ec5d76817f": {
+      "path": "torch/_refs/__init__.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1219,
+          "kind": "return",
+          "call": "floor_divide",
+          "steps": [
+            {
+              "line": 1214,
+              "test": "rounding_mode is None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 1216,
+              "test": "rounding_mode == 'trunc'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 1218,
+              "test": "rounding_mode == 'floor'",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "fdf1f452d0": {
+      "path": "torch/_lazy/debug.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 20,
+          "kind": "return",
+          "call": "_get_tensors_backend",
+          "steps": [
+            {
+              "line": 17,
+              "test": "ir_format == 'text'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 19,
+              "test": "ir_format == 'backend'",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "07a1f2b449": {
+      "path": "python/ray/tune/analysis/experiment_analysis.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 393,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 389,
+              "test": "mode and mode not in ['min', 'max']",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 392,
+              "test": "mode and (not metric)",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "23a0ca3f72": {
+      "path": "python/ray/autoscaler/launch_and_verify_cluster.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 101,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 98,
+              "test": "docker_override == 'latest'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 100,
+              "test": "docker_override == 'nightly'",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "2fb2d418f4": {
+      "path": "python/ray/data/_internal/stats.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 49,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 48,
+              "test": "seconds > 1",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "5eae87233f": {
+      "path": "python/ray/tune/analysis/experiment_analysis.py",
+      "status": "unsupported",
+      "exits": [],
+      "reason": "For at line 400"
+    },
+    "6954ba7b6e": {
+      "path": "python/ray/data/_internal/stats.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 53,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 48,
+              "test": "seconds > 1",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 50,
+              "test": "seconds > 0.001",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "6eecdb3851": {
+      "path": "python/ray/autoscaler/launch_and_verify_cluster.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 111,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 98,
+              "test": "docker_override == 'latest'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 100,
+              "test": "docker_override == 'nightly'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 102,
+              "test": "docker_override == 'commit'",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "77d16a8ec9": {
+      "path": "python/ray/tune/trainable/function_trainable.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 151,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 150,
+              "test": "checkpoint_dir",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "799949d24b": {
+      "path": "python/ray/tune/trainable/function_trainable.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 156,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 150,
+              "test": "checkpoint_dir",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "7a9815ef12": {
+      "path": "python/ray/data/_internal/stats.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 51,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 48,
+              "test": "seconds > 1",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 50,
+              "test": "seconds > 0.001",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "85173546ac": {
+      "path": "python/ray/tune/analysis/experiment_analysis.py",
+      "status": "unsupported",
+      "exits": [],
+      "reason": "For at line 400"
+    },
+    "88ea2483a1": {
+      "path": "python/ray/tune/trainable/function_trainable.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 156,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 150,
+              "test": "checkpoint_dir",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "94d64358b5": {
+      "path": "python/ray/serve/_private/utils.py",
+      "status": "ambiguous",
+      "exits": [
+        {
+          "line": 436,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 435,
+              "test": "timeout_s is None or timeout_s < 0",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": 439,
+          "kind": "return",
+          "call": "max",
+          "steps": [
+            {
+              "line": 435,
+              "test": "timeout_s is None or timeout_s < 0",
+              "taken": false,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "a5d277535c": {
+      "path": "python/ray/serve/_private/utils.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 436,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 435,
+              "test": "timeout_s is None or timeout_s < 0",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "a8490efb40": {
+      "path": "python/ray/autoscaler/launch_and_verify_cluster.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 99,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 98,
+              "test": "docker_override == 'latest'",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "dc91615303": {
+      "path": "python/ray/serve/_private/utils.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 439,
+          "kind": "return",
+          "call": "max",
+          "steps": [
+            {
+              "line": 435,
+              "test": "timeout_s is None or timeout_s < 0",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "e6f61b6c8a": {
+      "path": "python/ray/serve/_private/utils.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 436,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 435,
+              "test": "timeout_s is None or timeout_s < 0",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ed9d446378": {
+      "path": "python/ray/tune/analysis/experiment_analysis.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 390,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 389,
+              "test": "mode and mode not in ['min', 'max']",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "114f62af5a": {
+      "path": "tensorflow/python/tpu/tpu.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 77,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 76,
+              "test": "job is None",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "4d2e6e43ac": {
+      "path": "tensorflow/python/checkpoint/checkpoint.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 93,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 91,
+              "test": "end_time_seconds < start_time_seconds",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "5487196f32": {
+      "path": "tensorflow/python/checkpoint/checkpoint.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 94,
+          "kind": "return",
+          "call": "round",
+          "steps": [
+            {
+              "line": 91,
+              "test": "end_time_seconds < start_time_seconds",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "5d1bf20fd4": {
+      "path": "tensorflow/python/checkpoint/checkpoint.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 94,
+          "kind": "return",
+          "call": "round",
+          "steps": [
+            {
+              "line": 91,
+              "test": "end_time_seconds < start_time_seconds",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "7d43c36d45": {
+      "path": "tensorflow/python/eager/polymorphic_function/polymorphic_function.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1198,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 1196,
+              "test": "save_type == 'checkpoint'",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "8c9d90645f": {
+      "path": "tensorflow/python/checkpoint/checkpoint.py",
+      "status": "ambiguous",
+      "exits": [
+        {
+          "line": 93,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 91,
+              "test": "end_time_seconds < start_time_seconds",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": 94,
+          "kind": "return",
+          "call": "round",
+          "steps": [
+            {
+              "line": 91,
+              "test": "end_time_seconds < start_time_seconds",
+              "taken": false,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "98ec61cbd8": {
+      "path": "tensorflow/python/tpu/tpu.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 79,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 76,
+              "test": "job is None",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "9ed7896cfa": {
+      "path": "tensorflow/python/ops/structured/structured_tensor.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1652,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 1651,
+              "test": "a is None",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "9f04549450": {
+      "path": "tensorflow/python/eager/polymorphic_function/polymorphic_function.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1198,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 1196,
+              "test": "save_type == 'checkpoint'",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ae98e861b8": {
+      "path": "tensorflow/python/keras/engine/sequential.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 545,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 544,
+              "test": "shape_1 is None or shape_2 is None",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "b045061ba8": {
+      "path": "tensorflow/python/ops/structured/structured_tensor.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1654,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 1651,
+              "test": "a is None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 1653,
+              "test": "b is None",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "b0c858b229": {
+      "path": "tensorflow/python/tpu/tpu.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 79,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 76,
+              "test": "job is None",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "b13535d09b": {
+      "path": "tensorflow/python/keras/engine/sequential.py",
+      "status": "ambiguous",
+      "exits": [
+        {
+          "line": 545,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 544,
+              "test": "shape_1 is None or shape_2 is None",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": 547,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 544,
+              "test": "shape_1 is None or shape_2 is None",
+              "taken": false,
+              "assumed": true
+            },
+            {
+              "line": 546,
+              "test": "len(shape_1) != len(shape_2)",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": 548,
+          "kind": "return",
+          "call": "tuple",
+          "steps": [
+            {
+              "line": 544,
+              "test": "shape_1 is None or shape_2 is None",
+              "taken": false,
+              "assumed": true
+            },
+            {
+              "line": 546,
+              "test": "len(shape_1) != len(shape_2)",
+              "taken": false,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "d6b9cef02a": {
+      "path": "tensorflow/python/ops/structured/structured_tensor.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1655,
+          "kind": "return",
+          "call": "_merge_with",
+          "steps": [
+            {
+              "line": 1651,
+              "test": "a is None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 1653,
+              "test": "b is None",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ea30d386fc": {
+      "path": "tensorflow/python/keras/engine/sequential.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 547,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 544,
+              "test": "shape_1 is None or shape_2 is None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 546,
+              "test": "len(shape_1) != len(shape_2)",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ee0f4e6c72": {
+      "path": "tensorflow/python/eager/polymorphic_function/polymorphic_function.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1197,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 1196,
+              "test": "save_type == 'checkpoint'",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ff0bd54791": {
+      "path": "tensorflow/python/keras/engine/sequential.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 548,
+          "kind": "return",
+          "call": "tuple",
+          "steps": [
+            {
+              "line": 544,
+              "test": "shape_1 is None or shape_2 is None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 546,
+              "test": "len(shape_1) != len(shape_2)",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "0531172a50": {
+      "path": "src/transformers/models/perceiver/modeling_perceiver.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 2171,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 2170,
+              "test": "subsampled_points is not None",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "08bce00689": {
+      "path": "src/transformers/data/data_collator.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 96,
+          "kind": "return",
+          "call": "numpy_default_data_collator",
+          "steps": [
+            {
+              "line": 91,
+              "test": "return_tensors == 'pt'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 93,
+              "test": "return_tensors == 'tf'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 95,
+              "test": "return_tensors == 'np'",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "139d2da69f": {
+      "path": "src/transformers/models/deprecated/xlm_prophetnet/tokenization_xlm_prophetnet.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 221,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 214,
+              "test": "already_has_special_tokens",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 219,
+              "test": "token_ids_1 is None",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "1c2cb7a4d1": {
+      "path": "src/transformers/models/perceiver/modeling_perceiver.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1865,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 1858,
+              "test": "position_encoding_type == 'trainable'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 1862,
+              "test": "position_encoding_type == 'fourier'",
+              "taken": true,
+              "assumed": false
+            },
+            {
+              "line": 1864,
+              "test": "not fourier_position_encoding_kwargs",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "2f217a25ae": {
+      "path": "src/transformers/models/deprecated/xlm_prophetnet/tokenization_xlm_prophetnet.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 220,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 214,
+              "test": "already_has_special_tokens",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 219,
+              "test": "token_ids_1 is None",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "59adcab575": {
+      "path": "src/transformers/models/deprecated/xlm_prophetnet/tokenization_xlm_prophetnet.py",
+      "status": "ambiguous",
+      "exits": [
+        {
+          "line": 220,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 214,
+              "test": "already_has_special_tokens",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 219,
+              "test": "token_ids_1 is None",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": 221,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 214,
+              "test": "already_has_special_tokens",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 219,
+              "test": "token_ids_1 is None",
+              "taken": false,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "625d44514f": {
+      "path": "src/transformers/data/data_collator.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": null,
+          "kind": "end",
+          "call": null,
+          "steps": [
+            {
+              "line": 91,
+              "test": "return_tensors == 'pt'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 93,
+              "test": "return_tensors == 'tf'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 95,
+              "test": "return_tensors == 'np'",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "6292b65fb8": {
+      "path": "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 126,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 122,
+              "test": "min_pixels is not None and max_pixels is not None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 124,
+              "test": "size is not None",
+              "taken": true,
+              "assumed": false
+            },
+            {
+              "line": 125,
+              "test": "'shortest_edge' not in size or 'longest_edge' not in size",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "6bf3928965": {
+      "path": "src/transformers/models/deprecated/xlm_prophetnet/tokenization_xlm_prophetnet.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 215,
+          "kind": "return",
+          "call": "get_special_tokens_mask",
+          "steps": [
+            {
+              "line": 214,
+              "test": "already_has_special_tokens",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "85e60644fc": {
+      "path": "src/transformers/models/perceiver/modeling_perceiver.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 2171,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 2170,
+              "test": "subsampled_points is not None",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "8ce58ed797": {
+      "path": "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 132,
+          "kind": "return",
+          "call": "_further_process_kwargs",
+          "steps": [
+            {
+              "line": 122,
+              "test": "min_pixels is not None and max_pixels is not None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 124,
+              "test": "size is not None",
+              "taken": true,
+              "assumed": false
+            },
+            {
+              "line": 125,
+              "test": "'shortest_edge' not in size or 'longest_edge' not in size",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ae45149e56": {
+      "path": "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+      "status": "ambiguous",
+      "exits": [
+        {
+          "line": 126,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 122,
+              "test": "min_pixels is not None and max_pixels is not None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 124,
+              "test": "size is not None",
+              "taken": true,
+              "assumed": true
+            },
+            {
+              "line": 125,
+              "test": "'shortest_edge' not in size or 'longest_edge' not in size",
+              "taken": true,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": 132,
+          "kind": "return",
+          "call": "_further_process_kwargs",
+          "steps": [
+            {
+              "line": 122,
+              "test": "min_pixels is not None and max_pixels is not None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 124,
+              "test": "size is not None",
+              "taken": true,
+              "assumed": true
+            },
+            {
+              "line": 125,
+              "test": "'shortest_edge' not in size or 'longest_edge' not in size",
+              "taken": false,
+              "assumed": true
+            }
+          ]
+        },
+        {
+          "line": 132,
+          "kind": "return",
+          "call": "_further_process_kwargs",
+          "steps": [
+            {
+              "line": 122,
+              "test": "min_pixels is not None and max_pixels is not None",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 124,
+              "test": "size is not None",
+              "taken": false,
+              "assumed": true
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "b674a7e233": {
+      "path": "src/transformers/models/perceiver/modeling_perceiver.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1868,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 1858,
+              "test": "position_encoding_type == 'trainable'",
+              "taken": false,
+              "assumed": false
+            },
+            {
+              "line": 1862,
+              "test": "position_encoding_type == 'fourier'",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "b6cb6d98bb": {
+      "path": "src/transformers/data/data_collator.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 92,
+          "kind": "return",
+          "call": "torch_default_data_collator",
+          "steps": [
+            {
+              "line": 91,
+              "test": "return_tensors == 'pt'",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "bb6f789f3c": {
+      "path": "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 132,
+          "kind": "return",
+          "call": "_further_process_kwargs",
+          "steps": [
+            {
+              "line": 122,
+              "test": "min_pixels is not None and max_pixels is not None",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "ca0539445e": {
+      "path": "src/transformers/models/perceiver/modeling_perceiver.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 1860,
+          "kind": "raise",
+          "call": "ValueError",
+          "steps": [
+            {
+              "line": 1858,
+              "test": "position_encoding_type == 'trainable'",
+              "taken": true,
+              "assumed": false
+            },
+            {
+              "line": 1859,
+              "test": "not trainable_position_encoding_kwargs",
+              "taken": true,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    },
+    "d021fba944": {
+      "path": "src/transformers/models/perceiver/modeling_perceiver.py",
+      "status": "resolved",
+      "exits": [
+        {
+          "line": 2172,
+          "kind": "return",
+          "call": null,
+          "steps": [
+            {
+              "line": 2170,
+              "test": "subsampled_points is not None",
+              "taken": false,
+              "assumed": false
+            }
+          ]
+        }
+      ],
+      "reason": ""
+    }
+  }
+}

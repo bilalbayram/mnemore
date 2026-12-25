@@ -1,10 +1,12 @@
 # Mnemore
 
-**Remember more. Load less.** Local code retrieval for language models.
+**Remember more. Load less.** Find relevant code for a language model or trace a Python function locally without running it.
 
 [![Verify research artifacts](https://github.com/bilalbayram/mnemore/actions/workflows/verify.yml/badge.svg)](https://github.com/bilalbayram/mnemore/actions/workflows/verify.yml) [![License MIT + No Claude](https://img.shields.io/badge/license-MIT_%2B_No_Claude-147c68)](LICENSE)
 
-[Try it locally](#try-it-locally) · [Results](#results) · [Research report](docs/report.md) · [Türkçe rapor](docs/translations/report.tr.md) · [Reproduce the study](#reproduce-the-study)
+[Try it locally](#try-it-locally) · [Python tracing](#trace-a-python-function) · [Results](#results) · [Reproduce the study](#reproduce-the-study)
+
+Türkçe raporlar · [128K](docs/translations/report.tr.md) · [1M ve 300 soru](scale/README.md) · [Python akış analizi](flow/README.md)
 
 ## Why this matters
 
@@ -48,7 +50,9 @@ These observations come from one T3 installation. The agents handled different t
 
 Can a model still answer accurately when it sees only short excerpts? **Mnemore** keeps the code locally and indexes each line with its file path and enclosing function or class. It ranks lines by the words they share with the question, giving rare matches more weight. It then adds nearby code and follows selected names to a unique definition in another file. The model reads up to ten excerpts totaling at most 1,533 tokens. Three chat tokens bring the limit to 1,536 before the question.
 
-We asked Qwen3-4B 36 hand-written questions about Django, pytest and Rich, using a 131,072-token sample per project. With Mnemore, **29 of 36 answers matched exactly** using **1,290 context tokens on average**, about 1% of full context. The same model got 27 right with the entire sample and 22 with BM25 under matched token budgets. This small study cannot establish a general advantage over full context.
+In the [original 128K study](docs/report.md), Qwen3-4B answered **29 of 36** hand-written questions correctly with an average of 1,290 context tokens, about 1% of the full sample. We then searched [one million tokens per project](#searching-one-million-tokens-per-project) across five larger projects. Qwen answered **187 of 300** generated questions correctly with Mnemore, compared with 79 using line-based BM25 at a similar token budget.
+
+Finding the right lines still left many branch questions unanswered. When the file, function and input values are known, [`FlowIndex`](src/mnemore/flow.py) can follow Python conditions directly. In a [separate test](#following-python-branches), it located the correct exit in **73 of 75** cases without a model.
 
 ## How retrieval works
 
@@ -110,15 +114,86 @@ The first line should read `131072 source tokens; 1250 selected; 10 excerpts`. T
 
 </details>
 
+### Trace a Python function
+
+Which line will a function reach for a given input? `FlowIndex` parses the source with Python’s `ast` module, evaluates supported conditions and stops at the first `return` or `raise`. If a value is missing, it explores both branches and reports whether their exits agree.
+
+Run this example from the repository root with Python 3.11. It needs no downloads or GPU.
+
+```sh
+PYTHONPATH=src python3 - <<'PY'
+from mnemore.flow import FlowIndex
+
+source = """def shipping_fee(items):
+    if items < 0:
+        raise ValueError(items)
+    if items == 0:
+        return 0
+    return 5
+"""
+index = FlowIndex({"shop.py": source})
+for values in ({"items": -1}, {"items": 0}, {"items": 2}, {}):
+    trace = index.trace("shop.py", "shipping_fee", values)
+    print(values, trace.status, [exit.line for exit in trace.exits])
+PY
+```
+
+```text
+{'items': -1} resolved [3]
+{'items': 0} resolved [5]
+{'items': 2} resolved [6]
+{} ambiguous [3, 5, 6]
+```
+
+The numbers are source lines. Each exit also records the conditions and decisions along its path. The tracer assumes calls succeed without changing later decisions. It can stop at unsupported statements such as loops.
+
+Try the [command-line tool](flow/explain.py) on Mnemore’s own constructor to see why a four-byte store raises `ValueError`.
+
+```sh
+python3 flow/explain.py src/mnemore/memory.py Memory.__init__ --values '{"max_bytes": 4}'
+```
+
 ## Results
 
-Each method answered the same 12 questions per project. We trimmed whitespace and compared the entire answer, including case and punctuation. Token counts include the three-token chat prefix and exclude the question and answer.
+### Searching one million tokens per project
+
+We sampled 1,048,576 Python source tokens each from PyTorch, Transformers, Ray, TensorFlow and pandas. **1M is the size of the searchable sample.** Qwen3-4B received an average of 1,381 source tokens with Mnemore. Every method answered the same 60 automatically generated questions per project.
+
+| Input to Qwen3-4B | Exact answers | Questions with all reference lines retrieved |
+| --- | ---: | ---: |
+| Mnemore excerpts | **187/300** | 214/300 |
+| BM25 lines with a matched token budget | 79/300 | 90/300 |
+| Question alone | 24/300 | — |
+
+For 60 of those questions, all evidence also appeared in the first 131,072 tokens. On this subset, Qwen got 40 right searching 128K, 42 searching 1M and 33 reading all 128K. The subset excludes cross-file questions. The two-answer difference between search sizes is too small to conclude that a larger sample improves accuracy.
+
+[300 questions and answers](scale/answers.csv) · [Pinned projects](scale/projects.lock) · [Methods in Turkish](scale/YONTEM.md)
+
+### Following Python branches
+
+In the 1M study, Mnemore retrieved every marked line for 75 of 80 branch questions, yet Qwen answered only 28 correctly. We tested a different task on **25 hand-picked functions** from the same projects, all outside the earlier question set. We gave each function three inputs and asked which line would return or raise first, or whether execution would reach the end.
+
+| Method | Correct exits | Functions correct on all three inputs | Recognized insufficient information in 10 extra cases |
+| --- | ---: | ---: | ---: |
+| Mnemore `FlowIndex` | **73/75** | **23/25** | **9/10** |
+| Qwen3-4B with retrieved excerpts | 25/75 | 2/25 | 1/10 |
+| Qwen3-4B with the complete function | 23/75 | 0/25 | 0/10 |
+
+For example, [pandas chooses an axis](https://github.com/pandas-dev/pandas/blob/9c8bc3e55188c8aff37207a74f1dd144980b8874/pandas/core/frame.py#L11943-L11948) by checking `axis_num` against 0 and 1. With `-1`, both checks fail and the function raises `ValueError` on line 11948. The tracer found that line. Both model runs answered `UNKNOWN`.
+
+The tracer received structured inputs and the exact function location. Qwen read the same facts as text and had to produce a line number. With the whole function, 19 of its 52 misses were off by one line. This measures a narrow source-tracing task. It does not establish general code comprehension.
+
+[85 cases and answers](flow/answers.csv) · [Decision traces](flow/traces.json) · [Interactive example in Turkish](flow/results.html) (open locally)
+
+### Original 128K study
+
+Each method answered the same 12 hand-written questions per project across Django, pytest and Rich. We trimmed whitespace and compared the entire answer, including case and punctuation. Token counts here include the three-token chat prefix and exclude the question and answer. This study used different questions from the 1M study, so their accuracy percentages are not directly comparable.
 
 ![Exact matches out of 36. Mnemore 29, full context 27, matched BM25 22, six-line BM25 13, no source 8, source tail 7, Hybrid CLS-v2 before fallback 6.](results/v1.0.0/charts/accuracy.svg)
 
 **Does the choice of lines matter?** BM25 ranks individual lines by keyword relevance. Replacing its six-line limit with Mnemore’s token allowance for each question raised its score from 13 to 22. On the nine questions spanning two files, matched BM25 got seven right and Mnemore got six. [All 252 answers](results/v1.0.0/processed/answers.csv) · [Download the interactive chart](https://github.com/bilalbayram/mnemore/releases/download/v1.1.0/comparison.html)
 
-### Which questions changed?
+#### Which questions changed?
 
 Qwen answered 24 questions correctly with both Mnemore and full context. It got five more right with Mnemore alone and three with full context alone. Each column gives the question number within a project. For example, column 10 in the Django row is D10.
 
@@ -126,7 +201,7 @@ Qwen answered 24 questions correctly with both Mnemore and full context. It got 
 
 **Finding the evidence can still lead to a wrong answer.** In [Rich R11](docs/report.md#inspect-a-success-and-a-failure), Mnemore retrieved both `raise errors.NoAltScreen(...)` and `class NoAltScreen(ConsoleError)`. Asked for the superclass, Qwen answered `NoAltScreen`. The expected answer was `ConsoleError`.
 
-### How much GPU memory did it use?
+#### How much GPU memory did it use?
 
 ![Mnemore used 1,290 context tokens on average and peaked at 8.17 GiB on the GPU. Full context used 131,075 tokens and peaked at 18.04 GiB.](results/v1.0.0/charts/memory.svg)
 
@@ -136,17 +211,20 @@ The model weights alone account for much of the GPU memory. Even with no source 
 
 | Goal | From the repository root | Requirements |
 | --- | --- | --- |
-| Verify the published run | `make verify` checks all 252 answers, figures and notebooks, then runs the offline tests | Python 3.11 and Make, offline |
+| Verify the original run and tracing results | `make verify` checks the 252 original answers, figures and notebooks, then runs the offline tests including the tracing report | Python 3.11 and Make, offline |
+| Rescore the 1M and tracing studies | `python3 -B scale/report.py` and `python3 -B flow/score.py` regenerate both summaries and CSVs from saved predictions | Python 3.11, offline |
 | Inspect the evidence | [Replay a search](#try-it-locally) or run [the local suite](docs/methodology.md#prepare-the-cpu-environment) | CPU, pinned sources and tokenizer |
 | Generate new answers | [First Colab run](https://colab.research.google.com/github/bilalbayram/mnemore/blob/v1.1.0/notebooks/01-benchmark.ipynb) and [full context with matched BM25](https://colab.research.google.com/github/bilalbayram/mnemore/blob/v1.1.0/notebooks/02-full-context.ipynb) | Dedicated GPU runtimes, may consume paid credits |
 
-Without Make, run `python3 -B -m scripts.verify` for the artifact checks. The [methodology](docs/methodology.md) covers hardware, time limits, and how to save Colab output. Each notebook requests disconnection when it finishes.
+Without Make, run `python3 -B -m scripts.verify` for the original artifact checks. The [128K methodology](docs/methodology.md) covers hardware, time limits and how to save Colab output. For the later experiments, see the [1M replay instructions](scale/YONTEM.md) and [flow replay instructions](flow/README.md). The optional [1M notebook](scale/repeat_gpu.ipynb) requires manual disconnection after use.
 
 ## Repository guide
 
 | Location | Contents |
 | --- | --- |
-| [src/mnemore](src/mnemore/) | Source snapshots, retrieval and prefix cache |
+| [src/mnemore](src/mnemore/) | Source snapshots, retrieval, Python branch tracing and prefix cache |
+| [scale](scale/) | Manifests for five 1M-token samples, 300 questions, 1,020 model answers and replay code |
+| [flow](flow/) | Python tracing CLI, 85 new cases, 170 model answers and paired results |
 | [experiments](experiments/) | Corpus construction, scoring inputs and model runs |
 | [datasets](datasets/) | Questions, answer keys, hashes and pinned evidence lines |
 | [results/v1.0.0](results/v1.0.0/) | Original raw measurements, processed answers and charts |
@@ -157,8 +235,8 @@ Without Make, run `python3 -B -m scripts.verify` for the artifact checks. The [m
 ## Research roadmap
 
 - Replay the same coding tasks with and without Mnemore. Compare total input tokens, repeat reads and passing tests.
-- Evaluate the same retrieval rules on larger, held-out repositories.
-- Test questions without explicit symbol names and trace cross-file dependencies.
+- Test retrieval on developer questions that omit file and symbol names.
+- Extend tracing across function calls and files, and test loops and exception handlers.
 - Measure how quickly edits and deletions change the retrieved evidence.
 
 ## License

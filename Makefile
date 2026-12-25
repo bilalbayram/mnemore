@@ -5,7 +5,7 @@ export PYTHONUTF8 := 1
 .PHONY: verify prepare test notebooks figures measure
 verify:
 	$(PYTHON) -B -m scripts.verify
-	$(PYTHON) -B -m unittest -v tests.test_offline
+	$(PYTHON) -B -m unittest -v tests.test_offline tests.test_flow
 
 prepare:
 	$(PYTHON) -m scripts.prepare

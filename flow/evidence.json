@@ -1,0 +1,4596 @@
+{
+  "cases_sha256": "4339ac960cc090db0f6b8ff15696c6dbcfbaa0b5ea3f27b5d247490ac6e0fe57",
+  "payload_sha256": "41e999cc12d6117192df1245b4fd0534f58d3c22228e65b5dc266898591e541d",
+  "requests": {
+    "07c359b0e6": {
+      "scope_range": [
+        383,
+        400
+      ],
+      "ranges": [
+        [
+          "pandas/util/_validators.py",
+          87,
+          97
+        ],
+        [
+          "pandas/core/arrays/datetimelike.py",
+          1574,
+          1584
+        ],
+        [
+          "pandas/core/arrays/datetimelike.py",
+          1592,
+          1602
+        ],
+        [
+          "pandas/core/arrays/sparse/array.py",
+          1589,
+          1599
+        ],
+        [
+          "pandas/core/interchange/utils.py",
+          100,
+          113
+        ],
+        [
+          "pandas/core/generic.py",
+          1587,
+          1600
+        ],
+        [
+          "pandas/core/arrays/sparse/array.py",
+          1605,
+          1622
+        ],
+        [
+          "pandas/compat/numpy/function.py",
+          378,
+          395
+        ],
+        [
+          "pandas/compat/numpy/function.py",
+          395,
+          412
+        ]
+      ],
+      "windows": {
+        "tokens": 1468,
+        "sha256": "d90eacd2c12218fb037b8a26a79577e9a7ab0dd33d6ae0b55482112d8ab3c721"
+      },
+      "function": {
+        "tokens": 222,
+        "sha256": "f2f5828a5737fa34209458adaab1b4d5e216d6442652c9bd5e21a993dda77de4"
+      }
+    },
+    "0dbd0067a6": {
+      "scope_range": [
+        5327,
+        5330
+      ],
+      "ranges": [
+        [
+          "pandas/io/json/_table_schema.py",
+          168,
+          178
+        ],
+        [
+          "pandas/core/generic.py",
+          5926,
+          5936
+        ],
+        [
+          "pandas/io/pytables.py",
+          5324,
+          5334
+        ],
+        [
+          "pandas/plotting/_matplotlib/boxplot.py",
+          268,
+          281
+        ],
+        [
+          "pandas/core/indexes/api.py",
+          254,
+          267
+        ],
+        [
+          "pandas/io/stata.py",
+          1030,
+          1047
+        ],
+        [
+          "pandas/core/arrays/timedeltas.py",
+          487,
+          504
+        ],
+        [
+          "pandas/io/pytables.py",
+          5303,
+          5320
+        ]
+      ],
+      "windows": {
+        "tokens": 1530,
+        "sha256": "e6d9229a3a44219276a78c983711f2307c044f537968ba899eac58fc601de1a5"
+      },
+      "function": {
+        "tokens": 76,
+        "sha256": "f3d9ee3bd05e8cd3691d0f05a4256f275e08dce78cf0050e9580c60e4fe5d429"
+      }
+    },
+    "1b2d6b5470": {
+      "scope_range": [
+        406,
+        433
+      ],
+      "ranges": [
+        [
+          "pandas/core/arrays/period.py",
+          127,
+          137
+        ],
+        [
+          "pandas/core/internals/managers.py",
+          291,
+          304
+        ],
+        [
+          "pandas/plotting/_matplotlib/boxplot.py",
+          268,
+          281
+        ],
+        [
+          "pandas/io/stata.py",
+          445,
+          458
+        ],
+        [
+          "pandas/core/arrays/base.py",
+          780,
+          797
+        ],
+        [
+          "pandas/core/frame.py",
+          542,
+          559
+        ],
+        [
+          "pandas/core/arrays/timedeltas.py",
+          487,
+          504
+        ]
+      ],
+      "windows": {
+        "tokens": 1478,
+        "sha256": "6e6cb5848898150c199d30b81490fedb5abe3190a654add310a969c93a61486f"
+      },
+      "function": {
+        "tokens": 382,
+        "sha256": "85bc36bef3cbe7f34a5c92402e624febbbac03c596299abdfed18ffa8cc6d86f"
+      }
+    },
+    "207023ab7b": {
+      "scope_range": [
+        383,
+        400
+      ],
+      "ranges": [
+        [
+          "pandas/core/generic.py",
+          5926,
+          5936
+        ],
+        [
+          "pandas/io/stata.py",
+          1032,
+          1042
+        ],
+        [
+          "pandas/core/arrays/timedeltas.py",
+          489,
+          499
+        ],
+        [
+          "pandas/plotting/_matplotlib/misc.py",
+          234,
+          247
+        ],
+        [
+          "pandas/core/indexes/interval.py",
+          843,
+          856
+        ],
+        [
+          "pandas/util/_validators.py",
+          85,
+          102
+        ],
+        [
+          "pandas/compat/numpy/function.py",
+          378,
+          395
+        ],
+        [
+          "pandas/compat/numpy/function.py",
+          395,
+          412
+        ]
+      ],
+      "windows": {
+        "tokens": 1414,
+        "sha256": "5b8dd3c01dc2939a49695d233c66fb9b64867e6bb278bc4e0b6650dd66fe44f7"
+      },
+      "function": {
+        "tokens": 222,
+        "sha256": "f2f5828a5737fa34209458adaab1b4d5e216d6442652c9bd5e21a993dda77de4"
+      }
+    },
+    "285fc24d19": {
+      "scope_range": [
+        5327,
+        5330
+      ],
+      "ranges": [
+        [
+          "pandas/core/generic.py",
+          5926,
+          5936
+        ],
+        [
+          "pandas/plotting/_matplotlib/boxplot.py",
+          268,
+          281
+        ],
+        [
+          "pandas/core/indexes/api.py",
+          254,
+          267
+        ],
+        [
+          "pandas/core/generic.py",
+          1587,
+          1600
+        ],
+        [
+          "pandas/io/stata.py",
+          907,
+          920
+        ],
+        [
+          "pandas/core/arrays/timedeltas.py",
+          487,
+          504
+        ],
+        [
+          "pandas/io/pytables.py",
+          5303,
+          5320
+        ],
+        [
+          "pandas/io/pytables.py",
+          5323,
+          5340
+        ]
+      ],
+      "windows": {
+        "tokens": 1506,
+        "sha256": "55bca8eade5800aca1d5c4de5616f99dfee716a9f51070e1241e3b4a07b22a99"
+      },
+      "function": {
+        "tokens": 76,
+        "sha256": "f3d9ee3bd05e8cd3691d0f05a4256f275e08dce78cf0050e9580c60e4fe5d429"
+      }
+    },
+    "353677f21d": {
+      "scope_range": [
+        750,
+        809
+      ],
+      "ranges": [
+        [
+          "pandas/core/resample.py",
+          761,
+          771
+        ],
+        [
+          "pandas/core/arrays/sparse/array.py",
+          904,
+          914
+        ],
+        [
+          "pandas/core/interchange/utils.py",
+          100,
+          113
+        ],
+        [
+          "pandas/plotting/_matplotlib/boxplot.py",
+          268,
+          281
+        ],
+        [
+          "pandas/io/stata.py",
+          445,
+          458
+        ],
+        [
+          "pandas/core/arrays/arrow/array.py",
+          1333,
+          1350
+        ],
+        [
+          "pandas/core/arrays/base.py",
+          780,
+          797
+        ],
+        [
+          "pandas/core/arrays/timedeltas.py",
+          487,
+          504
+        ]
+      ],
+      "windows": {
+        "tokens": 1499,
+        "sha256": "eae5ef3de42ad386b7e69f923acc3843aeae03dcd1eb0e9e33a3f343ad1ecc70"
+      },
+      "function": {
+        "tokens": 607,
+        "sha256": "4c004b2d5265fd7e88ae70b1ab9e746d20535386a9da125b50a8855a1f13142d"
+      }
+    },
+    "4e0fb30593": {
+      "scope_range": [
+        406,
+        433
+      ],
+      "ranges": [
+        [
+          "pandas/core/arrays/period.py",
+          127,
+          137
+        ],
+        [
+          "pandas/plotting/_matplotlib/boxplot.py",
+          268,
+          281
+        ],
+        [
+          "pandas/core/arrays/datetimelike.py",
+          197,
+          210
+        ],
+        [
+          "pandas/io/stata.py",
+          445,
+          458
+        ],
+        [
+          "pandas/core/arrays/base.py",
+          780,
+          797
+        ],
+        [
+          "pandas/core/arrays/period.py",
+          375,
+          392
+        ],
+        [
+          "pandas/core/arrays/timedeltas.py",
+          487,
+          504
+        ]
+      ],
+      "windows": {
+        "tokens": 1452,
+        "sha256": "bcd2962c8404ca599606b980747ab5fd601e0183a75f9626522a43c312f16186"
+      },
+      "function": {
+        "tokens": 382,
+        "sha256": "85bc36bef3cbe7f34a5c92402e624febbbac03c596299abdfed18ffa8cc6d86f"
+      }
+    },
+    "52a9d345d0": {
+      "scope_range": [
+        5327,
+        5330
+      ],
+      "ranges": [
+        [
+          "pandas/core/generic.py",
+          5926,
+          5936
+        ],
+        [
+          "pandas/plotting/_matplotlib/boxplot.py",
+          268,
+          281
+        ],
+        [
+          "pandas/core/indexes/api.py",
+          254,
+          267
+        ],
+        [
+          "pandas/core/generic.py",
+          1587,
+          1600
+        ],
+        [
+          "pandas/io/stata.py",
+          907,
+          920
+        ],
+        [
+          "pandas/core/arrays/timedeltas.py",
+          487,
+          504
+        ],
+        [
+          "pandas/io/pytables.py",
+          5303,
+          5320
+        ],
+        [
+          "pandas/io/pytables.py",
+          5323,
+          5340
+        ]
+      ],
+      "windows": {
+        "tokens": 1506,
+        "sha256": "55bca8eade5800aca1d5c4de5616f99dfee716a9f51070e1241e3b4a07b22a99"
+      },
+      "function": {
+        "tokens": 76,
+        "sha256": "f3d9ee3bd05e8cd3691d0f05a4256f275e08dce78cf0050e9580c60e4fe5d429"
+      }
+    },
+    "623a09d50d": {
+      "scope_range": [
+        11939,
+        11948
+      ],
+      "ranges": [
+        [
+          "pandas/core/frame.py",
+          11453,
+          11463
+        ],
+        [
+          "pandas/core/generic.py",
+          6258,
+          6271
+        ],
+        [
+          "pandas/core/generic.py",
+          1587,
+          1600
+        ],
+        [
+          "pandas/io/sql.py",
+          984,
+          997
+        ],
+        [
+          "pandas/core/frame.py",
+          9575,
+          9592
+        ],
+        [
+          "pandas/core/frame.py",
+          11934,
+          11951
+        ],
+        [
+          "pandas/core/frame.py",
+          11943,
+          11960
+        ]
+      ],
+      "windows": {
+        "tokens": 1457,
+        "sha256": "8856edf3dd373556909f3f74d321b9e877fddb1b197274aebe94c585568cdec3"
+      },
+      "function": {
+        "tokens": 154,
+        "sha256": "b57f1c64f87a9863704b84de5ccbea493795770a51088676e67b8f04665175dd"
+      }
+    },
+    "688344cea2": {
+      "scope_range": [
+        750,
+        809
+      ],
+      "ranges": [
+        [
+          "pandas/core/resample.py",
+          761,
+          771
+        ],
+        [
+          "pandas/core/arrays/sparse/array.py",
+          904,
+          914
+        ],
+        [
+          "pandas/core/interchange/utils.py",
+          100,
+          113
+        ],
+        [
+          "pandas/plotting/_matplotlib/boxplot.py",
+          268,
+          281
+        ],
+        [
+          "pandas/io/stata.py",
+          445,
+          458
+        ],
+        [
+          "pandas/core/arrays/arrow/array.py",
+          1333,
+          1350
+        ],
+        [
+          "pandas/core/arrays/base.py",
+          780,
+          797
+        ],
+        [
+          "pandas/core/arrays/timedeltas.py",
+          487,
+          504
+        ]
+      ],
+      "windows": {
+        "tokens": 1499,
+        "sha256": "eae5ef3de42ad386b7e69f923acc3843aeae03dcd1eb0e9e33a3f343ad1ecc70"
+      },
+      "function": {
+        "tokens": 607,
+        "sha256": "4c004b2d5265fd7e88ae70b1ab9e746d20535386a9da125b50a8855a1f13142d"
+      }
+    },
+    "702c8c5cc7": {
+      "scope_range": [
+        11939,
+        11948
+      ],
+      "ranges": [
+        [
+          "pandas/core/generic.py",
+          6258,
+          6271
+        ],
+        [
+          "pandas/core/generic.py",
+          589,
+          602
+        ],
+        [
+          "pandas/plotting/_matplotlib/boxplot.py",
+          268,
+          281
+        ],
+        [
+          "pandas/_testing/__init__.py",
+          361,
+          374
+        ],
+        [
+          "pandas/core/frame.py",
+          11451,
+          11468
+        ],
+        [
+          "pandas/core/frame.py",
+          11934,
+          11951
+        ],
+        [
+          "pandas/core/frame.py",
+          11943,
+          11960
+        ]
+      ],
+      "windows": {
+        "tokens": 1433,
+        "sha256": "edd5081044aa1c349b6ca5eeb55d21294ed128e04e25c13409eb9038536aa207"
+      },
+      "function": {
+        "tokens": 154,
+        "sha256": "b57f1c64f87a9863704b84de5ccbea493795770a51088676e67b8f04665175dd"
+      }
+    },
+    "7794c7bce9": {
+      "scope_range": [
+        750,
+        809
+      ],
+      "ranges": [
+        [
+          "pandas/core/arrays/categorical.py",
+          1810,
+          1820
+        ],
+        [
+          "pandas/core/arrays/sparse/array.py",
+          904,
+          914
+        ],
+        [
+          "pandas/core/interchange/utils.py",
+          100,
+          113
+        ],
+        [
+          "pandas/plotting/_matplotlib/boxplot.py",
+          268,
+          281
+        ],
+        [
+          "pandas/io/stata.py",
+          445,
+          458
+        ],
+        [
+          "pandas/core/arrays/arrow/array.py",
+          1333,
+          1350
+        ],
+        [
+          "pandas/core/arrays/base.py",
+          780,
+          797
+        ],
+        [
+          "pandas/core/arrays/timedeltas.py",
+          487,
+          504
+        ]
+      ],
+      "windows": {
+        "tokens": 1490,
+        "sha256": "0e2e00e01833ede96dbfcda545ad17f7fd93654fe4275f487c75b1a192125a49"
+      },
+      "function": {
+        "tokens": 607,
+        "sha256": "4c004b2d5265fd7e88ae70b1ab9e746d20535386a9da125b50a8855a1f13142d"
+      }
+    },
+    "7d385e0f2a": {
+      "scope_range": [
+        750,
+        809
+      ],
+      "ranges": [
+        [
+          "pandas/plotting/_matplotlib/boxplot.py",
+          268,
+          281
+        ],
+        [
+          "pandas/io/stata.py",
+          445,
+          458
+        ],
+        [
+          "pandas/core/internals/managers.py",
+          291,
+          304
+        ],
+        [
+          "pandas/core/arrays/sparse/array.py",
+          286,
+          299
+        ],
+        [
+          "pandas/compat/pickle_compat.py",
+          60,
+          77
+        ],
+        [
+          "pandas/core/arrays/base.py",
+          780,
+          797
+        ],
+        [
+          "pandas/core/arrays/timedeltas.py",
+          487,
+          504
+        ]
+      ],
+      "windows": {
+        "tokens": 1488,
+        "sha256": "8bd50276c874a456d7a44490b9fa5c25f298ba8c2ba394a377ab509a801ed74a"
+      },
+      "function": {
+        "tokens": 607,
+        "sha256": "4c004b2d5265fd7e88ae70b1ab9e746d20535386a9da125b50a8855a1f13142d"
+      }
+    },
+    "977fa6e832": {
+      "scope_range": [
+        11939,
+        11948
+      ],
+      "ranges": [
+        [
+          "pandas/core/frame.py",
+          11453,
+          11463
+        ],
+        [
+          "pandas/core/generic.py",
+          6258,
+          6271
+        ],
+        [
+          "pandas/core/generic.py",
+          1587,
+          1600
+        ],
+        [
+          "pandas/io/sql.py",
+          984,
+          997
+        ],
+        [
+          "pandas/core/frame.py",
+          9575,
+          9592
+        ],
+        [
+          "pandas/core/frame.py",
+          11934,
+          11951
+        ],
+        [
+          "pandas/core/frame.py",
+          11943,
+          11960
+        ]
+      ],
+      "windows": {
+        "tokens": 1457,
+        "sha256": "8856edf3dd373556909f3f74d321b9e877fddb1b197274aebe94c585568cdec3"
+      },
+      "function": {
+        "tokens": 154,
+        "sha256": "b57f1c64f87a9863704b84de5ccbea493795770a51088676e67b8f04665175dd"
+      }
+    },
+    "a88335a90e": {
+      "scope_range": [
+        406,
+        433
+      ],
+      "ranges": [
+        [
+          "pandas/core/generic.py",
+          5926,
+          5936
+        ],
+        [
+          "pandas/plotting/_matplotlib/boxplot.py",
+          268,
+          281
+        ],
+        [
+          "pandas/io/stata.py",
+          445,
+          458
+        ],
+        [
+          "pandas/core/internals/managers.py",
+          291,
+          304
+        ],
+        [
+          "pandas/core/arrays/period.py",
+          125,
+          142
+        ],
+        [
+          "pandas/core/arrays/base.py",
+          780,
+          797
+        ],
+        [
+          "pandas/core/arrays/timedeltas.py",
+          487,
+          504
+        ]
+      ],
+      "windows": {
+        "tokens": 1468,
+        "sha256": "9e4e04160948d8adb21952d3632afaaf1d90d96a8dac2f8fdd7557967620847e"
+      },
+      "function": {
+        "tokens": 382,
+        "sha256": "85bc36bef3cbe7f34a5c92402e624febbbac03c596299abdfed18ffa8cc6d86f"
+      }
+    },
+    "a94c114d42": {
+      "scope_range": [
+        383,
+        400
+      ],
+      "ranges": [
+        [
+          "pandas/util/_validators.py",
+          87,
+          97
+        ],
+        [
+          "pandas/core/arrays/datetimelike.py",
+          1574,
+          1584
+        ],
+        [
+          "pandas/core/arrays/datetimelike.py",
+          1592,
+          1602
+        ],
+        [
+          "pandas/core/arrays/sparse/array.py",
+          1589,
+          1599
+        ],
+        [
+          "pandas/core/interchange/utils.py",
+          100,
+          113
+        ],
+        [
+          "pandas/core/generic.py",
+          1587,
+          1600
+        ],
+        [
+          "pandas/core/arrays/sparse/array.py",
+          1605,
+          1622
+        ],
+        [
+          "pandas/compat/numpy/function.py",
+          378,
+          395
+        ],
+        [
+          "pandas/compat/numpy/function.py",
+          395,
+          412
+        ]
+      ],
+      "windows": {
+        "tokens": 1468,
+        "sha256": "d90eacd2c12218fb037b8a26a79577e9a7ab0dd33d6ae0b55482112d8ab3c721"
+      },
+      "function": {
+        "tokens": 222,
+        "sha256": "f2f5828a5737fa34209458adaab1b4d5e216d6442652c9bd5e21a993dda77de4"
+      }
+    },
+    "b914e9f633": {
+      "scope_range": [
+        383,
+        400
+      ],
+      "ranges": [
+        [
+          "pandas/util/_validators.py",
+          87,
+          97
+        ],
+        [
+          "pandas/core/arrays/datetimelike.py",
+          1574,
+          1584
+        ],
+        [
+          "pandas/core/arrays/datetimelike.py",
+          1592,
+          1602
+        ],
+        [
+          "pandas/core/arrays/sparse/array.py",
+          1589,
+          1599
+        ],
+        [
+          "pandas/core/interchange/utils.py",
+          100,
+          113
+        ],
+        [
+          "pandas/core/generic.py",
+          1587,
+          1600
+        ],
+        [
+          "pandas/core/arrays/sparse/array.py",
+          1605,
+          1622
+        ],
+        [
+          "pandas/compat/numpy/function.py",
+          378,
+          395
+        ],
+        [
+          "pandas/compat/numpy/function.py",
+          395,
+          412
+        ]
+      ],
+      "windows": {
+        "tokens": 1468,
+        "sha256": "d90eacd2c12218fb037b8a26a79577e9a7ab0dd33d6ae0b55482112d8ab3c721"
+      },
+      "function": {
+        "tokens": 222,
+        "sha256": "f2f5828a5737fa34209458adaab1b4d5e216d6442652c9bd5e21a993dda77de4"
+      }
+    },
+    "1b4a1a89a6": {
+      "scope_range": [
+        101,
+        106
+      ],
+      "ranges": [
+        [
+          "torch/nn/utils/_expanded_weights/expanded_weights_impl.py",
+          34,
+          44
+        ],
+        [
+          "torch/_numpy/_util.py",
+          239,
+          249
+        ],
+        [
+          "torch/_numpy/_util.py",
+          69,
+          79
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/__init__.py",
+          98,
+          111
+        ],
+        [
+          "torch/_refs/__init__.py",
+          2138,
+          2151
+        ],
+        [
+          "torch/_dynamo/output_graph.py",
+          517,
+          534
+        ],
+        [
+          "torch/fx/_symbolic_trace.py",
+          1228,
+          1245
+        ],
+        [
+          "torch/_numpy/_util.py",
+          96,
+          113
+        ]
+      ],
+      "windows": {
+        "tokens": 1506,
+        "sha256": "f8e18de4670937aa539dde840c7a5d51e620b13e968a3ff8be5ce8f458ed95ea"
+      },
+      "function": {
+        "tokens": 82,
+        "sha256": "867ef5d21ff3961f6885e1e1d6c3c98228cd7e248c162b65c2cf4567075028ee"
+      }
+    },
+    "257c341574": {
+      "scope_range": [
+        101,
+        106
+      ],
+      "ranges": [
+        [
+          "torch/nn/utils/_expanded_weights/expanded_weights_impl.py",
+          34,
+          44
+        ],
+        [
+          "torch/_numpy/_util.py",
+          239,
+          249
+        ],
+        [
+          "torch/_numpy/_util.py",
+          69,
+          79
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/__init__.py",
+          98,
+          111
+        ],
+        [
+          "torch/_refs/__init__.py",
+          2138,
+          2151
+        ],
+        [
+          "torch/_dynamo/output_graph.py",
+          517,
+          534
+        ],
+        [
+          "torch/fx/_symbolic_trace.py",
+          1228,
+          1245
+        ],
+        [
+          "torch/_numpy/_util.py",
+          96,
+          113
+        ]
+      ],
+      "windows": {
+        "tokens": 1506,
+        "sha256": "f8e18de4670937aa539dde840c7a5d51e620b13e968a3ff8be5ce8f458ed95ea"
+      },
+      "function": {
+        "tokens": 82,
+        "sha256": "867ef5d21ff3961f6885e1e1d6c3c98228cd7e248c162b65c2cf4567075028ee"
+      }
+    },
+    "36fa19a7a5": {
+      "scope_range": [
+        101,
+        106
+      ],
+      "ranges": [
+        [
+          "torch/nn/utils/_expanded_weights/expanded_weights_impl.py",
+          34,
+          44
+        ],
+        [
+          "torch/_numpy/_util.py",
+          239,
+          249
+        ],
+        [
+          "torch/_numpy/_util.py",
+          69,
+          79
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/__init__.py",
+          98,
+          111
+        ],
+        [
+          "torch/_refs/__init__.py",
+          2138,
+          2151
+        ],
+        [
+          "torch/_dynamo/output_graph.py",
+          517,
+          534
+        ],
+        [
+          "torch/fx/_symbolic_trace.py",
+          1228,
+          1245
+        ],
+        [
+          "torch/_numpy/_util.py",
+          96,
+          113
+        ]
+      ],
+      "windows": {
+        "tokens": 1506,
+        "sha256": "f8e18de4670937aa539dde840c7a5d51e620b13e968a3ff8be5ce8f458ed95ea"
+      },
+      "function": {
+        "tokens": 82,
+        "sha256": "867ef5d21ff3961f6885e1e1d6c3c98228cd7e248c162b65c2cf4567075028ee"
+      }
+    },
+    "3e8bbbd3f8": {
+      "scope_range": [
+        47,
+        52
+      ],
+      "ranges": [
+        [
+          "torch/_numpy/_util.py",
+          239,
+          249
+        ],
+        [
+          "torch/_numpy/_util.py",
+          113,
+          123
+        ],
+        [
+          "torch/_numpy/_util.py",
+          80,
+          90
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/__init__.py",
+          98,
+          111
+        ],
+        [
+          "torch/_numpy/_dtypes.py",
+          38,
+          51
+        ],
+        [
+          "torch/_refs/__init__.py",
+          2138,
+          2151
+        ],
+        [
+          "torch/_numpy/_util.py",
+          57,
+          74
+        ],
+        [
+          "torch/_numpy/_util.py",
+          42,
+          59
+        ],
+        [
+          "torch/_numpy/_util.py",
+          87,
+          104
+        ]
+      ],
+      "windows": {
+        "tokens": 1524,
+        "sha256": "d83fa9df04d1cb0ddab6b907c8da8189d2241e6a0898c1b41626ef833e9409ef"
+      },
+      "function": {
+        "tokens": 97,
+        "sha256": "3190f205d26260f7b62786c3a9f6d6ead986ea7f80f6ef93cdf6fffc9614b2c6"
+      }
+    },
+    "404a3dda81": {
+      "scope_range": [
+        47,
+        52
+      ],
+      "ranges": [
+        [
+          "torch/_numpy/_util.py",
+          239,
+          249
+        ],
+        [
+          "torch/_numpy/_util.py",
+          113,
+          123
+        ],
+        [
+          "torch/_numpy/_util.py",
+          80,
+          90
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/__init__.py",
+          98,
+          111
+        ],
+        [
+          "torch/_numpy/_dtypes.py",
+          38,
+          51
+        ],
+        [
+          "torch/_refs/__init__.py",
+          2138,
+          2151
+        ],
+        [
+          "torch/_numpy/_util.py",
+          57,
+          74
+        ],
+        [
+          "torch/_numpy/_util.py",
+          42,
+          59
+        ],
+        [
+          "torch/_numpy/_util.py",
+          87,
+          104
+        ]
+      ],
+      "windows": {
+        "tokens": 1524,
+        "sha256": "d83fa9df04d1cb0ddab6b907c8da8189d2241e6a0898c1b41626ef833e9409ef"
+      },
+      "function": {
+        "tokens": 97,
+        "sha256": "3190f205d26260f7b62786c3a9f6d6ead986ea7f80f6ef93cdf6fffc9614b2c6"
+      }
+    },
+    "4365732c11": {
+      "scope_range": [
+        47,
+        52
+      ],
+      "ranges": [
+        [
+          "torch/fx/_symbolic_trace.py",
+          1230,
+          1240
+        ],
+        [
+          "torch/_dynamo/variables/misc.py",
+          1726,
+          1736
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/__init__.py",
+          98,
+          111
+        ],
+        [
+          "torch/_numpy/_dtypes.py",
+          38,
+          51
+        ],
+        [
+          "torch/_refs/__init__.py",
+          2138,
+          2151
+        ],
+        [
+          "torch/_numpy/_util.py",
+          57,
+          74
+        ],
+        [
+          "torch/_numpy/_util.py",
+          42,
+          59
+        ],
+        [
+          "torch/_numpy/_util.py",
+          87,
+          104
+        ]
+      ],
+      "windows": {
+        "tokens": 1442,
+        "sha256": "846a7782a97d0a61ca1ccf07b8dae3bbfebafd190df27fdced927b93b2a5c73c"
+      },
+      "function": {
+        "tokens": 97,
+        "sha256": "3190f205d26260f7b62786c3a9f6d6ead986ea7f80f6ef93cdf6fffc9614b2c6"
+      }
+    },
+    "5b2b620d98": {
+      "scope_range": [
+        915,
+        921
+      ],
+      "ranges": [
+        [
+          "torch/distributed/rendezvous.py",
+          102,
+          115
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/__init__.py",
+          98,
+          111
+        ],
+        [
+          "torch/_inductor/codegen/mps.py",
+          540,
+          553
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/dynamic_rendezvous.py",
+          286,
+          303
+        ],
+        [
+          "torch/_refs/__init__.py",
+          2776,
+          2793
+        ],
+        [
+          "torch/onnx/_internal/fx/passes/type_promotion.py",
+          348,
+          365
+        ]
+      ],
+      "windows": {
+        "tokens": 1470,
+        "sha256": "db15b368545e7372d9f4684f97f3e54eb043286a1eec788b272564425388b477"
+      },
+      "function": {
+        "tokens": 127,
+        "sha256": "f94798b38cd4efc31fb318eea1dc6760790354342dd094fdef4d6232f99ef1dc"
+      }
+    },
+    "620999da3a": {
+      "scope_range": [
+        1205,
+        1222
+      ],
+      "ranges": [
+        [
+          "torch/nn/utils/_expanded_weights/expanded_weights_impl.py",
+          34,
+          44
+        ],
+        [
+          "torch/onnx/_internal/fx/passes/type_promotion.py",
+          242,
+          252
+        ],
+        [
+          "torch/_numpy/_dtypes.py",
+          100,
+          113
+        ],
+        [
+          "torch/_numpy/_dtypes.py",
+          148,
+          161
+        ],
+        [
+          "torch/_inductor/codegen/mps.py",
+          540,
+          553
+        ],
+        [
+          "torch/_refs/__init__.py",
+          1301,
+          1318
+        ],
+        [
+          "torch/onnx/_internal/fx/passes/type_promotion.py",
+          348,
+          365
+        ],
+        [
+          "torch/_refs/__init__.py",
+          1216,
+          1233
+        ]
+      ],
+      "windows": {
+        "tokens": 1507,
+        "sha256": "9b487f2a15baec7ab7a0f49cef6aba1421f66cb9825800541a9f2a41b4ae4e8d"
+      },
+      "function": {
+        "tokens": 249,
+        "sha256": "8cbbf18da364eabc99c8d103a8e4d6b3e6cdde41649492c914a1916abbf061c2"
+      }
+    },
+    "63b6154d0a": {
+      "scope_range": [
+        47,
+        52
+      ],
+      "ranges": [
+        [
+          "torch/_numpy/_util.py",
+          239,
+          249
+        ],
+        [
+          "torch/_numpy/_util.py",
+          113,
+          123
+        ],
+        [
+          "torch/_numpy/_util.py",
+          80,
+          90
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/__init__.py",
+          98,
+          111
+        ],
+        [
+          "torch/_numpy/_dtypes.py",
+          38,
+          51
+        ],
+        [
+          "torch/_refs/__init__.py",
+          2138,
+          2151
+        ],
+        [
+          "torch/_numpy/_util.py",
+          57,
+          74
+        ],
+        [
+          "torch/_numpy/_util.py",
+          42,
+          59
+        ],
+        [
+          "torch/_numpy/_util.py",
+          87,
+          104
+        ]
+      ],
+      "windows": {
+        "tokens": 1524,
+        "sha256": "d83fa9df04d1cb0ddab6b907c8da8189d2241e6a0898c1b41626ef833e9409ef"
+      },
+      "function": {
+        "tokens": 97,
+        "sha256": "3190f205d26260f7b62786c3a9f6d6ead986ea7f80f6ef93cdf6fffc9614b2c6"
+      }
+    },
+    "640afd283b": {
+      "scope_range": [
+        11,
+        22
+      ],
+      "ranges": [
+        [
+          "torch/_inductor/codegen/cuda/gemm_template.py",
+          1219,
+          1229
+        ],
+        [
+          "torch/_refs/__init__.py",
+          2138,
+          2151
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/__init__.py",
+          98,
+          111
+        ],
+        [
+          "torch/cuda/_memory_viz.py",
+          324,
+          337
+        ],
+        [
+          "torch/_refs/__init__.py",
+          6335,
+          6348
+        ],
+        [
+          "torch/fx/_symbolic_trace.py",
+          1228,
+          1245
+        ],
+        [
+          "torch/_lazy/debug.py",
+          1,
+          18
+        ],
+        [
+          "torch/_lazy/debug.py",
+          12,
+          22
+        ]
+      ],
+      "windows": {
+        "tokens": 1517,
+        "sha256": "5e0ece8325163bcd1c6f67f2f52f9157161bfbac6d40a97725b15752d52f1dcc"
+      },
+      "function": {
+        "tokens": 158,
+        "sha256": "f7bef3d8891a2a1ff6d7a48a1479cab6f666288b02e88f9df112e13155a054c5"
+      }
+    },
+    "8af8068d1c": {
+      "scope_range": [
+        101,
+        106
+      ],
+      "ranges": [
+        [
+          "torch/nn/utils/_expanded_weights/expanded_weights_impl.py",
+          34,
+          44
+        ],
+        [
+          "torch/_numpy/_util.py",
+          239,
+          249
+        ],
+        [
+          "torch/_numpy/_util.py",
+          69,
+          79
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/__init__.py",
+          98,
+          111
+        ],
+        [
+          "torch/_refs/__init__.py",
+          2138,
+          2151
+        ],
+        [
+          "torch/_dynamo/output_graph.py",
+          517,
+          534
+        ],
+        [
+          "torch/fx/_symbolic_trace.py",
+          1228,
+          1245
+        ],
+        [
+          "torch/_numpy/_util.py",
+          96,
+          113
+        ]
+      ],
+      "windows": {
+        "tokens": 1506,
+        "sha256": "f8e18de4670937aa539dde840c7a5d51e620b13e968a3ff8be5ce8f458ed95ea"
+      },
+      "function": {
+        "tokens": 82,
+        "sha256": "867ef5d21ff3961f6885e1e1d6c3c98228cd7e248c162b65c2cf4567075028ee"
+      }
+    },
+    "a8efd416a5": {
+      "scope_range": [
+        1205,
+        1222
+      ],
+      "ranges": [
+        [
+          "torch/nn/utils/_expanded_weights/expanded_weights_impl.py",
+          34,
+          44
+        ],
+        [
+          "torch/_refs/__init__.py",
+          1206,
+          1216
+        ],
+        [
+          "torch/_numpy/_dtypes.py",
+          100,
+          113
+        ],
+        [
+          "torch/_numpy/_dtypes.py",
+          148,
+          161
+        ],
+        [
+          "torch/_inductor/codegen/mps.py",
+          540,
+          553
+        ],
+        [
+          "torch/_refs/__init__.py",
+          1301,
+          1318
+        ],
+        [
+          "torch/onnx/_internal/fx/passes/type_promotion.py",
+          348,
+          365
+        ],
+        [
+          "torch/_refs/__init__.py",
+          1216,
+          1233
+        ]
+      ],
+      "windows": {
+        "tokens": 1512,
+        "sha256": "078b39e57b6c57cc9e273c3be1da047c3a2426e23bb826959b859048232d44b8"
+      },
+      "function": {
+        "tokens": 249,
+        "sha256": "8cbbf18da364eabc99c8d103a8e4d6b3e6cdde41649492c914a1916abbf061c2"
+      }
+    },
+    "b32651690c": {
+      "scope_range": [
+        915,
+        921
+      ],
+      "ranges": [
+        [
+          "torch/distributed/rendezvous.py",
+          102,
+          115
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/__init__.py",
+          98,
+          111
+        ],
+        [
+          "torch/_inductor/codegen/mps.py",
+          540,
+          553
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/dynamic_rendezvous.py",
+          286,
+          303
+        ],
+        [
+          "torch/_refs/__init__.py",
+          2776,
+          2793
+        ],
+        [
+          "torch/onnx/_internal/fx/passes/type_promotion.py",
+          348,
+          365
+        ]
+      ],
+      "windows": {
+        "tokens": 1470,
+        "sha256": "db15b368545e7372d9f4684f97f3e54eb043286a1eec788b272564425388b477"
+      },
+      "function": {
+        "tokens": 127,
+        "sha256": "f94798b38cd4efc31fb318eea1dc6760790354342dd094fdef4d6232f99ef1dc"
+      }
+    },
+    "b40f343558": {
+      "scope_range": [
+        11,
+        22
+      ],
+      "ranges": [
+        [
+          "torch/nn/utils/_expanded_weights/expanded_weights_impl.py",
+          34,
+          44
+        ],
+        [
+          "torch/cuda/_memory_viz.py",
+          324,
+          337
+        ],
+        [
+          "torch/_refs/__init__.py",
+          2138,
+          2151
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/__init__.py",
+          98,
+          111
+        ],
+        [
+          "torch/_inductor/codegen/cuda/gemm_template.py",
+          1217,
+          1234
+        ],
+        [
+          "torch/fx/_symbolic_trace.py",
+          1228,
+          1245
+        ],
+        [
+          "torch/_lazy/debug.py",
+          6,
+          22
+        ]
+      ],
+      "windows": {
+        "tokens": 1494,
+        "sha256": "b068221a995e38386356a01a7c4c1d58ed949392d6c0f68ed5b79698a7db9f45"
+      },
+      "function": {
+        "tokens": 158,
+        "sha256": "f7bef3d8891a2a1ff6d7a48a1479cab6f666288b02e88f9df112e13155a054c5"
+      }
+    },
+    "da155fab88": {
+      "scope_range": [
+        915,
+        921
+      ],
+      "ranges": [
+        [
+          "torch/distributed/rendezvous.py",
+          102,
+          115
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/__init__.py",
+          98,
+          111
+        ],
+        [
+          "torch/_inductor/codegen/mps.py",
+          540,
+          553
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/dynamic_rendezvous.py",
+          286,
+          303
+        ],
+        [
+          "torch/_refs/__init__.py",
+          2776,
+          2793
+        ],
+        [
+          "torch/onnx/_internal/fx/passes/type_promotion.py",
+          348,
+          365
+        ]
+      ],
+      "windows": {
+        "tokens": 1470,
+        "sha256": "db15b368545e7372d9f4684f97f3e54eb043286a1eec788b272564425388b477"
+      },
+      "function": {
+        "tokens": 127,
+        "sha256": "f94798b38cd4efc31fb318eea1dc6760790354342dd094fdef4d6232f99ef1dc"
+      }
+    },
+    "ec5d76817f": {
+      "scope_range": [
+        1205,
+        1222
+      ],
+      "ranges": [
+        [
+          "torch/nn/utils/_expanded_weights/expanded_weights_impl.py",
+          34,
+          44
+        ],
+        [
+          "torch/onnx/_internal/fx/passes/type_promotion.py",
+          242,
+          252
+        ],
+        [
+          "torch/_numpy/_dtypes.py",
+          100,
+          113
+        ],
+        [
+          "torch/_numpy/_dtypes.py",
+          148,
+          161
+        ],
+        [
+          "torch/_inductor/codegen/mps.py",
+          540,
+          553
+        ],
+        [
+          "torch/onnx/_internal/fx/passes/type_promotion.py",
+          348,
+          365
+        ],
+        [
+          "torch/_refs/__init__.py",
+          1301,
+          1318
+        ],
+        [
+          "torch/_refs/__init__.py",
+          1216,
+          1233
+        ]
+      ],
+      "windows": {
+        "tokens": 1507,
+        "sha256": "72a6e7b5569cb6d49dfe73beca0eb8d445c7898705546d09e0249eb97dd9c43f"
+      },
+      "function": {
+        "tokens": 249,
+        "sha256": "8cbbf18da364eabc99c8d103a8e4d6b3e6cdde41649492c914a1916abbf061c2"
+      }
+    },
+    "fdf1f452d0": {
+      "scope_range": [
+        11,
+        22
+      ],
+      "ranges": [
+        [
+          "torch/nn/utils/_expanded_weights/expanded_weights_impl.py",
+          34,
+          44
+        ],
+        [
+          "torch/cuda/_memory_viz.py",
+          324,
+          337
+        ],
+        [
+          "torch/_refs/__init__.py",
+          2138,
+          2151
+        ],
+        [
+          "torch/distributed/elastic/rendezvous/__init__.py",
+          98,
+          111
+        ],
+        [
+          "torch/_inductor/codegen/cuda/gemm_template.py",
+          1217,
+          1234
+        ],
+        [
+          "torch/fx/_symbolic_trace.py",
+          1228,
+          1245
+        ],
+        [
+          "torch/_lazy/debug.py",
+          6,
+          22
+        ]
+      ],
+      "windows": {
+        "tokens": 1494,
+        "sha256": "b068221a995e38386356a01a7c4c1d58ed949392d6c0f68ed5b79698a7db9f45"
+      },
+      "function": {
+        "tokens": 158,
+        "sha256": "f7bef3d8891a2a1ff6d7a48a1479cab6f666288b02e88f9df112e13155a054c5"
+      }
+    },
+    "07a1f2b449": {
+      "scope_range": [
+        367,
+        404
+      ],
+      "ranges": [
+        [
+          "python/ray/_private/runtime_env/protocol.py",
+          177,
+          187
+        ],
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          371,
+          381
+        ],
+        [
+          "python/ray/data/_internal/stats.py",
+          98,
+          111
+        ],
+        [
+          "python/ray/tune/schedulers/resource_changing_scheduler.py",
+          698,
+          711
+        ],
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          46,
+          63
+        ],
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          483,
+          500
+        ],
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          570,
+          587
+        ]
+      ],
+      "windows": {
+        "tokens": 1523,
+        "sha256": "d8560e366f05290160e20789ddf4b5d8f5a62e3d711db5ab4eb98dafbe34fdda"
+      },
+      "function": {
+        "tokens": 529,
+        "sha256": "b66618fb3d30b89f748d34719bb297d464338c9d785aca17d8b6f3c10f30edf1"
+      }
+    },
+    "23a0ca3f72": {
+      "scope_range": [
+        87,
+        111
+      ],
+      "ranges": [
+        [
+          "python/ray/autoscaler/launch_and_verify_cluster.py",
+          71,
+          81
+        ],
+        [
+          "python/ray/autoscaler/launch_and_verify_cluster.py",
+          5,
+          15
+        ],
+        [
+          "python/ray/util/client/server/proxier.py",
+          171,
+          184
+        ],
+        [
+          "python/ray/dashboard/routes.py",
+          74,
+          87
+        ],
+        [
+          "python/ray/_private/state.py",
+          932,
+          945
+        ],
+        [
+          "python/ray/autoscaler/_private/cli_logger.py",
+          543,
+          556
+        ],
+        [
+          "python/ray/autoscaler/launch_and_verify_cluster.py",
+          82,
+          99
+        ],
+        [
+          "python/ray/autoscaler/launch_and_verify_cluster.py",
+          383,
+          400
+        ],
+        [
+          "python/ray/autoscaler/launch_and_verify_cluster.py",
+          95,
+          112
+        ]
+      ],
+      "windows": {
+        "tokens": 1516,
+        "sha256": "dfd4530962af66dea10fe24cf9014d91340b68126abbdafc8f19120160be6566"
+      },
+      "function": {
+        "tokens": 323,
+        "sha256": "62adf70392f4ea81301f07cbc529e9e5c3e5e193c1accfaa9c11c2642b289fab"
+      }
+    },
+    "2fb2d418f4": {
+      "scope_range": [
+        47,
+        53
+      ],
+      "ranges": [
+        [
+          "python/ray/data/_internal/logical/interfaces/source_operator.py",
+          13,
+          17
+        ],
+        [
+          "python/ray/data/_internal/execution/resource_manager.py",
+          32,
+          42
+        ],
+        [
+          "python/ray/air/result.py",
+          79,
+          92
+        ],
+        [
+          "python/ray/_private/state_api_test_utils.py",
+          119,
+          132
+        ],
+        [
+          "python/ray/util/state/api.py",
+          446,
+          459
+        ],
+        [
+          "python/ray/util/actor_group.py",
+          46,
+          59
+        ],
+        [
+          "python/ray/_private/function_manager.py",
+          114,
+          131
+        ],
+        [
+          "python/ray/_private/runtime_env/protocol.py",
+          175,
+          192
+        ],
+        [
+          "python/ray/data/datasource/file_meta_provider.py",
+          180,
+          197
+        ]
+      ],
+      "windows": {
+        "tokens": 1508,
+        "sha256": "74a23901d09e433e491fe03e6ea71d5714acdbe0dd204217e6082ed893f83312"
+      },
+      "function": {
+        "tokens": 125,
+        "sha256": "12d823a25e2cc583ec82f881acd5ff861af5dfaf27b8525c97881430a7c763c3"
+      }
+    },
+    "5eae87233f": {
+      "scope_range": [
+        367,
+        404
+      ],
+      "ranges": [
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          48,
+          58
+        ],
+        [
+          "python/ray/autoscaler/_private/cli_logger.py",
+          524,
+          537
+        ],
+        [
+          "python/ray/data/_internal/stats.py",
+          98,
+          111
+        ],
+        [
+          "python/ray/tune/schedulers/resource_changing_scheduler.py",
+          698,
+          711
+        ],
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          483,
+          500
+        ],
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          570,
+          587
+        ],
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          545,
+          562
+        ]
+      ],
+      "windows": {
+        "tokens": 1505,
+        "sha256": "a72ead1863d420447ecbc45da50acb4d59523dbe5ef8289f922d9629578fc920"
+      },
+      "function": {
+        "tokens": 529,
+        "sha256": "b66618fb3d30b89f748d34719bb297d464338c9d785aca17d8b6f3c10f30edf1"
+      }
+    },
+    "6954ba7b6e": {
+      "scope_range": [
+        47,
+        53
+      ],
+      "ranges": [
+        [
+          "python/ray/data/_internal/logical/interfaces/source_operator.py",
+          13,
+          17
+        ],
+        [
+          "python/ray/data/_internal/execution/resource_manager.py",
+          32,
+          42
+        ],
+        [
+          "python/ray/air/result.py",
+          79,
+          92
+        ],
+        [
+          "python/ray/_private/state_api_test_utils.py",
+          119,
+          132
+        ],
+        [
+          "python/ray/util/state/api.py",
+          446,
+          459
+        ],
+        [
+          "python/ray/util/actor_group.py",
+          46,
+          59
+        ],
+        [
+          "python/ray/_private/function_manager.py",
+          114,
+          131
+        ],
+        [
+          "python/ray/_private/runtime_env/protocol.py",
+          175,
+          192
+        ],
+        [
+          "python/ray/data/datasource/file_meta_provider.py",
+          180,
+          197
+        ]
+      ],
+      "windows": {
+        "tokens": 1508,
+        "sha256": "74a23901d09e433e491fe03e6ea71d5714acdbe0dd204217e6082ed893f83312"
+      },
+      "function": {
+        "tokens": 125,
+        "sha256": "12d823a25e2cc583ec82f881acd5ff861af5dfaf27b8525c97881430a7c763c3"
+      }
+    },
+    "6eecdb3851": {
+      "scope_range": [
+        87,
+        111
+      ],
+      "ranges": [
+        [
+          "python/ray/serve/_private/utils.py",
+          406,
+          416
+        ],
+        [
+          "python/ray/autoscaler/_private/cli_logger.py",
+          116,
+          126
+        ],
+        [
+          "python/ray/autoscaler/launch_and_verify_cluster.py",
+          99,
+          109
+        ],
+        [
+          "python/ray/dashboard/routes.py",
+          74,
+          87
+        ],
+        [
+          "python/ray/autoscaler/_private/cli_logger.py",
+          543,
+          556
+        ],
+        [
+          "python/ray/_private/state.py",
+          932,
+          945
+        ],
+        [
+          "python/ray/autoscaler/launch_and_verify_cluster.py",
+          3,
+          20
+        ],
+        [
+          "python/ray/autoscaler/launch_and_verify_cluster.py",
+          82,
+          99
+        ],
+        [
+          "python/ray/autoscaler/launch_and_verify_cluster.py",
+          383,
+          400
+        ]
+      ],
+      "windows": {
+        "tokens": 1518,
+        "sha256": "2509b6448f8c37cdeda5e12b4babfd334e24f5996c90fa28fa6a34ab844df6d6"
+      },
+      "function": {
+        "tokens": 323,
+        "sha256": "62adf70392f4ea81301f07cbc529e9e5c3e5e193c1accfaa9c11c2642b289fab"
+      }
+    },
+    "77d16a8ec9": {
+      "scope_range": [
+        149,
+        156
+      ],
+      "ranges": [
+        [
+          "python/ray/_private/function_manager.py",
+          116,
+          126
+        ],
+        [
+          "python/ray/data/datasource/file_meta_provider.py",
+          182,
+          192
+        ],
+        [
+          "python/ray/train/_internal/session.py",
+          98,
+          111
+        ],
+        [
+          "python/ray/data/_internal/planner/sort.py",
+          28,
+          41
+        ],
+        [
+          "python/ray/util/state/api.py",
+          446,
+          459
+        ],
+        [
+          "python/ray/util/actor_group.py",
+          46,
+          59
+        ],
+        [
+          "python/ray/_private/runtime_env/protocol.py",
+          175,
+          192
+        ],
+        [
+          "python/ray/tune/utils/mock_trainable.py",
+          42,
+          59
+        ],
+        [
+          "python/ray/tune/trainable/function_trainable.py",
+          144,
+          161
+        ]
+      ],
+      "windows": {
+        "tokens": 1531,
+        "sha256": "d41ab821b4eccf6215bdc2a36b9ede2b3bb29493a71a9e4d54777cb54a7636e3"
+      },
+      "function": {
+        "tokens": 135,
+        "sha256": "f7e64ac166503cdacd754460368e0a47eb2cfcd2803990e7528f6ed90d733440"
+      }
+    },
+    "799949d24b": {
+      "scope_range": [
+        149,
+        156
+      ],
+      "ranges": [
+        [
+          "python/ray/_private/function_manager.py",
+          116,
+          126
+        ],
+        [
+          "python/ray/data/datasource/file_meta_provider.py",
+          182,
+          192
+        ],
+        [
+          "python/ray/train/_internal/session.py",
+          98,
+          111
+        ],
+        [
+          "python/ray/data/_internal/planner/sort.py",
+          28,
+          41
+        ],
+        [
+          "python/ray/util/state/api.py",
+          446,
+          459
+        ],
+        [
+          "python/ray/util/actor_group.py",
+          46,
+          59
+        ],
+        [
+          "python/ray/_private/runtime_env/protocol.py",
+          175,
+          192
+        ],
+        [
+          "python/ray/tune/utils/mock_trainable.py",
+          42,
+          59
+        ],
+        [
+          "python/ray/tune/trainable/function_trainable.py",
+          144,
+          161
+        ]
+      ],
+      "windows": {
+        "tokens": 1531,
+        "sha256": "d41ab821b4eccf6215bdc2a36b9ede2b3bb29493a71a9e4d54777cb54a7636e3"
+      },
+      "function": {
+        "tokens": 135,
+        "sha256": "f7e64ac166503cdacd754460368e0a47eb2cfcd2803990e7528f6ed90d733440"
+      }
+    },
+    "7a9815ef12": {
+      "scope_range": [
+        47,
+        53
+      ],
+      "ranges": [
+        [
+          "python/ray/data/_internal/logical/interfaces/source_operator.py",
+          13,
+          17
+        ],
+        [
+          "python/ray/data/_internal/execution/resource_manager.py",
+          32,
+          42
+        ],
+        [
+          "python/ray/air/result.py",
+          79,
+          92
+        ],
+        [
+          "python/ray/_private/state_api_test_utils.py",
+          119,
+          132
+        ],
+        [
+          "python/ray/util/state/api.py",
+          446,
+          459
+        ],
+        [
+          "python/ray/util/actor_group.py",
+          46,
+          59
+        ],
+        [
+          "python/ray/_private/function_manager.py",
+          114,
+          131
+        ],
+        [
+          "python/ray/_private/runtime_env/protocol.py",
+          175,
+          192
+        ],
+        [
+          "python/ray/data/datasource/file_meta_provider.py",
+          180,
+          197
+        ]
+      ],
+      "windows": {
+        "tokens": 1508,
+        "sha256": "74a23901d09e433e491fe03e6ea71d5714acdbe0dd204217e6082ed893f83312"
+      },
+      "function": {
+        "tokens": 125,
+        "sha256": "12d823a25e2cc583ec82f881acd5ff861af5dfaf27b8525c97881430a7c763c3"
+      }
+    },
+    "85173546ac": {
+      "scope_range": [
+        367,
+        404
+      ],
+      "ranges": [
+        [
+          "python/ray/data/_internal/execution/resource_manager.py",
+          32,
+          42
+        ],
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          572,
+          582
+        ],
+        [
+          "python/ray/air/result.py",
+          79,
+          92
+        ],
+        [
+          "python/ray/tune/result.py",
+          37,
+          50
+        ],
+        [
+          "python/ray/tune/schedulers/resource_changing_scheduler.py",
+          698,
+          711
+        ],
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          62,
+          79
+        ],
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          369,
+          386
+        ],
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          46,
+          63
+        ]
+      ],
+      "windows": {
+        "tokens": 1533,
+        "sha256": "bd1fff6f11aac9871a91aa8069bdb06bb195cf6df4ed1c555c82284646ef8e4d"
+      },
+      "function": {
+        "tokens": 529,
+        "sha256": "b66618fb3d30b89f748d34719bb297d464338c9d785aca17d8b6f3c10f30edf1"
+      }
+    },
+    "88ea2483a1": {
+      "scope_range": [
+        149,
+        156
+      ],
+      "ranges": [
+        [
+          "python/ray/_private/function_manager.py",
+          116,
+          126
+        ],
+        [
+          "python/ray/data/datasource/file_meta_provider.py",
+          182,
+          192
+        ],
+        [
+          "python/ray/train/_internal/session.py",
+          98,
+          111
+        ],
+        [
+          "python/ray/data/_internal/planner/sort.py",
+          28,
+          41
+        ],
+        [
+          "python/ray/util/state/api.py",
+          446,
+          459
+        ],
+        [
+          "python/ray/util/actor_group.py",
+          46,
+          59
+        ],
+        [
+          "python/ray/_private/runtime_env/protocol.py",
+          175,
+          192
+        ],
+        [
+          "python/ray/tune/utils/mock_trainable.py",
+          42,
+          59
+        ],
+        [
+          "python/ray/tune/trainable/function_trainable.py",
+          144,
+          161
+        ]
+      ],
+      "windows": {
+        "tokens": 1531,
+        "sha256": "d41ab821b4eccf6215bdc2a36b9ede2b3bb29493a71a9e4d54777cb54a7636e3"
+      },
+      "function": {
+        "tokens": 135,
+        "sha256": "f7e64ac166503cdacd754460368e0a47eb2cfcd2803990e7528f6ed90d733440"
+      }
+    },
+    "94d64358b5": {
+      "scope_range": [
+        422,
+        439
+      ],
+      "ranges": [
+        [
+          "python/ray/_private/runtime_env/protocol.py",
+          177,
+          187
+        ],
+        [
+          "python/ray/serve/_private/replica_result.py",
+          161,
+          171
+        ],
+        [
+          "python/ray/serve/_private/common.py",
+          639,
+          652
+        ],
+        [
+          "python/ray/serve/exceptions.py",
+          33,
+          46
+        ],
+        [
+          "python/ray/serve/_private/constants.py",
+          15,
+          28
+        ],
+        [
+          "python/ray/serve/_private/utils.py",
+          530,
+          543
+        ],
+        [
+          "python/ray/serve/_private/utils.py",
+          421,
+          438
+        ],
+        [
+          "python/ray/serve/_private/proxy_response_generator.py",
+          4,
+          21
+        ],
+        [
+          "python/ray/serve/_private/replica_result.py",
+          10,
+          27
+        ]
+      ],
+      "windows": {
+        "tokens": 1489,
+        "sha256": "52daf7cb6c36f5f1b02fb8a4dd689caf96ebcd380cabf25be232f3880ac403a8"
+      },
+      "function": {
+        "tokens": 219,
+        "sha256": "4b5f233c77b2213cfa3b5aebad0a374024b085a5be1b2f0aecd830c710e02632"
+      }
+    },
+    "a5d277535c": {
+      "scope_range": [
+        422,
+        439
+      ],
+      "ranges": [
+        [
+          "python/ray/_private/runtime_env/protocol.py",
+          177,
+          187
+        ],
+        [
+          "python/ray/serve/_private/replica_result.py",
+          161,
+          171
+        ],
+        [
+          "python/ray/serve/_private/common.py",
+          639,
+          652
+        ],
+        [
+          "python/ray/serve/exceptions.py",
+          33,
+          46
+        ],
+        [
+          "python/ray/serve/_private/constants.py",
+          15,
+          28
+        ],
+        [
+          "python/ray/serve/_private/utils.py",
+          530,
+          543
+        ],
+        [
+          "python/ray/serve/_private/utils.py",
+          421,
+          438
+        ],
+        [
+          "python/ray/serve/_private/proxy_response_generator.py",
+          4,
+          21
+        ],
+        [
+          "python/ray/serve/_private/replica_result.py",
+          10,
+          27
+        ]
+      ],
+      "windows": {
+        "tokens": 1489,
+        "sha256": "52daf7cb6c36f5f1b02fb8a4dd689caf96ebcd380cabf25be232f3880ac403a8"
+      },
+      "function": {
+        "tokens": 219,
+        "sha256": "4b5f233c77b2213cfa3b5aebad0a374024b085a5be1b2f0aecd830c710e02632"
+      }
+    },
+    "a8490efb40": {
+      "scope_range": [
+        87,
+        111
+      ],
+      "ranges": [
+        [
+          "python/ray/autoscaler/launch_and_verify_cluster.py",
+          71,
+          81
+        ],
+        [
+          "python/ray/autoscaler/launch_and_verify_cluster.py",
+          5,
+          15
+        ],
+        [
+          "python/ray/util/client/server/proxier.py",
+          171,
+          184
+        ],
+        [
+          "python/ray/dashboard/routes.py",
+          74,
+          87
+        ],
+        [
+          "python/ray/_private/state.py",
+          932,
+          945
+        ],
+        [
+          "python/ray/autoscaler/_private/cli_logger.py",
+          543,
+          556
+        ],
+        [
+          "python/ray/autoscaler/launch_and_verify_cluster.py",
+          82,
+          99
+        ],
+        [
+          "python/ray/autoscaler/launch_and_verify_cluster.py",
+          383,
+          400
+        ],
+        [
+          "python/ray/autoscaler/launch_and_verify_cluster.py",
+          93,
+          110
+        ]
+      ],
+      "windows": {
+        "tokens": 1514,
+        "sha256": "a61cab9f8eec8cc5433f50a2e46fb714aff9384e7106691f524988d25bd5d2b5"
+      },
+      "function": {
+        "tokens": 323,
+        "sha256": "62adf70392f4ea81301f07cbc529e9e5c3e5e193c1accfaa9c11c2642b289fab"
+      }
+    },
+    "dc91615303": {
+      "scope_range": [
+        422,
+        439
+      ],
+      "ranges": [
+        [
+          "python/ray/serve/_private/replica_result.py",
+          161,
+          171
+        ],
+        [
+          "python/ray/serve/_private/utils.py",
+          436,
+          446
+        ],
+        [
+          "python/ray/serve/_private/common.py",
+          639,
+          652
+        ],
+        [
+          "python/ray/serve/exceptions.py",
+          33,
+          46
+        ],
+        [
+          "python/ray/serve/_private/constants.py",
+          15,
+          28
+        ],
+        [
+          "python/ray/serve/_private/utils.py",
+          530,
+          543
+        ],
+        [
+          "python/ray/serve/_private/utils.py",
+          421,
+          438
+        ],
+        [
+          "python/ray/serve/_private/proxy_response_generator.py",
+          4,
+          21
+        ],
+        [
+          "python/ray/serve/_private/replica_result.py",
+          10,
+          27
+        ]
+      ],
+      "windows": {
+        "tokens": 1500,
+        "sha256": "61892497395efd7e437730dcccf663f898a8250eae167a739f25e8fa7453423a"
+      },
+      "function": {
+        "tokens": 219,
+        "sha256": "4b5f233c77b2213cfa3b5aebad0a374024b085a5be1b2f0aecd830c710e02632"
+      }
+    },
+    "e6f61b6c8a": {
+      "scope_range": [
+        422,
+        439
+      ],
+      "ranges": [
+        [
+          "python/ray/_private/runtime_env/protocol.py",
+          177,
+          187
+        ],
+        [
+          "python/ray/serve/_private/replica_result.py",
+          161,
+          171
+        ],
+        [
+          "python/ray/serve/_private/common.py",
+          639,
+          652
+        ],
+        [
+          "python/ray/serve/exceptions.py",
+          33,
+          46
+        ],
+        [
+          "python/ray/serve/_private/constants.py",
+          15,
+          28
+        ],
+        [
+          "python/ray/serve/_private/utils.py",
+          530,
+          543
+        ],
+        [
+          "python/ray/serve/_private/utils.py",
+          421,
+          438
+        ],
+        [
+          "python/ray/serve/_private/proxy_response_generator.py",
+          4,
+          21
+        ],
+        [
+          "python/ray/serve/_private/replica_result.py",
+          10,
+          27
+        ]
+      ],
+      "windows": {
+        "tokens": 1489,
+        "sha256": "52daf7cb6c36f5f1b02fb8a4dd689caf96ebcd380cabf25be232f3880ac403a8"
+      },
+      "function": {
+        "tokens": 219,
+        "sha256": "4b5f233c77b2213cfa3b5aebad0a374024b085a5be1b2f0aecd830c710e02632"
+      }
+    },
+    "ed9d446378": {
+      "scope_range": [
+        367,
+        404
+      ],
+      "ranges": [
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          600,
+          610
+        ],
+        [
+          "python/ray/_private/runtime_env/protocol.py",
+          177,
+          187
+        ],
+        [
+          "python/ray/data/_internal/stats.py",
+          98,
+          111
+        ],
+        [
+          "python/ray/tune/schedulers/resource_changing_scheduler.py",
+          698,
+          711
+        ],
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          279,
+          296
+        ],
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          483,
+          500
+        ],
+        [
+          "python/ray/tune/analysis/experiment_analysis.py",
+          570,
+          587
+        ]
+      ],
+      "windows": {
+        "tokens": 1511,
+        "sha256": "53553d62ba0f5e47441af8b13e2c885f7e6794875b6c09a0deb5af6c46fc61a6"
+      },
+      "function": {
+        "tokens": 529,
+        "sha256": "b66618fb3d30b89f748d34719bb297d464338c9d785aca17d8b6f3c10f30edf1"
+      }
+    },
+    "114f62af5a": {
+      "scope_range": [
+        74,
+        79
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/autograph/pyct/static_analysis/liveness.py",
+          20,
+          30
+        ],
+        [
+          "tensorflow/python/distribute/cluster_resolver/tpu/tpu_cluster_resolver.py",
+          326,
+          336
+        ],
+        [
+          "tensorflow/python/tpu/tpu.py",
+          118,
+          128
+        ],
+        [
+          "tensorflow/python/framework/auto_control_deps.py",
+          548,
+          561
+        ],
+        [
+          "tensorflow/python/data/ops/optional_ops.py",
+          32,
+          45
+        ],
+        [
+          "tensorflow/python/tpu/tpu.py",
+          160,
+          177
+        ],
+        [
+          "tensorflow/python/tpu/tpu.py",
+          174,
+          191
+        ],
+        [
+          "tensorflow/python/tpu/tpu.py",
+          70,
+          87
+        ]
+      ],
+      "windows": {
+        "tokens": 1526,
+        "sha256": "9994f42badeb904a79fa1ebf4a01f73de63909fc49610c42ed1d8d5e361716e9"
+      },
+      "function": {
+        "tokens": 106,
+        "sha256": "c149c6b4f142837741d8df0e9a7ef161d36f302f986cb4b904f18d62de3f611d"
+      }
+    },
+    "4d2e6e43ac": {
+      "scope_range": [
+        90,
+        94
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/autograph/pyct/cfg.py",
+          301,
+          311
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2053,
+          2063
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2595,
+          2605
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2397,
+          2407
+        ],
+        [
+          "tensorflow/python/ops/math_ops.py",
+          912,
+          925
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          1821,
+          1838
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2382,
+          2399
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          85,
+          102
+        ]
+      ],
+      "windows": {
+        "tokens": 1474,
+        "sha256": "5ff26d8f057e7d7abb0a7a49168c4cf79103b2baa73ffb82f63fa42bec592d56"
+      },
+      "function": {
+        "tokens": 94,
+        "sha256": "1028fb48a11d53704e6599b245673e70f99da8a4f1f4203b48eabde569f7135b"
+      }
+    },
+    "5487196f32": {
+      "scope_range": [
+        90,
+        94
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/autograph/pyct/cfg.py",
+          301,
+          311
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2053,
+          2063
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2595,
+          2605
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2397,
+          2407
+        ],
+        [
+          "tensorflow/python/ops/math_ops.py",
+          912,
+          925
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          1821,
+          1838
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2382,
+          2399
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          85,
+          102
+        ]
+      ],
+      "windows": {
+        "tokens": 1474,
+        "sha256": "5ff26d8f057e7d7abb0a7a49168c4cf79103b2baa73ffb82f63fa42bec592d56"
+      },
+      "function": {
+        "tokens": 94,
+        "sha256": "1028fb48a11d53704e6599b245673e70f99da8a4f1f4203b48eabde569f7135b"
+      }
+    },
+    "5d1bf20fd4": {
+      "scope_range": [
+        90,
+        94
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/autograph/pyct/cfg.py",
+          301,
+          311
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2053,
+          2063
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2595,
+          2605
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2397,
+          2407
+        ],
+        [
+          "tensorflow/python/ops/math_ops.py",
+          912,
+          925
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          1821,
+          1838
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2382,
+          2399
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          85,
+          102
+        ]
+      ],
+      "windows": {
+        "tokens": 1474,
+        "sha256": "5ff26d8f057e7d7abb0a7a49168c4cf79103b2baa73ffb82f63fa42bec592d56"
+      },
+      "function": {
+        "tokens": 94,
+        "sha256": "1028fb48a11d53704e6599b245673e70f99da8a4f1f4203b48eabde569f7135b"
+      }
+    },
+    "7d43c36d45": {
+      "scope_range": [
+        1194,
+        1199
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/trackable/data_structures.py",
+          571,
+          581
+        ],
+        [
+          "tensorflow/python/trackable/data_structures.py",
+          874,
+          884
+        ],
+        [
+          "tensorflow/python/trackable/data_structures.py",
+          1080,
+          1090
+        ],
+        [
+          "tensorflow/python/training/experimental/loss_scale.py",
+          171,
+          181
+        ],
+        [
+          "tensorflow/python/eager/polymorphic_function/polymorphic_function.py",
+          80,
+          97
+        ],
+        [
+          "tensorflow/python/trackable/data_structures.py",
+          1086,
+          1103
+        ],
+        [
+          "tensorflow/python/eager/polymorphic_function/polymorphic_function.py",
+          1189,
+          1206
+        ]
+      ],
+      "windows": {
+        "tokens": 1500,
+        "sha256": "e804f22b9c010b180603bc5618805b432d3b775467a7a94e9de4575323cdfc17"
+      },
+      "function": {
+        "tokens": 121,
+        "sha256": "298b752e5e620d8a203180d3f0e13008081d52bcf5e6f91939eff567b739ef4f"
+      }
+    },
+    "8c9d90645f": {
+      "scope_range": [
+        90,
+        94
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/autograph/pyct/cfg.py",
+          301,
+          311
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2053,
+          2063
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2595,
+          2605
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2397,
+          2407
+        ],
+        [
+          "tensorflow/python/ops/math_ops.py",
+          912,
+          925
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          1821,
+          1838
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          2382,
+          2399
+        ],
+        [
+          "tensorflow/python/checkpoint/checkpoint.py",
+          85,
+          102
+        ]
+      ],
+      "windows": {
+        "tokens": 1474,
+        "sha256": "5ff26d8f057e7d7abb0a7a49168c4cf79103b2baa73ffb82f63fa42bec592d56"
+      },
+      "function": {
+        "tokens": 94,
+        "sha256": "1028fb48a11d53704e6599b245673e70f99da8a4f1f4203b48eabde569f7135b"
+      }
+    },
+    "98ec61cbd8": {
+      "scope_range": [
+        74,
+        79
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/autograph/pyct/static_analysis/liveness.py",
+          20,
+          30
+        ],
+        [
+          "tensorflow/python/distribute/cluster_resolver/tpu/tpu_cluster_resolver.py",
+          326,
+          336
+        ],
+        [
+          "tensorflow/python/tpu/tpu.py",
+          118,
+          128
+        ],
+        [
+          "tensorflow/python/framework/auto_control_deps.py",
+          548,
+          561
+        ],
+        [
+          "tensorflow/python/data/ops/optional_ops.py",
+          32,
+          45
+        ],
+        [
+          "tensorflow/python/tpu/tpu.py",
+          160,
+          177
+        ],
+        [
+          "tensorflow/python/tpu/tpu.py",
+          174,
+          191
+        ],
+        [
+          "tensorflow/python/tpu/tpu.py",
+          70,
+          87
+        ]
+      ],
+      "windows": {
+        "tokens": 1526,
+        "sha256": "9994f42badeb904a79fa1ebf4a01f73de63909fc49610c42ed1d8d5e361716e9"
+      },
+      "function": {
+        "tokens": 106,
+        "sha256": "c149c6b4f142837741d8df0e9a7ef161d36f302f986cb4b904f18d62de3f611d"
+      }
+    },
+    "9ed7896cfa": {
+      "scope_range": [
+        1647,
+        1655
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/data/ops/optional_ops.py",
+          40,
+          50
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor.py",
+          53,
+          66
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor.py",
+          589,
+          602
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor.py",
+          1220,
+          1233
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor.py",
+          1664,
+          1681
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor.py",
+          1722,
+          1739
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor_dynamic.py",
+          16,
+          33
+        ]
+      ],
+      "windows": {
+        "tokens": 1517,
+        "sha256": "29db40ab12ca270f686f7de48130fd3ebd707e33ac860317ddabde1b41c02e18"
+      },
+      "function": {
+        "tokens": 150,
+        "sha256": "234480098493ac2da659caecf473395ca1d18cb685963b32edab51b2c1499f36"
+      }
+    },
+    "9f04549450": {
+      "scope_range": [
+        1194,
+        1199
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/trackable/data_structures.py",
+          571,
+          581
+        ],
+        [
+          "tensorflow/python/trackable/data_structures.py",
+          874,
+          884
+        ],
+        [
+          "tensorflow/python/trackable/data_structures.py",
+          1080,
+          1090
+        ],
+        [
+          "tensorflow/python/training/experimental/loss_scale.py",
+          171,
+          181
+        ],
+        [
+          "tensorflow/python/eager/polymorphic_function/polymorphic_function.py",
+          80,
+          97
+        ],
+        [
+          "tensorflow/python/trackable/data_structures.py",
+          1086,
+          1103
+        ],
+        [
+          "tensorflow/python/eager/polymorphic_function/polymorphic_function.py",
+          1189,
+          1206
+        ]
+      ],
+      "windows": {
+        "tokens": 1500,
+        "sha256": "e804f22b9c010b180603bc5618805b432d3b775467a7a94e9de4575323cdfc17"
+      },
+      "function": {
+        "tokens": 121,
+        "sha256": "298b752e5e620d8a203180d3f0e13008081d52bcf5e6f91939eff567b739ef4f"
+      }
+    },
+    "ae98e861b8": {
+      "scope_range": [
+        543,
+        548
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/eager/polymorphic_function/polymorphic_function.py",
+          1315,
+          1328
+        ],
+        [
+          "tensorflow/python/keras/mixed_precision/policy.py",
+          316,
+          329
+        ],
+        [
+          "tensorflow/python/keras/engine/base_layer_utils.py",
+          765,
+          778
+        ],
+        [
+          "tensorflow/python/keras/mixed_precision/policy.py",
+          489,
+          506
+        ],
+        [
+          "tensorflow/python/keras/engine/sequential.py",
+          277,
+          294
+        ],
+        [
+          "tensorflow/python/keras/engine/sequential.py",
+          543,
+          560
+        ]
+      ],
+      "windows": {
+        "tokens": 1460,
+        "sha256": "89aee8a9965d8912ce311d6c20c25345e30b30f21313b3f694d51b1565365e5c"
+      },
+      "function": {
+        "tokens": 119,
+        "sha256": "787807f6d42d3dfe98c21d13d8ea7d2e63e87e0b34f462dc18c343e2b3903fc8"
+      }
+    },
+    "b045061ba8": {
+      "scope_range": [
+        1647,
+        1655
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/data/ops/optional_ops.py",
+          40,
+          50
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor.py",
+          53,
+          66
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor.py",
+          589,
+          602
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor.py",
+          1220,
+          1233
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor.py",
+          1664,
+          1681
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor.py",
+          1722,
+          1739
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor_dynamic.py",
+          16,
+          33
+        ]
+      ],
+      "windows": {
+        "tokens": 1517,
+        "sha256": "29db40ab12ca270f686f7de48130fd3ebd707e33ac860317ddabde1b41c02e18"
+      },
+      "function": {
+        "tokens": 150,
+        "sha256": "234480098493ac2da659caecf473395ca1d18cb685963b32edab51b2c1499f36"
+      }
+    },
+    "b0c858b229": {
+      "scope_range": [
+        74,
+        79
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/autograph/pyct/static_analysis/liveness.py",
+          20,
+          30
+        ],
+        [
+          "tensorflow/python/distribute/cluster_resolver/tpu/tpu_cluster_resolver.py",
+          326,
+          336
+        ],
+        [
+          "tensorflow/python/tpu/tpu.py",
+          118,
+          128
+        ],
+        [
+          "tensorflow/python/framework/auto_control_deps.py",
+          548,
+          561
+        ],
+        [
+          "tensorflow/python/data/ops/optional_ops.py",
+          32,
+          45
+        ],
+        [
+          "tensorflow/python/tpu/tpu.py",
+          160,
+          177
+        ],
+        [
+          "tensorflow/python/tpu/tpu.py",
+          174,
+          191
+        ],
+        [
+          "tensorflow/python/tpu/tpu.py",
+          70,
+          87
+        ]
+      ],
+      "windows": {
+        "tokens": 1526,
+        "sha256": "9994f42badeb904a79fa1ebf4a01f73de63909fc49610c42ed1d8d5e361716e9"
+      },
+      "function": {
+        "tokens": 106,
+        "sha256": "c149c6b4f142837741d8df0e9a7ef161d36f302f986cb4b904f18d62de3f611d"
+      }
+    },
+    "b13535d09b": {
+      "scope_range": [
+        543,
+        548
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/autograph/pyct/static_analysis/liveness.py",
+          20,
+          30
+        ],
+        [
+          "tensorflow/python/keras/engine/base_layer_utils.py",
+          485,
+          498
+        ],
+        [
+          "tensorflow/python/eager/polymorphic_function/polymorphic_function.py",
+          1315,
+          1328
+        ],
+        [
+          "tensorflow/python/keras/mixed_precision/policy.py",
+          316,
+          329
+        ],
+        [
+          "tensorflow/python/keras/utils/losses_utils.py",
+          80,
+          93
+        ],
+        [
+          "tensorflow/python/keras/distribute/distributed_training_utils_v1.py",
+          590,
+          607
+        ],
+        [
+          "tensorflow/python/keras/engine/sequential.py",
+          277,
+          294
+        ],
+        [
+          "tensorflow/python/keras/engine/sequential.py",
+          538,
+          555
+        ]
+      ],
+      "windows": {
+        "tokens": 1528,
+        "sha256": "61bdf687a0cb66c4b016f300ff27e931bc4e5057e5e1ba6348083c07d32fecfa"
+      },
+      "function": {
+        "tokens": 119,
+        "sha256": "787807f6d42d3dfe98c21d13d8ea7d2e63e87e0b34f462dc18c343e2b3903fc8"
+      }
+    },
+    "d6b9cef02a": {
+      "scope_range": [
+        1647,
+        1655
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/autograph/converters/lists.py",
+          66,
+          76
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor.py",
+          53,
+          66
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor.py",
+          589,
+          602
+        ],
+        [
+          "tensorflow/python/keras/engine/base_layer_utils.py",
+          485,
+          498
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor.py",
+          1220,
+          1233
+        ],
+        [
+          "tensorflow/python/framework/auto_control_deps_utils.py",
+          87,
+          104
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor.py",
+          1722,
+          1739
+        ],
+        [
+          "tensorflow/python/ops/structured/structured_tensor_dynamic.py",
+          16,
+          33
+        ]
+      ],
+      "windows": {
+        "tokens": 1533,
+        "sha256": "1e20d4bfb26f07ded835aec824ba7745fc87f18270a1912debc8cd17bdef6370"
+      },
+      "function": {
+        "tokens": 150,
+        "sha256": "234480098493ac2da659caecf473395ca1d18cb685963b32edab51b2c1499f36"
+      }
+    },
+    "ea30d386fc": {
+      "scope_range": [
+        543,
+        548
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/framework/auto_control_deps_utils.py",
+          89,
+          99
+        ],
+        [
+          "tensorflow/python/eager/polymorphic_function/polymorphic_function.py",
+          1315,
+          1328
+        ],
+        [
+          "tensorflow/python/keras/mixed_precision/policy.py",
+          316,
+          329
+        ],
+        [
+          "tensorflow/python/keras/engine/base_layer_utils.py",
+          765,
+          778
+        ],
+        [
+          "tensorflow/python/keras/mixed_precision/policy.py",
+          489,
+          506
+        ],
+        [
+          "tensorflow/python/keras/engine/sequential.py",
+          277,
+          294
+        ],
+        [
+          "tensorflow/python/keras/engine/sequential.py",
+          538,
+          555
+        ]
+      ],
+      "windows": {
+        "tokens": 1531,
+        "sha256": "770099962bb7c9b72c28b62a5dec497e0714134c77912ff78ca48b579759c7f9"
+      },
+      "function": {
+        "tokens": 119,
+        "sha256": "787807f6d42d3dfe98c21d13d8ea7d2e63e87e0b34f462dc18c343e2b3903fc8"
+      }
+    },
+    "ee0f4e6c72": {
+      "scope_range": [
+        1194,
+        1199
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/keras/saving/saved_model/utils.py",
+          270,
+          280
+        ],
+        [
+          "tensorflow/python/trackable/data_structures.py",
+          548,
+          558
+        ],
+        [
+          "tensorflow/python/ops/stateful_random_ops.py",
+          557,
+          570
+        ],
+        [
+          "tensorflow/python/training/saver_test_utils.py",
+          48,
+          61
+        ],
+        [
+          "tensorflow/python/trackable/data_structures.py",
+          850,
+          867
+        ],
+        [
+          "tensorflow/python/trackable/data_structures.py",
+          1078,
+          1095
+        ],
+        [
+          "tensorflow/python/eager/polymorphic_function/polymorphic_function.py",
+          1189,
+          1206
+        ]
+      ],
+      "windows": {
+        "tokens": 1522,
+        "sha256": "6499b782d4a268363195780e4eb4e549ed918b39fdfc8438951382ddf2564422"
+      },
+      "function": {
+        "tokens": 121,
+        "sha256": "298b752e5e620d8a203180d3f0e13008081d52bcf5e6f91939eff567b739ef4f"
+      }
+    },
+    "ff0bd54791": {
+      "scope_range": [
+        543,
+        548
+      ],
+      "ranges": [
+        [
+          "tensorflow/python/framework/auto_control_deps_utils.py",
+          89,
+          99
+        ],
+        [
+          "tensorflow/python/eager/polymorphic_function/polymorphic_function.py",
+          1315,
+          1328
+        ],
+        [
+          "tensorflow/python/keras/mixed_precision/policy.py",
+          316,
+          329
+        ],
+        [
+          "tensorflow/python/keras/engine/base_layer_utils.py",
+          765,
+          778
+        ],
+        [
+          "tensorflow/python/keras/mixed_precision/policy.py",
+          489,
+          506
+        ],
+        [
+          "tensorflow/python/keras/engine/sequential.py",
+          277,
+          294
+        ],
+        [
+          "tensorflow/python/keras/engine/sequential.py",
+          538,
+          555
+        ]
+      ],
+      "windows": {
+        "tokens": 1531,
+        "sha256": "770099962bb7c9b72c28b62a5dec497e0714134c77912ff78ca48b579759c7f9"
+      },
+      "function": {
+        "tokens": 119,
+        "sha256": "787807f6d42d3dfe98c21d13d8ea7d2e63e87e0b34f462dc18c343e2b3903fc8"
+      }
+    },
+    "0531172a50": {
+      "scope_range": [
+        2169,
+        2172
+      ],
+      "ranges": [
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1880,
+          1890
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1906,
+          1916
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2131,
+          2141
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2221,
+          2231
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2324,
+          2341
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2028,
+          2045
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2164,
+          2181
+        ]
+      ],
+      "windows": {
+        "tokens": 1493,
+        "sha256": "66e325c9f74b06fdf4e328cebf4ef0a650d6fff8410287362e9634fa888b4361"
+      },
+      "function": {
+        "tokens": 92,
+        "sha256": "24b72e5c6d9a3a964fa2fe8ae5e4ce0be69753d70cf755e3d9eb1f29da2f9667"
+      }
+    },
+    "08bce00689": {
+      "scope_range": [
+        74,
+        96
+      ],
+      "ranges": [
+        [
+          "src/transformers/data/data_collator.py",
+          509,
+          519
+        ],
+        [
+          "src/transformers/models/x_clip/configuration_x_clip.py",
+          292,
+          302
+        ],
+        [
+          "src/transformers/models/x_clip/configuration_x_clip.py",
+          324,
+          334
+        ],
+        [
+          "src/transformers/data/data_collator.py",
+          92,
+          102
+        ],
+        [
+          "src/transformers/data/data_collator.py",
+          69,
+          86
+        ],
+        [
+          "src/transformers/data/data_collator.py",
+          119,
+          136
+        ],
+        [
+          "src/transformers/data/data_collator.py",
+          106,
+          123
+        ]
+      ],
+      "windows": {
+        "tokens": 1435,
+        "sha256": "e237e2f7b7341f7cc61f67ebec14b74af1b7bf9247709d24f819241f46d45441"
+      },
+      "function": {
+        "tokens": 300,
+        "sha256": "f262c885332a3cf25f25ec07c713760149bd7baf8d1f5cc4fa22c43e6fddbe6f"
+      }
+    },
+    "139d2da69f": {
+      "scope_range": [
+        195,
+        221
+      ],
+      "ranges": [
+        [
+          "src/transformers/tokenization_mistral_common.py",
+          842,
+          855
+        ],
+        [
+          "src/transformers/models/deprecated/efficientformer/modeling_tf_efficientformer.py",
+          1073,
+          1086
+        ],
+        [
+          "src/transformers/models/xlnet/tokenization_xlnet.py",
+          307,
+          324
+        ],
+        [
+          "src/transformers/models/deprecated/xlm_prophetnet/tokenization_xlm_prophetnet.py",
+          211,
+          228
+        ],
+        [
+          "src/transformers/models/deprecated/xlm_prophetnet/tokenization_xlm_prophetnet.py",
+          191,
+          208
+        ]
+      ],
+      "windows": {
+        "tokens": 1454,
+        "sha256": "f7ef8a6c21e20207ecb18e561861bde9226f697fd3fcc15a0e9d3556311dbe34"
+      },
+      "function": {
+        "tokens": 420,
+        "sha256": "d2a4ca6840b6cb19b2ae7afc59dbbd4ba75a6b201a8b4f534095b3becb77a79d"
+      }
+    },
+    "1c2cb7a4d1": {
+      "scope_range": [
+        1842,
+        1873
+      ],
+      "ranges": [
+        [
+          "src/transformers/models/deformable_detr/modeling_deformable_detr.py",
+          467,
+          477
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          3154,
+          3164
+        ],
+        [
+          "src/transformers/models/bridgetower/modeling_bridgetower.py",
+          121,
+          134
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1842,
+          1859
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1930,
+          1947
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2195,
+          2212
+        ]
+      ],
+      "windows": {
+        "tokens": 1476,
+        "sha256": "428029b2bbf2699b29122fac3935b7bebccde09a280269914fc8dcd0f8ee6515"
+      },
+      "function": {
+        "tokens": 431,
+        "sha256": "596b28f628844296cc140290735d9bff55e443a30acb43d7d9e856d8e6ed8523"
+      }
+    },
+    "2f217a25ae": {
+      "scope_range": [
+        195,
+        221
+      ],
+      "ranges": [
+        [
+          "src/transformers/tokenization_mistral_common.py",
+          842,
+          855
+        ],
+        [
+          "src/transformers/models/deprecated/efficientformer/modeling_tf_efficientformer.py",
+          1073,
+          1086
+        ],
+        [
+          "src/transformers/models/xlnet/tokenization_xlnet.py",
+          307,
+          324
+        ],
+        [
+          "src/transformers/models/deprecated/xlm_prophetnet/tokenization_xlm_prophetnet.py",
+          211,
+          228
+        ],
+        [
+          "src/transformers/models/deprecated/xlm_prophetnet/tokenization_xlm_prophetnet.py",
+          191,
+          208
+        ]
+      ],
+      "windows": {
+        "tokens": 1454,
+        "sha256": "f7ef8a6c21e20207ecb18e561861bde9226f697fd3fcc15a0e9d3556311dbe34"
+      },
+      "function": {
+        "tokens": 420,
+        "sha256": "d2a4ca6840b6cb19b2ae7afc59dbbd4ba75a6b201a8b4f534095b3becb77a79d"
+      }
+    },
+    "59adcab575": {
+      "scope_range": [
+        195,
+        221
+      ],
+      "ranges": [
+        [
+          "src/transformers/models/deprecated/efficientformer/modeling_tf_efficientformer.py",
+          1073,
+          1086
+        ],
+        [
+          "src/transformers/models/bridgetower/modeling_bridgetower.py",
+          977,
+          990
+        ],
+        [
+          "src/transformers/data/data_collator.py",
+          2039,
+          2056
+        ],
+        [
+          "src/transformers/models/deprecated/xlm_prophetnet/tokenization_xlm_prophetnet.py",
+          209,
+          226
+        ],
+        [
+          "src/transformers/models/deprecated/xlm_prophetnet/tokenization_xlm_prophetnet.py",
+          191,
+          208
+        ]
+      ],
+      "windows": {
+        "tokens": 1425,
+        "sha256": "bc2691c41ce3075964cb2868e84f2cb7156342474fc11af102cca61ab6ae9ff5"
+      },
+      "function": {
+        "tokens": 420,
+        "sha256": "d2a4ca6840b6cb19b2ae7afc59dbbd4ba75a6b201a8b4f534095b3becb77a79d"
+      }
+    },
+    "625d44514f": {
+      "scope_range": [
+        74,
+        96
+      ],
+      "ranges": [
+        [
+          "src/transformers/data/data_collator.py",
+          509,
+          519
+        ],
+        [
+          "src/transformers/models/x_clip/configuration_x_clip.py",
+          292,
+          302
+        ],
+        [
+          "src/transformers/models/x_clip/configuration_x_clip.py",
+          324,
+          334
+        ],
+        [
+          "src/transformers/data/data_collator.py",
+          85,
+          95
+        ],
+        [
+          "src/transformers/data/data_collator.py",
+          69,
+          86
+        ],
+        [
+          "src/transformers/data/data_collator.py",
+          119,
+          136
+        ],
+        [
+          "src/transformers/data/data_collator.py",
+          106,
+          123
+        ]
+      ],
+      "windows": {
+        "tokens": 1445,
+        "sha256": "145d9b78486708873b2b973341254f0f3e926f9c929f864f626edeaf8ccec3ae"
+      },
+      "function": {
+        "tokens": 300,
+        "sha256": "f262c885332a3cf25f25ec07c713760149bd7baf8d1f5cc4fa22c43e6fddbe6f"
+      }
+    },
+    "6292b65fb8": {
+      "scope_range": [
+        111,
+        132
+      ],
+      "ranges": [
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          163,
+          173
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          106,
+          116
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          207,
+          217
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          95,
+          105
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          118,
+          135
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          287,
+          304
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          127,
+          144
+        ]
+      ],
+      "windows": {
+        "tokens": 1479,
+        "sha256": "efe5f94442dac69b46f0113cc563edbe6f69877bb0c3f3fa1bf386c912812e1f"
+      },
+      "function": {
+        "tokens": 327,
+        "sha256": "901abacd512cc0ad98b55bef60a8b5f74b205aa570fa9be0b6484a5b3817db20"
+      }
+    },
+    "6bf3928965": {
+      "scope_range": [
+        195,
+        221
+      ],
+      "ranges": [
+        [
+          "src/transformers/tokenization_mistral_common.py",
+          842,
+          855
+        ],
+        [
+          "src/transformers/models/deprecated/efficientformer/modeling_tf_efficientformer.py",
+          1073,
+          1086
+        ],
+        [
+          "src/transformers/models/xlnet/tokenization_xlnet.py",
+          307,
+          324
+        ],
+        [
+          "src/transformers/models/deprecated/xlm_prophetnet/tokenization_xlm_prophetnet.py",
+          211,
+          228
+        ],
+        [
+          "src/transformers/models/deprecated/xlm_prophetnet/tokenization_xlm_prophetnet.py",
+          191,
+          208
+        ]
+      ],
+      "windows": {
+        "tokens": 1454,
+        "sha256": "f7ef8a6c21e20207ecb18e561861bde9226f697fd3fcc15a0e9d3556311dbe34"
+      },
+      "function": {
+        "tokens": 420,
+        "sha256": "d2a4ca6840b6cb19b2ae7afc59dbbd4ba75a6b201a8b4f534095b3becb77a79d"
+      }
+    },
+    "85e60644fc": {
+      "scope_range": [
+        2169,
+        2172
+      ],
+      "ranges": [
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1880,
+          1890
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1906,
+          1916
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2131,
+          2141
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2221,
+          2231
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2324,
+          2341
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2028,
+          2045
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2164,
+          2181
+        ]
+      ],
+      "windows": {
+        "tokens": 1493,
+        "sha256": "66e325c9f74b06fdf4e328cebf4ef0a650d6fff8410287362e9634fa888b4361"
+      },
+      "function": {
+        "tokens": 92,
+        "sha256": "24b72e5c6d9a3a964fa2fe8ae5e4ce0be69753d70cf755e3d9eb1f29da2f9667"
+      }
+    },
+    "8ce58ed797": {
+      "scope_range": [
+        111,
+        132
+      ],
+      "ranges": [
+        [
+          "src/transformers/models/idefics2/image_processing_idefics2.py",
+          54,
+          64
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          77,
+          87
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          111,
+          121
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          207,
+          217
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          93,
+          110
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          287,
+          304
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          118,
+          135
+        ]
+      ],
+      "windows": {
+        "tokens": 1458,
+        "sha256": "d4498fe3c5ab389c6c690cb59fcbdaddc31e9a28d500fab8f6a371d7e1503c1e"
+      },
+      "function": {
+        "tokens": 327,
+        "sha256": "901abacd512cc0ad98b55bef60a8b5f74b205aa570fa9be0b6484a5b3817db20"
+      }
+    },
+    "ae45149e56": {
+      "scope_range": [
+        111,
+        132
+      ],
+      "ranges": [
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          163,
+          173
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          289,
+          299
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          296,
+          305
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          111,
+          121
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          117,
+          134
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          93,
+          110
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          127,
+          144
+        ]
+      ],
+      "windows": {
+        "tokens": 1481,
+        "sha256": "0a551448aee828a549e136395f905343f487424de9e500a7d07abbada9949fa1"
+      },
+      "function": {
+        "tokens": 327,
+        "sha256": "901abacd512cc0ad98b55bef60a8b5f74b205aa570fa9be0b6484a5b3817db20"
+      }
+    },
+    "b674a7e233": {
+      "scope_range": [
+        1842,
+        1873
+      ],
+      "ranges": [
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          667,
+          677
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1840,
+          1850
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1960,
+          1970
+        ],
+        [
+          "src/transformers/models/bridgetower/modeling_bridgetower.py",
+          121,
+          134
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1934,
+          1951
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1863,
+          1880
+        ],
+        [
+          "src/transformers/models/deformable_detr/modeling_deformable_detr.py",
+          465,
+          482
+        ]
+      ],
+      "windows": {
+        "tokens": 1530,
+        "sha256": "facf223d7aeb4660dfc9d4eb6fefd59feee74b3708242468da3d806775d29599"
+      },
+      "function": {
+        "tokens": 431,
+        "sha256": "596b28f628844296cc140290735d9bff55e443a30acb43d7d9e856d8e6ed8523"
+      }
+    },
+    "b6cb6d98bb": {
+      "scope_range": [
+        74,
+        96
+      ],
+      "ranges": [
+        [
+          "src/transformers/models/x_clip/configuration_x_clip.py",
+          292,
+          302
+        ],
+        [
+          "src/transformers/models/x_clip/configuration_x_clip.py",
+          324,
+          334
+        ],
+        [
+          "src/transformers/data/data_collator.py",
+          2170,
+          2180
+        ],
+        [
+          "src/transformers/data/data_collator.py",
+          88,
+          98
+        ],
+        [
+          "src/transformers/data/data_collator.py",
+          119,
+          136
+        ],
+        [
+          "src/transformers/data/data_collator.py",
+          106,
+          123
+        ],
+        [
+          "src/transformers/data/data_collator.py",
+          69,
+          86
+        ]
+      ],
+      "windows": {
+        "tokens": 1431,
+        "sha256": "19ef61661d03e129dd1412578e8d85c3ff4fa5e2062e86e8d5710810b4a55f75"
+      },
+      "function": {
+        "tokens": 300,
+        "sha256": "f262c885332a3cf25f25ec07c713760149bd7baf8d1f5cc4fa22c43e6fddbe6f"
+      }
+    },
+    "bb6f789f3c": {
+      "scope_range": [
+        111,
+        132
+      ],
+      "ranges": [
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          163,
+          173
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          111,
+          121
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          289,
+          299
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          296,
+          305
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          117,
+          134
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          93,
+          110
+        ],
+        [
+          "src/transformers/models/qwen2_vl/image_processing_qwen2_vl_fast.py",
+          127,
+          144
+        ]
+      ],
+      "windows": {
+        "tokens": 1481,
+        "sha256": "051978a8cc23baf89dce54bd791eea5d4575f7ce6f8a2159f56c6d80577749f1"
+      },
+      "function": {
+        "tokens": 327,
+        "sha256": "901abacd512cc0ad98b55bef60a8b5f74b205aa570fa9be0b6484a5b3817db20"
+      }
+    },
+    "ca0539445e": {
+      "scope_range": [
+        1842,
+        1873
+      ],
+      "ranges": [
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1857,
+          1867
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2197,
+          2207
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1865,
+          1875
+        ],
+        [
+          "src/transformers/models/bridgetower/modeling_bridgetower.py",
+          977,
+          990
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          3213,
+          3230
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1841,
+          1858
+        ],
+        [
+          "src/transformers/models/deformable_detr/modeling_deformable_detr.py",
+          465,
+          482
+        ]
+      ],
+      "windows": {
+        "tokens": 1479,
+        "sha256": "53f7fe02383f83c26f3afdcf0d0d517af43e852483db18d6836a807e7d0a0031"
+      },
+      "function": {
+        "tokens": 431,
+        "sha256": "596b28f628844296cc140290735d9bff55e443a30acb43d7d9e856d8e6ed8523"
+      }
+    },
+    "d021fba944": {
+      "scope_range": [
+        2169,
+        2172
+      ],
+      "ranges": [
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1880,
+          1890
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          1906,
+          1916
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2026,
+          2036
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2131,
+          2141
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2219,
+          2236
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2324,
+          2341
+        ],
+        [
+          "src/transformers/models/perceiver/modeling_perceiver.py",
+          2164,
+          2181
+        ]
+      ],
+      "windows": {
+        "tokens": 1422,
+        "sha256": "a2e1dc5c4eb4340d30e78f67fc01b407726d821b3ae2e2a05e511205b504982b"
+      },
+      "function": {
+        "tokens": 92,
+        "sha256": "24b72e5c6d9a3a964fa2fe8ae5e4ce0be69753d70cf755e3d9eb1f29da2f9667"
+      }
+    }
+  }
+}

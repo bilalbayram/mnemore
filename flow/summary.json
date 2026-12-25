@@ -1,0 +1,90 @@
+{
+  "prior": {
+    "n": 80,
+    "windows": 28,
+    "branch_call": 80
+  },
+  "known": {
+    "n": 75,
+    "windows": 25,
+    "function": 23,
+    "flow": 73
+  },
+  "uncertain": {
+    "n": 10,
+    "windows": 1,
+    "function": 0,
+    "flow": 9
+  },
+  "all_three": {
+    "n": 25,
+    "windows": 2,
+    "function": 0,
+    "flow": 23
+  },
+  "project": {
+    "pytorch": {
+      "n": 15,
+      "windows": 7,
+      "function": 5,
+      "flow": 15
+    },
+    "transformers": {
+      "n": 15,
+      "windows": 7,
+      "function": 1,
+      "flow": 15
+    },
+    "ray": {
+      "n": 15,
+      "windows": 4,
+      "function": 3,
+      "flow": 14
+    },
+    "tensorflow": {
+      "n": 15,
+      "windows": 4,
+      "function": 8,
+      "flow": 15
+    },
+    "pandas": {
+      "n": 15,
+      "windows": 3,
+      "function": 6,
+      "flow": 14
+    }
+  },
+  "flow_status": {
+    "resolved": 73,
+    "ambiguous": 10,
+    "unsupported": 2
+  },
+  "average_tokens": {
+    "windows": 1491.38,
+    "function": 231.19
+  },
+  "diagnostics": {
+    "windows": {
+      "off_by_one": 11,
+      "same_output_for_all_three": 8,
+      "wrong_guard_line": 7
+    },
+    "function": {
+      "off_by_one": 19,
+      "same_output_for_all_three": 3,
+      "wrong_guard_line": 13
+    }
+  },
+  "paired": {
+    "windows": {
+      "both": 25,
+      "flow_only": 48,
+      "neither": 2
+    },
+    "function": {
+      "flow_only": 50,
+      "both": 23,
+      "neither": 2
+    }
+  }
+}
