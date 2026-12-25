@@ -6,6 +6,29 @@
 
 [Try it locally](#try-it-locally) · [Results](#results) · [Research report](docs/report.md) · [Türkçe rapor](docs/translations/report.tr.md) · [Reproduce the study](#reproduce-the-study)
 
+## Why this matters
+
+A one-line fix can send an agent searching through several files. In an [anonymized sample](docs/agent-usage.md) of **1,288 coding turns**, agents received **4.54 input tokens for every token they generated**, even after excluding cache hits. Selecting just the relevant lines leaves more room in the model’s context window for the rest of the task.
+
+<details>
+<summary>How much of that work involved looking up code?</summary>
+
+We found explicit source lookups in **723 turns (56.1%)**. They accounted for **18.9% of the text tokens recorded by shell and file-reading tools**. Other inputs include instructions, conversation history and results from other tools.
+
+| Agent | Coding turns | Model calls | New input tokens per output token |
+| --- | ---: | ---: | ---: |
+| Codex | 126 | 4,879 | 7.15 |
+| Antigravity | 416 | 12,194 | 5.01 |
+| Claude | 678 | 27,613 | 4.11 |
+| Pi | 68 | 3,924 | 3.75 |
+| **Total** | **1,288** | **48,610** | **4.54** |
+
+New input exceeded output in 1,287 turns. The median turn had 3.40 new input tokens per output token. Counting repeated cache reads brings the overall ratio to about 198 to 1.
+
+These observations come from one T3 installation. The agents handled different tasks. [How we counted](docs/agent-usage.md) explains the sample, cache accounting and missing tool output. The 128K study below tests answer accuracy. Token savings in a live agent loop remain unmeasured.
+
+</details>
+
 ## Abstract
 
 How much code does a model need to read to answer a question? **Mnemore** keeps the code locally and indexes each line with its file path and enclosing function or class. It ranks lines by the words they share with the question, giving rare matches more weight. It then adds nearby code and follows selected names to a unique definition in another file. The model reads up to ten excerpts within a 1,536-token context budget, followed by the question.
